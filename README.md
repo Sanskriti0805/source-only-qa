@@ -117,4 +117,4 @@ python -I evaluate.py --model models/Qwen3.5-2B --adapter models/adapter --out o
 python -I report.py out/answers_base.jsonl out/answers_tuned.jsonl
 ```
 
-Built with Claude Code.
+Built by me, with the help of Claude Code as the main agent.

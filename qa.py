@@ -3,7 +3,7 @@ import re
 
 LANGS = ["en", "de", "fr", "it"]
 
-# Written by Claude, not reviewed by a native speaker. Swiss spelling in German (ss, no eszett).
+# Drafted with Claude, not reviewed by a native speaker. Swiss spelling in German (ss, no eszett).
 INSTRUCTION = {
     "en": ("Answer the question using only the document below. If a sentence in the document states the "
            "answer, reply with that one sentence, copied exactly, including its number in square brackets. "

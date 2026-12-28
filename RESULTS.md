@@ -25,7 +25,7 @@ Same prompt, same chat template, thinking off, greedy decoding. One training run
 ## Limits
 
 - Template-generated documents, not real ones. "Unseen types" are still from the same generator.
-- German, French and Italian are machine translations, spot-read by Claude, no native speaker.
+- German, French and Italian are machine translations, spot-read with Claude, not by a native speaker.
 - One training run and one model size (2B). Not repeated.
 - Intervals in the tables below treat questions as independent; four questions share a document.
 - A known technique measured on synthetic data: an engineering result, not research.

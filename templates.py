@@ -10,7 +10,7 @@ document type (rent vs deposit, invoice date vs due date). A question whose own
 sentence is missing while its partner's sentence is present is a "near miss":
 the document holds something similar, but not the answer.
 
-All text here was written by Claude for this project. Company and person names
+All text here was drafted with Claude Code for this project. Company and person names
 are invented. Nothing here comes from a real document.
 """
 
