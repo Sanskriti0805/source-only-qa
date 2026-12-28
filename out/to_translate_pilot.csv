@@ -1,0 +1,124 @@
+prompt,completion
+"Rental agreement (ref. D0001)
+[1] The tenant pays a security deposit of CHF 16,000.00.
+[2] The monthly rent is CHF 6,850.00.
+[3] The rented property is in Chur.
+[4] This agreement is concluded with Antoine Perret as tenant.
+[5] Service charges of CHF 440.00 per month are billed in addition to the rent.","1) What notice period applies when the tenant terminates the lease?
+2) How much are the monthly service charges?
+3) Which party is the landlord?
+4) Who is the tenant?"
+"Employment contract (ref. D0031)
+[1] A probation period of 3 months is agreed.
+[2] During probation, either party may terminate with 60 days notice.
+[3] Kieselbach Pharma AG is the employer under this contract.
+[4] The employee is entitled to 25 vacation days per year.
+[5] Employment begins on 24 July 2028.
+[6] This contract is concluded with Hugo Chappuis as employee.
+[7] The employee is hired as laboratory technician.","1) What is the notice period after probation?
+2) What is the first working day?
+3) How many hours per week does the employee work?
+4) What probation period is agreed?"
+"Supplier invoice (ref. D0061)
+[1] The invoice is addressed to Hartbruck Stahl AG.
+[2] Payment is due on 12 May 2028.
+[3] The applicable VAT rate is 20%.
+[4] Early payment earns a discount of 2.5%.
+[5] The invoice is issued by Calverio Software SA.
+[6] The invoice number is INV-2027-17688.","1) Which company is the supplier?
+2) What was delivered under this invoice?
+3) At what rate is VAT applied?
+4) When was the invoice issued?"
+"Purchase order (ref. D0091)
+[1] The requested delivery date is 11 July 2027.
+[2] This order carries the number PO-82228.
+[3] The order was placed on 21 March 2027.
+[4] The unit price is EUR 540.00.
+[5] The delivery address is the warehouse in Basel.
+[6] The purchase order is placed by Bergkamm Analytics SA.
+[7] The vendor charges EUR 95.00 for shipping.","1) How long after delivery is payment due?
+2) Which company is the buyer?
+3) Which number does the order carry?
+4) Which vendor is the order placed with?"
+"Insurance policy (ref. D0121)
+[1] A premium of CHF 8,650.00 is payable each year.
+[2] The insurer is Falkenried Versicherung AG.
+[3] The insurance cover expires on 21 January 2028.
+[4] The policy is issued to Anna Keller.
+[5] Cover is provided up to CHF 4,375,000.00.
+[6] The deadline for reporting a claim is 5 days after the incident.","1) What is the policy number?
+2) Up to what amount is cover provided?
+3) When does coverage end?
+4) How much of each claim does the policyholder bear?"
+"IT service agreement (ref. D0151)
+[1] All data is stored in data centres in Austria.
+[2] The service starts on 24 January 2026.
+[3] Notice of non-renewal must be given 60 days before the term ends.
+[4] The monthly service fee is CHF 5,100.00.
+[5] The provider guarantees 99.0% availability per month.
+[6] If uptime falls below the guarantee, the client receives a service credit of 10% of the monthly fee.","1) How much is the setup fee?
+2) Who is the client?
+3) How much notice is needed to prevent renewal?
+4) What is the monthly service fee?"
+"Shipping notice (ref. D0181)
+[1] Delivery is expected on 9 July 2026.
+[2] The shipment is handled by Tannwald Maschinenbau AG.
+[3] The goods are delivered to Bern.
+[4] The tracking number is TRK-85878290.
+[5] The shipment weighs 907 kg in total.
+[6] The shipment is insured for EUR 47,500.00.","1) From where does the shipment depart?
+2) Under which number can the shipment be tracked?
+3) Of how many packages does the shipment consist?
+4) When is delivery expected?"
+"Project status memo (ref. D0211)
+[1] The meeting was attended by 28 people.
+[2] The approved budget is CHF 275,000.00.
+[3] The next meeting is scheduled for 5 February 2027.
+[4] So far CHF 46,250.00 has been spent.
+[5] The project manager is Simon Frei.","1) Who is the selected software vendor?
+2) On what date will the committee meet again?
+3) Who is the project sponsor?
+4) Who is the project manager?"
+"Loan agreement (ref. D0281)
+[1] The loan is granted to finance the acquisition of laboratory equipment.
+[2] Tannwald Maschinenbau AG grants the loan.
+[3] The loan is granted to Hartbruck Stahl AG.
+[4] The first repayment is due on 17 July 2026.
+[5] Early repayment incurs a fee of 1.5% of the outstanding amount.
+[6] The monthly instalment is CHF 2,050.00.
+[7] A loan of CHF 1,325,000.00 is granted.","1) What is the collateral for the loan?
+2) Who is the lender?
+3) When is the final repayment due?
+4) How much is lent?"
+"Loan agreement (ref. D0282)
+[1] The loan amount is EUR 1,850,000.00.
+[2] The final repayment is due on 16 March 2027.
+[3] The borrower is Mirabel Optique SA.
+[4] The purpose of the loan is to finance the rollout of a new IT system.
+[5] The monthly instalment is EUR 9,700.00.
+[6] The lender is Calverio Software SA.
+[7] The collateral for the loan is a mortgage on the warehouse.","1) When is the first repayment due?
+2) What is the loan term?
+3) What secures the loan?
+4) By what date must the loan be fully repaid?"
+"Warranty certificate (ref. D0301)
+[1] The serial number is SN-8571-33733.
+[2] The purchase price was EUR 4,100.00.
+[3] The following is excluded from the warranty: accidental breakage.
+[4] The manufacturer is Nordlicht Software AG.
+[5] The retailer is Helvar Systems GmbH.
+[6] The warranty expires on 8 May 2028.
+[7] The product covered is the Velora 5 e-bike.","1) What is excluded from the warranty?
+2) How long is the warranty period?
+3) When was the product purchased?
+4) To which product does the certificate apply?"
+"Warranty certificate (ref. D0302)
+[1] This certificate applies to the Pixon 27 monitor.
+[2] The warranty period is 60 months.
+[3] Repairs are carried out at the service centre in Basel.
+[4] Warranty cover ends on 13 February 2028.
+[5] The following is excluded from the warranty: cosmetic scratches.
+[6] The repair turnaround time is 7 days.","1) Where is the authorised service centre?
+2) When does the warranty expire?
+3) Who sold the product?
+4) What is the purchase date?"

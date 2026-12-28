@@ -1,0 +1,17 @@
+# model weights and raw archives (large; see README "What is not in this repository")
+models/
+downloads/adapter_archive/
+
+# private working log
+NOTES.md
+
+# local run logs (contain machine paths)
+*.log
+
+# duplicates of files that are committed under another name, or rebuilt by assemble.py
+out/source_only_*.csv
+out/train.jsonl
+
+__pycache__/
+.pytest_cache/
+*.pyc

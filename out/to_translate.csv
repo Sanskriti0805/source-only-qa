@@ -1,0 +1,3192 @@
+prompt,completion
+"Rental agreement (ref. D0001)
+[1] The tenant pays a security deposit of CHF 16,000.00.
+[2] The monthly rent is CHF 6,850.00.
+[3] The rented property is in Chur.
+[4] This agreement is concluded with Antoine Perret as tenant.
+[5] Service charges of CHF 440.00 per month are billed in addition to the rent.","1) What notice period applies when the tenant terminates the lease?
+2) How much are the monthly service charges?
+3) Which party is the landlord?
+4) Who is the tenant?"
+"Rental agreement (ref. D0002)
+[1] The tenancy begins on 3 July 2028.
+[2] The apartment has 5 rooms.
+[3] Aurelio Tessuti SA acts as landlord under this agreement.
+[4] The security deposit is EUR 64,000.00.
+[5] A notice period of 6 months applies to termination by the tenant.","1) What service charge is billed each month?
+2) On what date does the lease start?
+3) What notice period applies when the landlord terminates the lease?
+4) Of how many rooms does the apartment consist?"
+"Rental agreement (ref. D0003)
+[1] A notice period of 2 months applies to termination by the landlord.
+[2] A notice period of 6 months applies to termination by the tenant.
+[3] The rented property is in Chur.
+[4] The tenant is Luca Bianchi.
+[5] Service charges of CHF 895.00 per month are billed in addition to the rent.","1) When does the tenancy begin?
+2) In which city is the apartment located?
+3) What service charge is billed each month?
+4) Which party is the landlord?"
+"Rental agreement (ref. D0004)
+[1] Service charges of EUR 800.00 per month are billed in addition to the rent.
+[2] Seefeld Immobilien AG acts as landlord under this agreement.
+[3] The lease starts on 8 February 2027.
+[4] The monthly rent is EUR 7,600.00.
+[5] The fixed term ends on 21 March 2026.
+[6] The rented property is in Bern.
+[7] A notice period of 1 month applies to termination by the tenant.","1) How many rooms does the apartment have?
+2) What notice period applies when the landlord terminates the lease?
+3) Where is the rented property?
+4) On what date does the lease start?"
+"Rental agreement (ref. D0005)
+[1] Rent of CHF 1,200.00 is payable each month.
+[2] A notice period of 3 months applies to termination by the tenant.
+[3] The tenant pays a security deposit of CHF 67,250.00.
+[4] The landlord is Quellwasser Energie AG.
+[5] This agreement is concluded with Jonas Meier as tenant.
+[6] Service charges of CHF 180.00 per month are billed in addition to the rent.","1) Who is the landlord?
+2) What is the monthly rent?
+3) How much notice must the landlord give to end the lease?
+4) When does the fixed term end?"
+"Rental agreement (ref. D0006)
+[1] The tenant is Felix Graf.
+[2] The security deposit is CHF 91,500.00.
+[3] The landlord is Solvane Chimie SA.
+[4] The monthly rent is CHF 8,600.00.
+[5] The apartment is located in Winterthur.
+[6] The apartment has 4.5 rooms.","1) What is the monthly rent?
+2) On what date does the lease start?
+3) How much are the monthly service charges?
+4) How much is the security deposit?"
+"Rental agreement (ref. D0007)
+[1] A notice period of 2 months applies to termination by the landlord.
+[2] Nordlicht Software AG acts as landlord under this agreement.
+[3] The tenant is Jonas Meier.
+[4] The tenant pays a security deposit of CHF 88,250.00.
+[5] The apartment is located in Geneva.
+[6] The apartment has 3 rooms.
+[7] The lease starts on 19 December 2028.","1) What security deposit does the tenant pay?
+2) How much rent is due each month?
+3) Who is the landlord?
+4) How much are the monthly service charges?"
+"Rental agreement (ref. D0008)
+[1] The rented apartment consists of 4 rooms.
+[2] The tenant pays a security deposit of CHF 52,000.00.
+[3] The tenant is Camille Rochat.
+[4] The rented property is in Zurich.
+[5] The tenancy begins on 25 January 2026.
+[6] Calverio Software SA acts as landlord under this agreement.","1) How many rooms does the apartment have?
+2) How much rent is due each month?
+3) What notice period applies when the landlord terminates the lease?
+4) What security deposit does the tenant pay?"
+"Rental agreement (ref. D0009)
+[1] Falkenried Versicherung AG acts as landlord under this agreement.
+[2] The rented apartment consists of 3.5 rooms.
+[3] A notice period of 3 months applies to termination by the landlord.
+[4] This agreement is concluded with Emma Jaquet as tenant.
+[5] The lease starts on 10 July 2026.
+[6] The fixed term ends on 25 March 2028.
+[7] The monthly service charge is EUR 315.00.","1) Of how many rooms does the apartment consist?
+2) Where is the rented property?
+3) How much notice must the tenant give to end the lease?
+4) Who is the tenant?"
+"Rental agreement (ref. D0010)
+[1] Service charges of EUR 85.00 per month are billed in addition to the rent.
+[2] This agreement is concluded with Emma Jaquet as tenant.
+[3] The landlord is Corvatsch Medical GmbH.
+[4] The apartment is located in Chur.
+[5] The tenant may terminate the lease with 6 months notice.
+[6] The tenancy begins on 25 February 2028.
+[7] The apartment has 3 rooms.","1) What security deposit does the tenant pay?
+2) Until what date does the lease run?
+3) How much notice must the tenant give to end the lease?
+4) Who is the tenant?"
+"Rental agreement (ref. D0011)
+[1] Rent of CHF 1,650.00 is payable each month.
+[2] The apartment is located in Biel.
+[3] The lease runs until 9 March 2028.
+[4] The rented apartment consists of 2.5 rooms.
+[5] The lease starts on 12 February 2028.
+[6] This agreement is concluded with Marco Galli as tenant.","1) What security deposit does the tenant pay?
+2) What notice period applies when the tenant terminates the lease?
+3) On what date does the lease start?
+4) Where is the rented property?"
+"Rental agreement (ref. D0012)
+[1] Ronvaux Horlogerie SA acts as landlord under this agreement.
+[2] The security deposit is EUR 37,000.00.
+[3] The rented property is in Lucerne.
+[4] The landlord may terminate the lease with 6 months notice.
+[5] Service charges of EUR 890.00 per month are billed in addition to the rent.
+[6] The fixed term ends on 7 March 2026.","1) In which city is the apartment located?
+2) How much are the monthly service charges?
+3) What is the tenant's name?
+4) How many rooms does the apartment have?"
+"Rental agreement (ref. D0013)
+[1] The lease starts on 15 November 2028.
+[2] Steinacker Fracht AG acts as landlord under this agreement.
+[3] The rented apartment consists of 4.5 rooms.
+[4] The tenant may terminate the lease with 3 months notice.
+[5] Service charges of CHF 555.00 per month are billed in addition to the rent.
+[6] The fixed term ends on 8 May 2027.","1) How much notice must the tenant give to end the lease?
+2) In which city is the apartment located?
+3) What notice period applies when the landlord terminates the lease?
+4) When does the fixed term end?"
+"Rental agreement (ref. D0014)
+[1] The landlord may terminate the lease with 2 months notice.
+[2] The monthly rent is EUR 2,700.00.
+[3] The lease runs until 6 October 2027.
+[4] The landlord is Steinacker Fracht AG.
+[5] The tenant may terminate the lease with 3 months notice.
+[6] The rented property is in Bern.
+[7] The tenancy begins on 23 October 2026.","1) What notice period applies when the tenant terminates the lease?
+2) How many rooms does the apartment have?
+3) How much is the security deposit?
+4) Until what date does the lease run?"
+"Rental agreement (ref. D0015)
+[1] The security deposit is EUR 68,750.00.
+[2] The rented apartment consists of 4 rooms.
+[3] The landlord may terminate the lease with 6 months notice.
+[4] The tenant may terminate the lease with 3 months notice.
+[5] The fixed term ends on 27 July 2027.","1) What is the monthly rent?
+2) How many rooms does the apartment have?
+3) What notice period applies when the tenant terminates the lease?
+4) In which city is the apartment located?"
+"Rental agreement (ref. D0016)
+[1] The apartment has 4 rooms.
+[2] The landlord is Eschengrund Holz GmbH.
+[3] The fixed term ends on 21 October 2028.
+[4] Service charges of CHF 250.00 per month are billed in addition to the rent.
+[5] The lease starts on 3 April 2028.
+[6] The tenant is David Huber.
+[7] Rent of CHF 9,600.00 is payable each month.","1) How much is the security deposit?
+2) What service charge is billed each month?
+3) Who is the landlord?
+4) In which city is the apartment located?"
+"Rental agreement (ref. D0017)
+[1] The landlord is Greifenau Bau GmbH.
+[2] A notice period of 2 months applies to termination by the landlord.
+[3] The apartment has 4.5 rooms.
+[4] The rented property is in Winterthur.
+[5] The tenant may terminate the lease with 6 months notice.","1) What is the tenant's name?
+2) What notice period applies when the tenant terminates the lease?
+3) How much rent is due each month?
+4) Who is the landlord?"
+"Rental agreement (ref. D0018)
+[1] Service charges of EUR 820.00 per month are billed in addition to the rent.
+[2] The lease runs until 28 January 2026.
+[3] The tenant pays a security deposit of EUR 45,000.00.
+[4] Rivaz Conseil SA acts as landlord under this agreement.
+[5] The tenancy begins on 20 February 2026.
+[6] A notice period of 1 month applies to termination by the tenant.
+[7] This agreement is concluded with Luca Bianchi as tenant.","1) What is the tenant's name?
+2) How much rent is due each month?
+3) Until what date does the lease run?
+4) In which city is the apartment located?"
+"Rental agreement (ref. D0019)
+[1] The fixed term ends on 11 September 2028.
+[2] The lease starts on 6 August 2027.
+[3] The monthly rent is CHF 3,400.00.
+[4] Service charges of CHF 605.00 per month are billed in addition to the rent.
+[5] Larchwood Robotics Ltd acts as landlord under this agreement.","1) In which city is the apartment located?
+2) What service charge is billed each month?
+3) Who is the landlord?
+4) How much is the security deposit?"
+"Rental agreement (ref. D0020)
+[1] The apartment is located in Lucerne.
+[2] Service charges of CHF 720.00 per month are billed in addition to the rent.
+[3] The landlord may terminate the lease with 1 month notice.
+[4] Corvatsch Medical GmbH acts as landlord under this agreement.
+[5] This agreement is concluded with Louis Pittet as tenant.
+[6] Rent of CHF 6,800.00 is payable each month.","1) How much notice must the tenant give to end the lease?
+2) Of how many rooms does the apartment consist?
+3) What is the monthly rent?
+4) Who is the landlord?"
+"Rental agreement (ref. D0021)
+[1] A notice period of 6 months applies to termination by the tenant.
+[2] The tenancy begins on 14 August 2028.
+[3] Service charges of EUR 50.00 per month are billed in addition to the rent.
+[4] The rented apartment consists of 3 rooms.
+[5] The landlord may terminate the lease with 1 month notice.
+[6] This agreement is concluded with Antoine Perret as tenant.","1) What is the tenant's name?
+2) Who is the landlord?
+3) What is the monthly rent?
+4) Of how many rooms does the apartment consist?"
+"Rental agreement (ref. D0022)
+[1] The rented property is in Thun.
+[2] The lease runs until 23 September 2027.
+[3] The tenant pays a security deposit of CHF 44,250.00.
+[4] The lease starts on 11 August 2027.
+[5] This agreement is concluded with Emma Jaquet as tenant.
+[6] The landlord may terminate the lease with 3 months notice.
+[7] The tenant may terminate the lease with 1 month notice.","1) What notice period applies when the tenant terminates the lease?
+2) What is the monthly rent?
+3) How many rooms does the apartment have?
+4) In which city is the apartment located?"
+"Rental agreement (ref. D0023)
+[1] The tenant is Claire Girard.
+[2] The fixed term ends on 3 June 2026.
+[3] The tenant may terminate the lease with 2 months notice.
+[4] Service charges of CHF 650.00 per month are billed in addition to the rent.
+[5] The tenancy begins on 19 May 2027.
+[6] The rented apartment consists of 2.5 rooms.
+[7] The security deposit is CHF 42,250.00.","1) What notice period applies when the tenant terminates the lease?
+2) What security deposit does the tenant pay?
+3) Who is the landlord?
+4) In which city is the apartment located?"
+"Rental agreement (ref. D0024)
+[1] A notice period of 3 months applies to termination by the tenant.
+[2] The monthly rent is EUR 4,950.00.
+[3] The fixed term ends on 24 May 2027.
+[4] Val Sorda Alimentari SA acts as landlord under this agreement.
+[5] The monthly service charge is EUR 680.00.
+[6] The lease starts on 18 March 2028.
+[7] The rented apartment consists of 2.5 rooms.","1) Who is the tenant?
+2) What is the monthly rent?
+3) In which city is the apartment located?
+4) Until what date does the lease run?"
+"Rental agreement (ref. D0025)
+[1] The tenant is David Huber.
+[2] The rented property is in Chur.
+[3] The lease starts on 22 October 2026.
+[4] Service charges of CHF 660.00 per month are billed in addition to the rent.
+[5] The apartment has 5 rooms.","1) What service charge is billed each month?
+2) What is the tenant's name?
+3) Until what date does the lease run?
+4) What notice period applies when the landlord terminates the lease?"
+"Rental agreement (ref. D0026)
+[1] The monthly service charge is CHF 780.00.
+[2] This agreement is concluded with Nina Baumann as tenant.
+[3] The landlord is Nordlicht Software AG.
+[4] The landlord may terminate the lease with 3 months notice.
+[5] The tenancy begins on 2 March 2028.
+[6] The tenant may terminate the lease with 6 months notice.
+[7] The rented apartment consists of 5 rooms.","1) Who is the tenant?
+2) Until what date does the lease run?
+3) Of how many rooms does the apartment consist?
+4) What security deposit does the tenant pay?"
+"Rental agreement (ref. D0027)
+[1] This agreement is concluded with Felix Graf as tenant.
+[2] Service charges of CHF 385.00 per month are billed in addition to the rent.
+[3] Rent of CHF 7,400.00 is payable each month.
+[4] The rented apartment consists of 3 rooms.
+[5] The security deposit is CHF 12,250.00.
+[6] The landlord may terminate the lease with 2 months notice.","1) What service charge is billed each month?
+2) Until what date does the lease run?
+3) What notice period applies when the tenant terminates the lease?
+4) Who is the tenant?"
+"Rental agreement (ref. D0028)
+[1] The lease runs until 24 September 2027.
+[2] The rented property is in Chur.
+[3] The monthly rent is CHF 6,650.00.
+[4] Kieselbach Pharma AG acts as landlord under this agreement.
+[5] Service charges of CHF 95.00 per month are billed in addition to the rent.","1) Which party is the landlord?
+2) When does the tenancy begin?
+3) How much notice must the landlord give to end the lease?
+4) Until what date does the lease run?"
+"Rental agreement (ref. D0029)
+[1] The apartment is located in Fribourg.
+[2] The tenant may terminate the lease with 6 months notice.
+[3] The landlord is Calverio Software SA.
+[4] The monthly service charge is CHF 735.00.
+[5] A notice period of 3 months applies to termination by the landlord.
+[6] The fixed term ends on 11 July 2028.","1) In which city is the apartment located?
+2) What is the tenant's name?
+3) Who is the landlord?
+4) How many rooms does the apartment have?"
+"Rental agreement (ref. D0030)
+[1] The apartment is located in St. Gallen.
+[2] The tenant pays a security deposit of CHF 40,500.00.
+[3] The landlord may terminate the lease with 6 months notice.
+[4] The lease starts on 27 April 2028.
+[5] Rent of CHF 2,450.00 is payable each month.","1) What service charge is billed each month?
+2) What notice period applies when the landlord terminates the lease?
+3) Who is the landlord?
+4) How much rent is due each month?"
+"Employment contract (ref. D0031)
+[1] A probation period of 3 months is agreed.
+[2] During probation, either party may terminate with 60 days notice.
+[3] Kieselbach Pharma AG is the employer under this contract.
+[4] The employee is entitled to 25 vacation days per year.
+[5] Employment begins on 24 July 2028.
+[6] This contract is concluded with Hugo Chappuis as employee.
+[7] The employee is hired as laboratory technician.","1) What is the notice period after probation?
+2) What is the first working day?
+3) How many hours per week does the employee work?
+4) What probation period is agreed?"
+"Employment contract (ref. D0032)
+[1] Annual leave is 30 days.
+[2] A one-time signing bonus of CHF 1,700.00 is paid with the first salary.
+[3] The employee is Laura Schmid.
+[4] The probation period lasts 3 months.
+[5] The employee works 45 hours per week.
+[6] Employment begins on 24 October 2027.
+[7] The employee is hired as site supervisor.","1) How long is the probation period?
+2) How many hours per week does the employee work?
+3) How much notice is required once probation has ended?
+4) Who is the employer?"
+"Employment contract (ref. D0033)
+[1] Once probation has ended, either party may terminate with 6 months notice.
+[2] The employee works at the office in Lausanne.
+[3] A probation period of 3 months is agreed.
+[4] The employee is entitled to 25 vacation days per year.
+[5] The gross monthly salary is CHF 75,750.00.","1) How much is the signing bonus?
+2) What is the job title?
+3) How much notice is required once probation has ended?
+4) What probation period is agreed?"
+"Employment contract (ref. D0034)
+[1] Aurelio Tessuti SA is the employer under this contract.
+[2] Once probation has ended, either party may terminate with 2 months notice.
+[3] The gross monthly salary is EUR 21,750.00.
+[4] The notice period during the probation period is 30 days.
+[5] The position is procurement officer.
+[6] The employee is Simon Frei.","1) Where is the place of work?
+2) What is the gross monthly salary?
+3) What position is the employee hired for?
+4) How much is the signing bonus?"
+"Employment contract (ref. D0035)
+[1] The employee receives a gross salary of CHF 74,250.00 per month.
+[2] The notice period during the probation period is 5 days.
+[3] The employee receives a signing bonus of CHF 1,600.00.
+[4] The first working day is 12 May 2028.
+[5] The employee works at the office in Sion.
+[6] The employee is Lea Zimmermann.
+[7] The position is sales manager.","1) What probation period is agreed?
+2) What is the notice period during probation?
+3) In which city does the employee work?
+4) How much notice is required once probation has ended?"
+"Employment contract (ref. D0036)
+[1] The employee receives a signing bonus of EUR 5,050.00.
+[2] The position is logistics coordinator.
+[3] The weekly working time is 42 hours.
+[4] This contract is concluded with Laura Schmid as employee.
+[5] The notice period during the probation period is 45 days.","1) What is the weekly working time?
+2) How many vacation days does the employee get per year?
+3) What is the gross monthly salary?
+4) What position is the employee hired for?"
+"Employment contract (ref. D0037)
+[1] The employee is entitled to 30 vacation days per year.
+[2] Corvatsch Medical GmbH is the employer under this contract.
+[3] During probation, either party may terminate with 7 days notice.
+[4] Once probation has ended, either party may terminate with 1 month notice.
+[5] The gross monthly salary is EUR 92,000.00.
+[6] The employee is Nina Baumann.
+[7] The employee works at the office in Lucerne.","1) What signing bonus does the employee receive?
+2) What is the annual leave entitlement?
+3) Which company is the employer?
+4) What is the job title?"
+"Employment contract (ref. D0038)
+[1] During probation, either party may terminate with 20 days notice.
+[2] The position is sales manager.
+[3] The employee works 42 hours per week.
+[4] The employee is Thomas Gerber.
+[5] The employee works at the office in Lucerne.
+[6] The probation period lasts 3 months.","1) Who is the employer?
+2) Where is the place of work?
+3) What signing bonus does the employee receive?
+4) Who is the employee?"
+"Employment contract (ref. D0039)
+[1] The employer is Aurelio Tessuti SA.
+[2] The employee is entitled to 30 vacation days per year.
+[3] The gross monthly salary is CHF 73,000.00.
+[4] The probation period lasts 3 months.
+[5] During probation, either party may terminate with 7 days notice.
+[6] The weekly working time is 42 hours.","1) What position is the employee hired for?
+2) Which company is the employer?
+3) What is the notice period during probation?
+4) What signing bonus does the employee receive?"
+"Employment contract (ref. D0040)
+[1] The gross monthly salary is EUR 53,750.00.
+[2] This contract is concluded with Nina Baumann as employee.
+[3] The employer is Hartbruck Stahl AG.
+[4] The first working day is 14 January 2027.
+[5] During probation, either party may terminate with 20 days notice.
+[6] The employee receives a signing bonus of EUR 3,950.00.","1) What position is the employee hired for?
+2) How much is the employee paid per month before deductions?
+3) How much notice is required once probation has ended?
+4) Who is the employer?"
+"Employment contract (ref. D0041)
+[1] A one-time signing bonus of EUR 3,550.00 is paid with the first salary.
+[2] The probation period lasts 2 months.
+[3] The position is sales manager.
+[4] The employee is entitled to 22 vacation days per year.
+[5] The notice period during the probation period is 60 days.","1) What probation period is agreed?
+2) What is the gross monthly salary?
+3) What position is the employee hired for?
+4) Who is the employee?"
+"Employment contract (ref. D0042)
+[1] The probation period lasts 3 months.
+[2] After probation, the notice period is 6 months.
+[3] The employee is hired as procurement officer.
+[4] The employee is Emma Jaquet.
+[5] The first working day is 9 January 2027.","1) Who is the employee?
+2) What is the notice period during probation?
+3) What is the gross monthly salary?
+4) What probation period is agreed?"
+"Employment contract (ref. D0043)
+[1] The employee is Lea Zimmermann.
+[2] Falkenried Versicherung AG is the employer under this contract.
+[3] The first working day is 23 November 2027.
+[4] The employee is hired as logistics coordinator.
+[5] The weekly working time is 42 hours.
+[6] The gross monthly salary is EUR 51,250.00.
+[7] During probation, either party may terminate with 45 days notice.","1) What is the job title?
+2) What is the weekly working time?
+3) How much is the signing bonus?
+4) How long is the probation period?"
+"Employment contract (ref. D0044)
+[1] A probation period of 6 months is agreed.
+[2] A one-time signing bonus of EUR 2,500.00 is paid with the first salary.
+[3] The employee works 41 hours per week.
+[4] During probation, either party may terminate with 20 days notice.
+[5] The place of work is Thun.
+[6] Annual leave is 22 days.","1) How long is the probation period?
+2) In which city does the employee work?
+3) What is the job title?
+4) What is the gross monthly salary?"
+"Employment contract (ref. D0045)
+[1] The employee is entitled to 25 vacation days per year.
+[2] The employee is Giulia Bernasconi.
+[3] The employee receives a gross salary of EUR 51,750.00 per month.
+[4] The employee is hired as software engineer.
+[5] The place of work is Zurich.
+[6] The weekly working time is 38 hours.
+[7] The probation period lasts 6 months.","1) What is the weekly working time?
+2) Who is the employee?
+3) Who is the employer?
+4) What is the first working day?"
+"Employment contract (ref. D0046)
+[1] The employee is Emma Jaquet.
+[2] A probation period of 6 months is agreed.
+[3] The employee receives a signing bonus of EUR 9,250.00.
+[4] The employee is hired as financial analyst.
+[5] The weekly working time is 41 hours.","1) What is the annual leave entitlement?
+2) What is the gross monthly salary?
+3) How long is the probation period?
+4) How many hours per week does the employee work?"
+"Employment contract (ref. D0047)
+[1] The employee works 42 hours per week.
+[2] This contract is concluded with Marie Dubois as employee.
+[3] A probation period of 6 months is agreed.
+[4] The place of work is Chur.
+[5] A one-time signing bonus of CHF 9,350.00 is paid with the first salary.","1) How long is the probation period?
+2) When does the employment begin?
+3) In which city does the employee work?
+4) Which company is the employer?"
+"Employment contract (ref. D0048)
+[1] The employee receives a gross salary of EUR 56,500.00 per month.
+[2] Seefeld Immobilien AG is the employer under this contract.
+[3] The position is data engineer.
+[4] Once probation has ended, either party may terminate with 3 months notice.
+[5] The employee is Davide Moretti.
+[6] The notice period during the probation period is 14 days.","1) How long is the probation period?
+2) How much notice is required once probation has ended?
+3) Which company is the employer?
+4) How much is the signing bonus?"
+"Employment contract (ref. D0049)
+[1] A one-time signing bonus of EUR 6,900.00 is paid with the first salary.
+[2] The place of work is Winterthur.
+[3] The employer is Corvatsch Medical GmbH.
+[4] Employment begins on 13 March 2027.
+[5] The gross monthly salary is EUR 44,000.00.","1) What is the employee's name?
+2) How much notice is required once probation has ended?
+3) What is the first working day?
+4) In which city does the employee work?"
+"Employment contract (ref. D0050)
+[1] The employee is entitled to 27 vacation days per year.
+[2] The probation period lasts 1 month.
+[3] The notice period during the probation period is 14 days.
+[4] After probation, the notice period is 2 months.
+[5] The employee receives a gross salary of CHF 68,500.00 per month.
+[6] The employee works 40 hours per week.
+[7] This contract is concluded with Martina Colombo as employee.","1) How much is the employee paid per month before deductions?
+2) In which city does the employee work?
+3) What probation period is agreed?
+4) Which company is the employer?"
+"Employment contract (ref. D0051)
+[1] Helvar Systems GmbH is the employer under this contract.
+[2] The first working day is 27 February 2027.
+[3] The place of work is St. Gallen.
+[4] This contract is concluded with Marie Dubois as employee.
+[5] The probation period lasts 6 months.
+[6] The gross monthly salary is CHF 25,750.00.","1) What is the first working day?
+2) Who is the employee?
+3) What signing bonus does the employee receive?
+4) How much notice is required once probation has ended?"
+"Employment contract (ref. D0052)
+[1] The employee is hired as software engineer.
+[2] Mirabel Optique SA is the employer under this contract.
+[3] The employee is entitled to 30 vacation days per year.
+[4] A one-time signing bonus of CHF 5,850.00 is paid with the first salary.
+[5] The first working day is 16 October 2027.","1) What is the gross monthly salary?
+2) How much is the signing bonus?
+3) How long is the probation period?
+4) What position is the employee hired for?"
+"Employment contract (ref. D0053)
+[1] The weekly working time is 41 hours.
+[2] During probation, either party may terminate with 90 days notice.
+[3] After probation, the notice period is 3 months.
+[4] The employee receives a gross salary of EUR 20,750.00 per month.
+[5] The first working day is 26 June 2027.
+[6] A probation period of 1 month is agreed.","1) Who is the employer?
+2) What is the gross monthly salary?
+3) How much is the signing bonus?
+4) What is the notice period after probation?"
+"Employment contract (ref. D0054)
+[1] The employee receives a gross salary of CHF 59,000.00 per month.
+[2] The employee works 40 hours per week.
+[3] The place of work is Bellinzona.
+[4] Steinacker Fracht AG is the employer under this contract.
+[5] The notice period during the probation period is 30 days.","1) How many vacation days does the employee get per year?
+2) How many hours per week does the employee work?
+3) Where is the place of work?
+4) How much is the signing bonus?"
+"Employment contract (ref. D0055)
+[1] The place of work is Biel.
+[2] The employee is Martina Colombo.
+[3] Rivaz Conseil SA is the employer under this contract.
+[4] Employment begins on 20 February 2028.
+[5] The gross monthly salary is EUR 35,500.00.","1) Who is the employee?
+2) How many hours per week does the employee work?
+3) How much is the signing bonus?
+4) When does the employment begin?"
+"Employment contract (ref. D0056)
+[1] The employer is Calverio Software SA.
+[2] The employee receives a signing bonus of EUR 7,550.00.
+[3] A probation period of 6 months is agreed.
+[4] Employment begins on 10 October 2027.
+[5] The employee is entitled to 27 vacation days per year.
+[6] The employee receives a gross salary of EUR 35,000.00 per month.","1) What is the employee's name?
+2) Where is the place of work?
+3) What is the gross monthly salary?
+4) Who is the employer?"
+"Employment contract (ref. D0057)
+[1] The weekly working time is 38 hours.
+[2] The first working day is 1 January 2028.
+[3] The probation period lasts 1 month.
+[4] The employee receives a signing bonus of EUR 7,950.00.
+[5] Steinacker Fracht AG is the employer under this contract.
+[6] The gross monthly salary is EUR 23,500.00.
+[7] Once probation has ended, either party may terminate with 3 months notice.","1) How many vacation days does the employee get per year?
+2) How much is the employee paid per month before deductions?
+3) What is the first working day?
+4) How much notice is required during the probation period?"
+"Employment contract (ref. D0058)
+[1] The employee works at the office in Lucerne.
+[2] The probation period lasts 1 month.
+[3] A one-time signing bonus of CHF 2,300.00 is paid with the first salary.
+[4] The employee is hired as procurement officer.
+[5] Once probation has ended, either party may terminate with 6 months notice.
+[6] The notice period during the probation period is 20 days.
+[7] The employer is Uferweg Consulting AG.","1) What probation period is agreed?
+2) What is the weekly working time?
+3) What is the employee's name?
+4) What is the job title?"
+"Employment contract (ref. D0059)
+[1] The weekly working time is 38 hours.
+[2] The employee is Jonas Meier.
+[3] The gross monthly salary is CHF 14,750.00.
+[4] After probation, the notice period is 1 month.
+[5] A probation period of 3 months is agreed.
+[6] The employee receives a signing bonus of CHF 2,100.00.","1) Which company is the employer?
+2) How many hours per week does the employee work?
+3) What is the annual leave entitlement?
+4) How long is the probation period?"
+"Employment contract (ref. D0060)
+[1] After probation, the notice period is 2 months.
+[2] The employee receives a gross salary of EUR 73,000.00 per month.
+[3] Employment begins on 25 June 2028.
+[4] Quellwasser Energie AG is the employer under this contract.
+[5] The employee is hired as quality inspector.
+[6] The employee receives a signing bonus of EUR 6,500.00.","1) What is the job title?
+2) Who is the employer?
+3) What is the employee's name?
+4) How many vacation days does the employee get per year?"
+"Supplier invoice (ref. D0061)
+[1] The invoice is addressed to Hartbruck Stahl AG.
+[2] Payment is due on 12 May 2028.
+[3] The applicable VAT rate is 20%.
+[4] Early payment earns a discount of 2.5%.
+[5] The invoice is issued by Calverio Software SA.
+[6] The invoice number is INV-2027-17688.","1) Which company is the supplier?
+2) What was delivered under this invoice?
+3) At what rate is VAT applied?
+4) When was the invoice issued?"
+"Supplier invoice (ref. D0062)
+[1] The invoice covers the delivery of LED floodlights.
+[2] The invoice is issued by Corvatsch Medical GmbH.
+[3] The amount before VAT is EUR 28,500.00.
+[4] The invoice was issued on 6 February 2028.
+[5] The due date for payment is 1 October 2027.","1) How much discount is given for paying early?
+2) How much is the invoice before VAT?
+3) How much is the invoice including VAT?
+4) What goods does the invoice cover?"
+"Supplier invoice (ref. D0063)
+[1] The total amount payable is EUR 14,000.00.
+[2] Payment is due on 19 February 2027.
+[3] Early payment earns a discount of 4%.
+[4] The invoice was issued on 8 May 2028.
+[5] The goods invoiced are thermal label printers.
+[6] The related purchase order is PO-20752.
+[7] The invoice is issued by Wintermoos Hotels AG.","1) Which number does the invoice carry?
+2) How much is the invoice including VAT?
+3) What VAT rate is charged?
+4) Which purchase order does the invoice refer to?"
+"Supplier invoice (ref. D0064)
+[1] The invoice total including VAT is EUR 66,750.00.
+[2] The net amount is EUR 34,750.00.
+[3] This invoice carries the number INV-2028-53181.
+[4] The related purchase order is PO-55350.
+[5] The invoice is issued by Ronvaux Horlogerie SA.","1) What is the total amount payable?
+2) Which company is billed?
+3) What is the payment due date?
+4) Who issued the invoice?"
+"Supplier invoice (ref. D0065)
+[1] Early payment earns a discount of 4%.
+[2] Ronvaux Horlogerie SA is the supplier issuing this invoice.
+[3] The invoice total including VAT is EUR 91,500.00.
+[4] The invoice date is 10 December 2027.
+[5] The related purchase order is PO-45618.
+[6] The goods invoiced are stainless steel valves.
+[7] The invoice is addressed to Nordlicht Software AG.","1) Which number does the invoice carry?
+2) At what rate is VAT applied?
+3) What was delivered under this invoice?
+4) What is the invoice date?"
+"Supplier invoice (ref. D0066)
+[1] The net amount is CHF 40,000.00.
+[2] The invoice total including VAT is CHF 66,000.00.
+[3] The due date for payment is 23 March 2028.
+[4] The goods invoiced are ergonomic office chairs.
+[5] The invoice number is INV-2026-59557.
+[6] VAT is charged at 20%.
+[7] The invoice was issued on 26 November 2028.","1) What is the payment due date?
+2) What discount applies to early payment?
+3) What is the invoice number?
+4) What is the related purchase order number?"
+"Supplier invoice (ref. D0067)
+[1] Early payment earns a discount of 1.5%.
+[2] Payment is due on 27 December 2027.
+[3] This invoice carries the number INV-2026-23247.
+[4] The amount before VAT is EUR 67,000.00.
+[5] The invoice total including VAT is EUR 58,750.00.
+[6] The related purchase order is PO-12537.","1) Which company is the supplier?
+2) When was the invoice issued?
+3) What is the related purchase order number?
+4) What is the payment due date?"
+"Supplier invoice (ref. D0068)
+[1] The total amount payable is EUR 15,250.00.
+[2] The invoice number is INV-2027-23582.
+[3] The customer billed is Pizzo Chiaro Trasporti SA.
+[4] The invoice is issued by Nordlicht Software AG.
+[5] Early payment earns a discount of 2%.
+[6] The invoice date is 12 February 2027.","1) At what rate is VAT applied?
+2) Which number does the invoice carry?
+3) When was the invoice issued?
+4) Which purchase order does the invoice refer to?"
+"Supplier invoice (ref. D0069)
+[1] This invoice carries the number INV-2026-56866.
+[2] Early payment earns a discount of 1%.
+[3] The due date for payment is 7 February 2028.
+[4] VAT is charged at 2.6%.
+[5] The total amount payable is EUR 78,250.00.","1) What is the related purchase order number?
+2) Who issued the invoice?
+3) What VAT rate is charged?
+4) When is payment due?"
+"Supplier invoice (ref. D0070)
+[1] The invoice total including VAT is CHF 31,000.00.
+[2] The due date for payment is 24 February 2026.
+[3] The amount before VAT is CHF 29,250.00.
+[4] The invoice is issued by Eschengrund Holz GmbH.
+[5] The invoice is addressed to Pizzo Chiaro Trasporti SA.","1) What is the net amount?
+2) What goods does the invoice cover?
+3) Who is the invoice addressed to?
+4) When was the invoice issued?"
+"Supplier invoice (ref. D0071)
+[1] This invoice carries the number INV-2028-24196.
+[2] The amount before VAT is CHF 79,250.00.
+[3] The invoice date is 8 May 2028.
+[4] Payment is due on 4 October 2026.
+[5] The goods invoiced are thermal label printers.","1) When was the invoice issued?
+2) What goods does the invoice cover?
+3) How much is the invoice including VAT?
+4) Who issued the invoice?"
+"Supplier invoice (ref. D0072)
+[1] The invoice refers to purchase order PO-87224.
+[2] The invoice total including VAT is CHF 60,500.00.
+[3] Falkenried Versicherung AG is the supplier issuing this invoice.
+[4] The invoice covers the delivery of safety helmets.
+[5] The invoice was issued on 10 May 2026.
+[6] Early payment earns a discount of 4%.","1) What goods does the invoice cover?
+2) What is the invoice date?
+3) At what rate is VAT applied?
+4) Which number does the invoice carry?"
+"Supplier invoice (ref. D0073)
+[1] The total amount payable is EUR 28,250.00.
+[2] The invoice date is 17 May 2027.
+[3] The applicable VAT rate is 7.7%.
+[4] The invoice refers to purchase order PO-41309.
+[5] The due date for payment is 8 January 2027.
+[6] The customer billed is Mirabel Optique SA.
+[7] The invoice is issued by Montebre Trading SA.","1) What was delivered under this invoice?
+2) When is payment due?
+3) Who is the invoice addressed to?
+4) Which number does the invoice carry?"
+"Supplier invoice (ref. D0074)
+[1] The amount before VAT is EUR 62,250.00.
+[2] The customer billed is Oberfeld Druck GmbH.
+[3] The applicable VAT rate is 22%.
+[4] The invoice covers the delivery of industrial pressure sensors.
+[5] The invoice refers to purchase order PO-74726.
+[6] The invoice was issued on 7 January 2028.
+[7] The invoice is issued by Greifenau Bau GmbH.","1) What goods does the invoice cover?
+2) What is the net amount?
+3) What is the total amount payable?
+4) How much discount is given for paying early?"
+"Supplier invoice (ref. D0075)
+[1] The customer billed is Val Sorda Alimentari SA.
+[2] Ronvaux Horlogerie SA is the supplier issuing this invoice.
+[3] The related purchase order is PO-13945.
+[4] A discount of 5% applies to early payment.
+[5] The due date for payment is 24 August 2027.
+[6] The total amount payable is CHF 88,250.00.","1) What VAT rate is charged?
+2) Which company is the supplier?
+3) What is the total amount payable?
+4) When was the invoice issued?"
+"Supplier invoice (ref. D0076)
+[1] This invoice carries the number INV-2028-10974.
+[2] The customer billed is Montebre Trading SA.
+[3] Early payment earns a discount of 10%.
+[4] The total amount payable is EUR 34,250.00.
+[5] The applicable VAT rate is 7.7%.","1) Who is the invoice addressed to?
+2) What goods does the invoice cover?
+3) What is the related purchase order number?
+4) What is the total amount payable?"
+"Supplier invoice (ref. D0077)
+[1] The invoice covers the delivery of ergonomic office chairs.
+[2] The applicable VAT rate is 22%.
+[3] The net amount is EUR 91,250.00.
+[4] The total amount payable is EUR 26,250.00.
+[5] The due date for payment is 2 May 2026.","1) What is the total amount payable?
+2) What is the invoice date?
+3) What goods does the invoice cover?
+4) What is the invoice number?"
+"Supplier invoice (ref. D0078)
+[1] A discount of 5% applies to early payment.
+[2] The due date for payment is 3 August 2028.
+[3] The invoice refers to purchase order PO-67282.
+[4] The invoice was issued on 4 April 2027.
+[5] The invoice is issued by Ronvaux Horlogerie SA.
+[6] The total amount payable is EUR 54,000.00.","1) Who is the invoice addressed to?
+2) Which company is the supplier?
+3) What was delivered under this invoice?
+4) When was the invoice issued?"
+"Supplier invoice (ref. D0079)
+[1] This invoice carries the number INV-2028-67464.
+[2] The invoice date is 28 April 2028.
+[3] The net amount is EUR 46,500.00.
+[4] Payment is due on 13 March 2028.
+[5] The invoice total including VAT is EUR 43,000.00.","1) What discount applies to early payment?
+2) What is the related purchase order number?
+3) How much is the invoice including VAT?
+4) What is the net amount?"
+"Supplier invoice (ref. D0080)
+[1] The invoice number is INV-2028-11168.
+[2] The net amount is CHF 26,750.00.
+[3] The invoice is issued by Dufourstein Finanz AG.
+[4] The goods invoiced are safety helmets.
+[5] The invoice is addressed to Oberfeld Druck GmbH.
+[6] VAT is charged at 7.7%.","1) What is the invoice number?
+2) At what rate is VAT applied?
+3) How much is the invoice including VAT?
+4) What is the invoice date?"
+"Supplier invoice (ref. D0081)
+[1] The invoice covers the delivery of stainless steel valves.
+[2] The applicable VAT rate is 22%.
+[3] The customer billed is Falkenried Versicherung AG.
+[4] The invoice number is INV-2028-48985.
+[5] Brunnmatt Elektro GmbH is the supplier issuing this invoice.
+[6] Early payment earns a discount of 2%.
+[7] The invoice total including VAT is EUR 39,250.00.","1) How much discount is given for paying early?
+2) What VAT rate is charged?
+3) Which purchase order does the invoice refer to?
+4) What is the invoice date?"
+"Supplier invoice (ref. D0082)
+[1] The invoice was issued on 20 July 2026.
+[2] The total amount payable is CHF 13,750.00.
+[3] A discount of 2.5% applies to early payment.
+[4] Payment is due on 18 June 2026.
+[5] The customer billed is Eschengrund Holz GmbH.","1) Who issued the invoice?
+2) What discount applies to early payment?
+3) What is the total amount payable?
+4) Which purchase order does the invoice refer to?"
+"Supplier invoice (ref. D0083)
+[1] The total amount payable is EUR 56,000.00.
+[2] The applicable VAT rate is 20%.
+[3] A discount of 2% applies to early payment.
+[4] The customer billed is Aurelio Tessuti SA.
+[5] Payment is due on 1 August 2027.
+[6] The amount before VAT is EUR 60,250.00.
+[7] The related purchase order is PO-52130.","1) What discount applies to early payment?
+2) What is the invoice number?
+3) What is the related purchase order number?
+4) What goods does the invoice cover?"
+"Supplier invoice (ref. D0084)
+[1] The customer billed is Calverio Software SA.
+[2] Early payment earns a discount of 10%.
+[3] The invoice covers the delivery of safety helmets.
+[4] This invoice carries the number INV-2027-45864.
+[5] The net amount is CHF 79,500.00.
+[6] VAT is charged at 2.6%.
+[7] The invoice refers to purchase order PO-50171.","1) What is the payment due date?
+2) Which number does the invoice carry?
+3) What is the total amount payable?
+4) What is the net amount?"
+"Supplier invoice (ref. D0085)
+[1] The due date for payment is 13 October 2027.
+[2] A discount of 1% applies to early payment.
+[3] The applicable VAT rate is 20%.
+[4] The related purchase order is PO-13663.
+[5] The invoice was issued on 14 June 2028.","1) What is the invoice number?
+2) What was delivered under this invoice?
+3) What discount applies to early payment?
+4) When was the invoice issued?"
+"Supplier invoice (ref. D0086)
+[1] Early payment earns a discount of 1.5%.
+[2] Payment is due on 25 October 2026.
+[3] The invoice number is INV-2027-35636.
+[4] The invoice was issued on 24 May 2026.
+[5] Kieselbach Pharma AG is the supplier issuing this invoice.
+[6] The invoice is addressed to Seefeld Immobilien AG.
+[7] The applicable VAT rate is 7.7%.","1) Who issued the invoice?
+2) Which purchase order does the invoice refer to?
+3) How much is the invoice including VAT?
+4) At what rate is VAT applied?"
+"Supplier invoice (ref. D0087)
+[1] The due date for payment is 18 December 2026.
+[2] The related purchase order is PO-93996.
+[3] The net amount is EUR 29,500.00.
+[4] The invoice was issued on 3 September 2028.
+[5] A discount of 2.5% applies to early payment.
+[6] The applicable VAT rate is 19%.
+[7] The invoice number is INV-2028-80158.","1) Who issued the invoice?
+2) What is the invoice number?
+3) How much discount is given for paying early?
+4) What is the total amount payable?"
+"Supplier invoice (ref. D0088)
+[1] A discount of 10% applies to early payment.
+[2] The net amount is CHF 79,500.00.
+[3] Payment is due on 5 March 2027.
+[4] The related purchase order is PO-75733.
+[5] The invoice number is INV-2028-40407.
+[6] Kieselbach Pharma AG is the supplier issuing this invoice.
+[7] VAT is charged at 19%.","1) What goods does the invoice cover?
+2) At what rate is VAT applied?
+3) What is the invoice number?
+4) How much is the invoice including VAT?"
+"Supplier invoice (ref. D0089)
+[1] The customer billed is Ronvaux Horlogerie SA.
+[2] The invoice was issued on 6 October 2027.
+[3] A discount of 4% applies to early payment.
+[4] The amount before VAT is CHF 58,750.00.
+[5] The invoice total including VAT is CHF 48,750.00.
+[6] The invoice is issued by Lindenhof Treuhand AG.","1) What goods does the invoice cover?
+2) How much is the invoice before VAT?
+3) What discount applies to early payment?
+4) When is payment due?"
+"Supplier invoice (ref. D0090)
+[1] The invoice total including VAT is CHF 33,250.00.
+[2] The amount before VAT is CHF 94,250.00.
+[3] The applicable VAT rate is 8.1%.
+[4] Greifenau Bau GmbH is the supplier issuing this invoice.
+[5] The invoice number is INV-2027-87727.
+[6] The invoice refers to purchase order PO-40275.
+[7] The invoice date is 15 January 2026.","1) What is the payment due date?
+2) Which purchase order does the invoice refer to?
+3) At what rate is VAT applied?
+4) How much discount is given for paying early?"
+"Purchase order (ref. D0091)
+[1] The requested delivery date is 11 July 2027.
+[2] This order carries the number PO-82228.
+[3] The order was placed on 21 March 2027.
+[4] The unit price is EUR 540.00.
+[5] The delivery address is the warehouse in Basel.
+[6] The purchase order is placed by Bergkamm Analytics SA.
+[7] The vendor charges EUR 95.00 for shipping.","1) How long after delivery is payment due?
+2) Which company is the buyer?
+3) Which number does the order carry?
+4) Which vendor is the order placed with?"
+"Purchase order (ref. D0092)
+[1] The requested delivery date is 7 November 2028.
+[2] Payment is due 30 days after delivery.
+[3] The goods ordered are packaging film.
+[4] Ronvaux Horlogerie SA is the buyer.
+[5] Shipping costs of EUR 670.00 are charged.
+[6] Seefeld Immobilien AG is the vendor supplying the goods.","1) Who placed the purchase order?
+2) How many units are ordered?
+3) What is the order date?
+4) By when is delivery requested?"
+"Purchase order (ref. D0093)
+[1] The requested delivery date is 16 September 2027.
+[2] Payment is due 14 days after delivery.
+[3] The order was placed on 18 December 2026.
+[4] Each unit costs EUR 515.00.
+[5] The goods are to be delivered to the warehouse in Neuchatel.
+[6] The quantity ordered is 2060 units.","1) Which vendor is the order placed with?
+2) How much are the shipping costs?
+3) In which city is the delivery warehouse?
+4) What is the order date?"
+"Purchase order (ref. D0094)
+[1] The vendor charges CHF 380.00 for shipping.
+[2] Wintermoos Hotels AG is the vendor supplying the goods.
+[3] The purchase order is placed by Mirabel Optique SA.
+[4] The requested delivery date is 19 May 2027.
+[5] The payment term is 10 days from delivery.","1) What is the payment term?
+2) What is the order for?
+3) When was the order placed?
+4) By when is delivery requested?"
+"Purchase order (ref. D0095)
+[1] 3960 units are ordered.
+[2] This order carries the number PO-99998.
+[3] Brunnmatt Elektro GmbH is the vendor supplying the goods.
+[4] The requested delivery date is 4 April 2026.
+[5] The order was placed on 26 January 2028.
+[6] The payment term is 20 days from delivery.","1) How long after delivery is payment due?
+2) Who placed the purchase order?
+3) Who supplies the goods?
+4) What goods are ordered?"
+"Purchase order (ref. D0096)
+[1] Alpenrose Logistik AG is the vendor supplying the goods.
+[2] The order date is 10 May 2028.
+[3] The goods ordered are packaging film.
+[4] 1710 units are ordered.
+[5] Delivery is requested by 16 June 2028.
+[6] The vendor charges EUR 520.00 for shipping.
+[7] The purchase order is placed by Falkenried Versicherung AG.","1) When was the order placed?
+2) What is the unit price?
+3) How many units are ordered?
+4) What is the payment term?"
+"Purchase order (ref. D0097)
+[1] The order is placed with Alpenrose Logistik AG.
+[2] Shipping costs of CHF 220.00 are charged.
+[3] The purchase order is placed by Calverio Software SA.
+[4] The order was placed on 3 April 2027.
+[5] The purchase order number is PO-52219.
+[6] The quantity ordered is 2410 units.
+[7] Payment is due 20 days after delivery.","1) What is the unit price?
+2) How much are the shipping costs?
+3) Where are the goods to be delivered?
+4) Who supplies the goods?"
+"Purchase order (ref. D0098)
+[1] The purchase order number is PO-90725.
+[2] The unit price is CHF 810.00.
+[3] The order date is 26 July 2028.
+[4] The goods are to be delivered to the warehouse in Chur.
+[5] 4580 units are ordered.","1) What is the requested delivery date?
+2) What goods are ordered?
+3) What is the unit price?
+4) What is the order date?"
+"Purchase order (ref. D0099)
+[1] 2220 units are ordered.
+[2] The purchase order number is PO-47487.
+[3] Shipping costs of EUR 760.00 are charged.
+[4] Solvane Chimie SA is the buyer.
+[5] The goods ordered are medical gloves.","1) In which city is the delivery warehouse?
+2) What is the purchase order number?
+3) What quantity is ordered?
+4) What is the unit price?"
+"Purchase order (ref. D0100)
+[1] Each unit costs CHF 550.00.
+[2] The purchase order is placed by Oberfeld Druck GmbH.
+[3] Payment is due 60 days after delivery.
+[4] The requested delivery date is 17 February 2028.
+[5] The delivery address is the warehouse in Sion.
+[6] The quantity ordered is 4060 units.","1) What quantity is ordered?
+2) Who placed the purchase order?
+3) What goods are ordered?
+4) Who supplies the goods?"
+"Purchase order (ref. D0101)
+[1] The requested delivery date is 24 May 2026.
+[2] The order is placed with Helvar Systems GmbH.
+[3] The order was placed on 15 February 2027.
+[4] The goods ordered are medical gloves.
+[5] 2580 units are ordered.","1) What quantity is ordered?
+2) When was the order placed?
+3) Who placed the purchase order?
+4) What is the unit price?"
+"Purchase order (ref. D0102)
+[1] The quantity ordered is 510 units.
+[2] Shipping costs of CHF 380.00 are charged.
+[3] This order carries the number PO-47657.
+[4] Falkenried Versicherung AG is the buyer.
+[5] The order is placed with Dufourstein Finanz AG.","1) How much does each unit cost?
+2) By when is delivery requested?
+3) How many units are ordered?
+4) Which number does the order carry?"
+"Purchase order (ref. D0103)
+[1] The delivery address is the warehouse in Biel.
+[2] The purchase order number is PO-51223.
+[3] The quantity ordered is 840 units.
+[4] The purchase order is placed by Quellwasser Energie AG.
+[5] The order is placed with Steinacker Fracht AG.
+[6] The payment term is 7 days from delivery.
+[7] Shipping costs of EUR 545.00 are charged.","1) How much does each unit cost?
+2) What is the payment term?
+3) Who placed the purchase order?
+4) What is the order for?"
+"Purchase order (ref. D0104)
+[1] The order date is 19 November 2028.
+[2] This order carries the number PO-73138.
+[3] 4490 units are ordered.
+[4] The delivery address is the warehouse in Biel.
+[5] The order is for packaging film.
+[6] Nordlicht Software AG is the vendor supplying the goods.
+[7] The purchase order is placed by Mirabel Optique SA.","1) Where are the goods to be delivered?
+2) What is the requested delivery date?
+3) How long after delivery is payment due?
+4) What is the purchase order number?"
+"Purchase order (ref. D0105)
+[1] The order is for industrial pressure sensors.
+[2] The order was placed on 10 December 2026.
+[3] Delivery is requested by 1 June 2028.
+[4] The vendor charges EUR 230.00 for shipping.
+[5] Payment is due 14 days after delivery.","1) What is the order date?
+2) How much does each unit cost?
+3) What does the vendor charge for shipping?
+4) Who placed the purchase order?"
+"Purchase order (ref. D0106)
+[1] The vendor charges CHF 755.00 for shipping.
+[2] The unit price is CHF 870.00.
+[3] The order was placed on 23 April 2026.
+[4] Delivery is requested by 25 September 2027.
+[5] Payment is due 14 days after delivery.
+[6] Ronvaux Horlogerie SA is the buyer.","1) How much does each unit cost?
+2) Which vendor is the order placed with?
+3) By when is delivery requested?
+4) What is the order for?"
+"Purchase order (ref. D0107)
+[1] The order is for packaging film.
+[2] The requested delivery date is 2 November 2028.
+[3] Payment is due 14 days after delivery.
+[4] The order date is 24 October 2027.
+[5] The purchase order is placed by Wintermoos Hotels AG.","1) Which vendor is the order placed with?
+2) Which company is the buyer?
+3) Where are the goods to be delivered?
+4) By when is delivery requested?"
+"Purchase order (ref. D0108)
+[1] The order date is 16 February 2026.
+[2] Val Sorda Alimentari SA is the buyer.
+[3] Payment is due 60 days after delivery.
+[4] The quantity ordered is 1750 units.
+[5] The order is placed with Larchwood Robotics Ltd.
+[6] The goods ordered are printed circuit boards.","1) What is the requested delivery date?
+2) How much are the shipping costs?
+3) When was the order placed?
+4) Who supplies the goods?"
+"Purchase order (ref. D0109)
+[1] The requested delivery date is 26 March 2027.
+[2] The delivery address is the warehouse in Neuchatel.
+[3] 4560 units are ordered.
+[4] Each unit costs CHF 290.00.
+[5] Lindenhof Treuhand AG is the buyer.
+[6] Tannwald Maschinenbau AG is the vendor supplying the goods.","1) What does the vendor charge for shipping?
+2) What is the requested delivery date?
+3) What is the payment term?
+4) In which city is the delivery warehouse?"
+"Purchase order (ref. D0110)
+[1] Mirabel Optique SA is the vendor supplying the goods.
+[2] The unit price is EUR 720.00.
+[3] The goods are to be delivered to the warehouse in Chur.
+[4] Solvane Chimie SA is the buyer.
+[5] This order carries the number PO-79604.
+[6] The order was placed on 28 November 2026.
+[7] The requested delivery date is 14 January 2027.","1) How many units are ordered?
+2) In which city is the delivery warehouse?
+3) What does the vendor charge for shipping?
+4) Who placed the purchase order?"
+"Purchase order (ref. D0111)
+[1] 3640 units are ordered.
+[2] The vendor charges EUR 745.00 for shipping.
+[3] This order carries the number PO-15274.
+[4] The goods ordered are ergonomic office chairs.
+[5] The order date is 14 January 2027.
+[6] Delivery is requested by 10 January 2026.","1) What is the unit price?
+2) What does the vendor charge for shipping?
+3) What is the order for?
+4) Who placed the purchase order?"
+"Purchase order (ref. D0112)
+[1] Shipping costs of EUR 355.00 are charged.
+[2] The delivery address is the warehouse in Fribourg.
+[3] The requested delivery date is 12 December 2027.
+[4] Ronvaux Horlogerie SA is the vendor supplying the goods.
+[5] This order carries the number PO-55072.
+[6] Payment is due 10 days after delivery.
+[7] The order was placed on 23 September 2026.","1) Who placed the purchase order?
+2) Which vendor is the order placed with?
+3) What is the purchase order number?
+4) How many units are ordered?"
+"Purchase order (ref. D0113)
+[1] The quantity ordered is 930 units.
+[2] The order is placed with Eschengrund Holz GmbH.
+[3] The order was placed on 12 October 2028.
+[4] Payment is due 30 days after delivery.
+[5] The goods ordered are medical gloves.","1) What is the requested delivery date?
+2) In which city is the delivery warehouse?
+3) What quantity is ordered?
+4) What is the payment term?"
+"Purchase order (ref. D0114)
+[1] Each unit costs EUR 585.00.
+[2] The quantity ordered is 4400 units.
+[3] The goods ordered are laboratory glassware.
+[4] The payment term is 60 days from delivery.
+[5] The order was placed on 19 February 2028.","1) What is the order date?
+2) What is the payment term?
+3) What is the purchase order number?
+4) How much are the shipping costs?"
+"Purchase order (ref. D0115)
+[1] The vendor charges EUR 55.00 for shipping.
+[2] The requested delivery date is 11 November 2027.
+[3] Each unit costs EUR 620.00.
+[4] The payment term is 10 days from delivery.
+[5] The purchase order number is PO-76597.
+[6] The goods are to be delivered to the warehouse in St. Gallen.
+[7] The order is placed with Helvar Systems GmbH.","1) What is the order for?
+2) Which company is the buyer?
+3) How long after delivery is payment due?
+4) How much does each unit cost?"
+"Purchase order (ref. D0116)
+[1] The order is placed with Falkenried Versicherung AG.
+[2] The goods ordered are hydraulic hoses.
+[3] The requested delivery date is 14 July 2028.
+[4] The purchase order is placed by Aurelio Tessuti SA.
+[5] The quantity ordered is 2100 units.
+[6] Shipping costs of CHF 555.00 are charged.","1) What goods are ordered?
+2) What is the requested delivery date?
+3) How much does each unit cost?
+4) Which number does the order carry?"
+"Purchase order (ref. D0117)
+[1] The delivery address is the warehouse in Thun.
+[2] Delivery is requested by 15 December 2026.
+[3] The order is for solar panel mounting rails.
+[4] The payment term is 5 days from delivery.
+[5] The unit price is EUR 690.00.
+[6] The order was placed on 28 August 2028.","1) What goods are ordered?
+2) What is the purchase order number?
+3) How much does each unit cost?
+4) How much are the shipping costs?"
+"Purchase order (ref. D0118)
+[1] The vendor charges CHF 360.00 for shipping.
+[2] Delivery is requested by 26 December 2027.
+[3] The order date is 10 July 2026.
+[4] The purchase order number is PO-11108.
+[5] Dufourstein Finanz AG is the buyer.","1) Who placed the purchase order?
+2) Who supplies the goods?
+3) Where are the goods to be delivered?
+4) What is the purchase order number?"
+"Purchase order (ref. D0119)
+[1] The goods are to be delivered to the warehouse in Chur.
+[2] The unit price is EUR 280.00.
+[3] The vendor charges EUR 585.00 for shipping.
+[4] The order was placed on 24 July 2026.
+[5] The quantity ordered is 3970 units.","1) What is the payment term?
+2) What is the order date?
+3) What does the vendor charge for shipping?
+4) What is the requested delivery date?"
+"Purchase order (ref. D0120)
+[1] Shipping costs of EUR 150.00 are charged.
+[2] Mirabel Optique SA is the buyer.
+[3] The requested delivery date is 20 August 2026.
+[4] The unit price is EUR 530.00.
+[5] The quantity ordered is 2010 units.
+[6] The order is for medical gloves.","1) What quantity is ordered?
+2) What is the unit price?
+3) Which vendor is the order placed with?
+4) Where are the goods to be delivered?"
+"Insurance policy (ref. D0121)
+[1] A premium of CHF 8,650.00 is payable each year.
+[2] The insurer is Falkenried Versicherung AG.
+[3] The insurance cover expires on 21 January 2028.
+[4] The policy is issued to Anna Keller.
+[5] Cover is provided up to CHF 4,375,000.00.
+[6] The deadline for reporting a claim is 5 days after the incident.","1) What is the policy number?
+2) Up to what amount is cover provided?
+3) When does coverage end?
+4) How much of each claim does the policyholder bear?"
+"Insurance policy (ref. D0122)
+[1] A cancellation notice of 3 months before the end of the term is required.
+[2] The annual premium is CHF 8,450.00.
+[3] The insurance cover starts on 25 January 2026.
+[4] The policy is underwritten by Aurelio Tessuti SA.
+[5] The insured sum is CHF 225,000.00.
+[6] The insurance cover expires on 17 October 2027.","1) Which number does the policy carry?
+2) How much notice is required to cancel the policy?
+3) What is the deductible per claim?
+4) Who is the insurer?"
+"Insurance policy (ref. D0123)
+[1] The policy is issued to Pierre Favre.
+[2] The annual premium is CHF 6,650.00.
+[3] The insurance cover starts on 16 July 2028.
+[4] The insurance cover expires on 26 July 2026.
+[5] Cover is provided up to CHF 1,825,000.00.
+[6] The policy may be cancelled with 2 months notice before the end of the term.
+[7] The deductible per claim is CHF 175.00.","1) What cancellation notice applies?
+2) What is the policy number?
+3) Who is the insurer?
+4) How much of each claim does the policyholder bear?"
+"Insurance policy (ref. D0124)
+[1] The policyholder bears CHF 610.00 of each claim.
+[2] Cover is provided up to CHF 4,775,000.00.
+[3] The policy may be cancelled with 1 month notice before the end of the term.
+[4] The policyholder is Marie Dubois.
+[5] A premium of CHF 4,800.00 is payable each year.
+[6] The insurance cover starts on 22 March 2027.","1) What is the annual premium?
+2) Which number does the policy carry?
+3) When does coverage end?
+4) Up to what amount is cover provided?"
+"Insurance policy (ref. D0125)
+[1] The policyholder bears EUR 25.00 of each claim.
+[2] The deadline for reporting a claim is 10 days after the incident.
+[3] A cancellation notice of 1 month before the end of the term is required.
+[4] The policyholder is Marie Dubois.
+[5] The insurer is Calverio Software SA.
+[6] Coverage ends on 5 May 2027.
+[7] The policy number is POL-818017.","1) On what date does the insurance cover start?
+2) Up to what amount is cover provided?
+3) To whom is the policy issued?
+4) Which company underwrites the policy?"
+"Insurance policy (ref. D0126)
+[1] The insurance cover starts on 23 August 2026.
+[2] The policy may be cancelled with 3 months notice before the end of the term.
+[3] The annual premium is CHF 5,750.00.
+[4] The policyholder is Luca Bianchi.
+[5] Claims must be reported within 20 days.
+[6] Cover is provided up to CHF 1,700,000.00.","1) What is the policy number?
+2) What is the deadline for reporting a claim?
+3) When does coverage end?
+4) Who is the policyholder?"
+"Insurance policy (ref. D0127)
+[1] A cancellation notice of 2 months before the end of the term is required.
+[2] The insurance cover expires on 27 December 2026.
+[3] The annual premium is EUR 5,050.00.
+[4] The deductible per claim is EUR 225.00.
+[5] The policy number is POL-256206.
+[6] The policyholder is Felix Graf.
+[7] Coverage begins on 11 August 2027.","1) What is the policy number?
+2) Up to what amount is cover provided?
+3) Which company underwrites the policy?
+4) Who is the policyholder?"
+"Insurance policy (ref. D0128)
+[1] This policy carries the number POL-915823.
+[2] The deadline for reporting a claim is 5 days after the incident.
+[3] The policy is issued to Martina Colombo.
+[4] The insurance cover starts on 26 December 2026.
+[5] The insurer is Nordlicht Software AG.","1) Which number does the policy carry?
+2) On what date does the insurance cover expire?
+3) How much notice is required to cancel the policy?
+4) When does coverage begin?"
+"Insurance policy (ref. D0129)
+[1] The policy is issued to Felix Graf.
+[2] The insurance cover expires on 2 January 2028.
+[3] The insured sum is CHF 2,650,000.00.
+[4] The policyholder bears CHF 885.00 of each claim.
+[5] This policy carries the number POL-773602.
+[6] Claims must be reported within 30 days.
+[7] The insurer is Seefeld Immobilien AG.","1) To whom is the policy issued?
+2) How much notice is required to cancel the policy?
+3) What is the policy number?
+4) When does coverage begin?"
+"Insurance policy (ref. D0130)
+[1] The policyholder is Emma Jaquet.
+[2] Coverage ends on 13 April 2028.
+[3] This policy carries the number POL-561654.
+[4] The policy may be cancelled with 6 months notice before the end of the term.
+[5] The annual premium is CHF 6,550.00.
+[6] The deductible per claim is CHF 465.00.
+[7] Claims must be reported within 60 days.","1) When does coverage begin?
+2) Up to what amount is cover provided?
+3) To whom is the policy issued?
+4) On what date does the insurance cover expire?"
+"Insurance policy (ref. D0131)
+[1] The policyholder bears CHF 265.00 of each claim.
+[2] The policy is underwritten by Dufourstein Finanz AG.
+[3] The policy is issued to Nicolas Blanc.
+[4] Cover is provided up to CHF 1,500,000.00.
+[5] Coverage ends on 20 September 2028.
+[6] This policy carries the number POL-555627.
+[7] A premium of CHF 2,250.00 is payable each year.","1) To whom is the policy issued?
+2) When does coverage begin?
+3) What is the policy number?
+4) What cancellation notice applies?"
+"Insurance policy (ref. D0132)
+[1] Claims must be reported within 14 days.
+[2] The insured sum is EUR 550,000.00.
+[3] The policy is issued to Anna Keller.
+[4] Coverage ends on 7 February 2028.
+[5] A premium of EUR 7,450.00 is payable each year.
+[6] The policy is underwritten by Greifenau Bau GmbH.","1) On what date does the insurance cover start?
+2) When does coverage end?
+3) What cancellation notice applies?
+4) Up to what amount is cover provided?"
+"Insurance policy (ref. D0133)
+[1] The policyholder is Elena Conti.
+[2] The policy is underwritten by Oberfeld Druck GmbH.
+[3] A cancellation notice of 2 months before the end of the term is required.
+[4] Claims must be reported within 14 days.
+[5] A premium of CHF 4,200.00 is payable each year.","1) How much of each claim does the policyholder bear?
+2) When does coverage end?
+3) How much notice is required to cancel the policy?
+4) How much premium is payable each year?"
+"Insurance policy (ref. D0134)
+[1] The insurer is Eschengrund Holz GmbH.
+[2] The insurance cover starts on 11 January 2026.
+[3] The insurance cover expires on 27 May 2026.
+[4] The deductible per claim is CHF 50.00.
+[5] Claims must be reported within 7 days.
+[6] A cancellation notice of 1 month before the end of the term is required.","1) How much premium is payable each year?
+2) Up to what amount is cover provided?
+3) Who is the insurer?
+4) How much notice is required to cancel the policy?"
+"Insurance policy (ref. D0135)
+[1] This policy carries the number POL-193608.
+[2] Cover is provided up to CHF 3,625,000.00.
+[3] The insurer is Seefeld Immobilien AG.
+[4] The policy is issued to Felix Graf.
+[5] The deductible per claim is CHF 270.00.
+[6] A cancellation notice of 6 months before the end of the term is required.","1) How much notice is required to cancel the policy?
+2) How much premium is payable each year?
+3) Within what time must claims be reported?
+4) Up to what amount is cover provided?"
+"Insurance policy (ref. D0136)
+[1] The policyholder bears EUR 75.00 of each claim.
+[2] Cover is provided up to EUR 1,100,000.00.
+[3] The annual premium is EUR 8,500.00.
+[4] The policy may be cancelled with 2 months notice before the end of the term.
+[5] Coverage ends on 5 December 2026.
+[6] The policy is underwritten by Mirabel Optique SA.
+[7] The policyholder is Felix Graf.","1) On what date does the insurance cover expire?
+2) Who is the insurer?
+3) What is the deadline for reporting a claim?
+4) When does coverage begin?"
+"Insurance policy (ref. D0137)
+[1] A premium of CHF 4,800.00 is payable each year.
+[2] Claims must be reported within 30 days.
+[3] The insurance cover expires on 1 October 2027.
+[4] The policy may be cancelled with 2 months notice before the end of the term.
+[5] Cover is provided up to CHF 925,000.00.
+[6] The policyholder is Thomas Gerber.
+[7] The policy is underwritten by Pizzo Chiaro Trasporti SA.","1) How much of each claim does the policyholder bear?
+2) What is the policy number?
+3) Up to what amount is cover provided?
+4) Who is the policyholder?"
+"Insurance policy (ref. D0138)
+[1] The insurance cover starts on 8 October 2026.
+[2] Cover is provided up to EUR 4,675,000.00.
+[3] The insurer is Hartbruck Stahl AG.
+[4] A cancellation notice of 3 months before the end of the term is required.
+[5] Claims must be reported within 7 days.
+[6] A premium of EUR 1,450.00 is payable each year.","1) Which number does the policy carry?
+2) What is the insured sum?
+3) How much of each claim does the policyholder bear?
+4) How much premium is payable each year?"
+"Insurance policy (ref. D0139)
+[1] The policy is underwritten by Aurelio Tessuti SA.
+[2] This policy carries the number POL-705906.
+[3] The insurance cover expires on 23 February 2028.
+[4] The policyholder bears EUR 780.00 of each claim.
+[5] The policy is issued to Elena Conti.","1) What is the deadline for reporting a claim?
+2) On what date does the insurance cover start?
+3) Which number does the policy carry?
+4) On what date does the insurance cover expire?"
+"Insurance policy (ref. D0140)
+[1] The insurance cover starts on 21 January 2027.
+[2] The insured sum is EUR 1,750,000.00.
+[3] The deadline for reporting a claim is 14 days after the incident.
+[4] The policy is underwritten by Oberfeld Druck GmbH.
+[5] The deductible per claim is EUR 55.00.
+[6] A cancellation notice of 3 months before the end of the term is required.","1) Which number does the policy carry?
+2) On what date does the insurance cover expire?
+3) What cancellation notice applies?
+4) What is the insured sum?"
+"Insurance policy (ref. D0141)
+[1] The policy may be cancelled with 2 months notice before the end of the term.
+[2] The deductible per claim is CHF 830.00.
+[3] A premium of CHF 950.00 is payable each year.
+[4] The insurer is Oberfeld Druck GmbH.
+[5] Coverage ends on 22 November 2028.
+[6] Claims must be reported within 60 days.
+[7] The policy number is POL-304295.","1) When does coverage begin?
+2) On what date does the insurance cover expire?
+3) What is the insured sum?
+4) Which number does the policy carry?"
+"Insurance policy (ref. D0142)
+[1] This policy carries the number POL-235550.
+[2] The policy is issued to Thomas Gerber.
+[3] The insurer is Helvar Systems GmbH.
+[4] A premium of CHF 3,800.00 is payable each year.
+[5] A cancellation notice of 1 month before the end of the term is required.
+[6] Claims must be reported within 7 days.
+[7] The insurance cover expires on 2 September 2027.","1) To whom is the policy issued?
+2) Within what time must claims be reported?
+3) On what date does the insurance cover start?
+4) What is the insured sum?"
+"Insurance policy (ref. D0143)
+[1] Coverage begins on 28 April 2026.
+[2] The policy is issued to Nina Baumann.
+[3] The deadline for reporting a claim is 30 days after the incident.
+[4] The insurance cover expires on 20 August 2027.
+[5] The deductible per claim is CHF 320.00.
+[6] The policy is underwritten by Uferweg Consulting AG.","1) What is the policy number?
+2) Within what time must claims be reported?
+3) When does coverage end?
+4) How much premium is payable each year?"
+"Insurance policy (ref. D0144)
+[1] This policy carries the number POL-326792.
+[2] The annual premium is CHF 7,100.00.
+[3] Cover is provided up to CHF 4,075,000.00.
+[4] Coverage ends on 27 December 2026.
+[5] The insurance cover starts on 20 December 2026.
+[6] The deadline for reporting a claim is 5 days after the incident.","1) How much of each claim does the policyholder bear?
+2) Within what time must claims be reported?
+3) What is the insured sum?
+4) Who is the insurer?"
+"Insurance policy (ref. D0145)
+[1] The insurer is Pizzo Chiaro Trasporti SA.
+[2] The insurance cover starts on 27 October 2027.
+[3] The deadline for reporting a claim is 5 days after the incident.
+[4] The insured sum is EUR 125,000.00.
+[5] A cancellation notice of 6 months before the end of the term is required.
+[6] The deductible per claim is EUR 825.00.
+[7] Coverage ends on 17 August 2026.","1) What cancellation notice applies?
+2) How much of each claim does the policyholder bear?
+3) What is the policy number?
+4) How much premium is payable each year?"
+"Insurance policy (ref. D0146)
+[1] The policy may be cancelled with 6 months notice before the end of the term.
+[2] The policyholder bears EUR 415.00 of each claim.
+[3] The deadline for reporting a claim is 10 days after the incident.
+[4] The policy is issued to Nina Baumann.
+[5] The insurer is Val Sorda Alimentari SA.
+[6] The policy number is POL-494527.
+[7] Coverage ends on 18 April 2026.","1) What is the annual premium?
+2) Who is the policyholder?
+3) How much of each claim does the policyholder bear?
+4) Up to what amount is cover provided?"
+"Insurance policy (ref. D0147)
+[1] A premium of EUR 2,400.00 is payable each year.
+[2] The policy is issued to Giulia Bernasconi.
+[3] A cancellation notice of 2 months before the end of the term is required.
+[4] Claims must be reported within 60 days.
+[5] The policy is underwritten by Quellwasser Energie AG.
+[6] Coverage ends on 26 November 2026.
+[7] Cover is provided up to EUR 1,025,000.00.","1) When does coverage begin?
+2) What is the annual premium?
+3) What is the policy number?
+4) Up to what amount is cover provided?"
+"Insurance policy (ref. D0148)
+[1] The deductible per claim is CHF 80.00.
+[2] Cover is provided up to CHF 2,850,000.00.
+[3] Coverage begins on 18 October 2028.
+[4] The insurer is Corvatsch Medical GmbH.
+[5] The insurance cover expires on 28 February 2028.","1) On what date does the insurance cover expire?
+2) What is the annual premium?
+3) How much notice is required to cancel the policy?
+4) Which company underwrites the policy?"
+"Insurance policy (ref. D0149)
+[1] The insured sum is CHF 2,975,000.00.
+[2] Claims must be reported within 7 days.
+[3] The policy is underwritten by Brunnmatt Elektro GmbH.
+[4] The insurance cover expires on 1 December 2027.
+[5] This policy carries the number POL-866161.","1) Up to what amount is cover provided?
+2) Who is the policyholder?
+3) What is the deadline for reporting a claim?
+4) How much premium is payable each year?"
+"Insurance policy (ref. D0150)
+[1] Coverage begins on 2 May 2027.
+[2] The policy number is POL-132792.
+[3] Coverage ends on 25 April 2027.
+[4] Claims must be reported within 10 days.
+[5] A cancellation notice of 6 months before the end of the term is required.
+[6] The deductible per claim is EUR 375.00.
+[7] The policy is underwritten by Quellwasser Energie AG.","1) What is the insured sum?
+2) To whom is the policy issued?
+3) On what date does the insurance cover start?
+4) How much of each claim does the policyholder bear?"
+"IT service agreement (ref. D0151)
+[1] All data is stored in data centres in Austria.
+[2] The service starts on 24 January 2026.
+[3] Notice of non-renewal must be given 60 days before the term ends.
+[4] The monthly service fee is CHF 5,100.00.
+[5] The provider guarantees 99.0% availability per month.
+[6] If uptime falls below the guarantee, the client receives a service credit of 10% of the monthly fee.","1) How much is the setup fee?
+2) Who is the client?
+3) How much notice is needed to prevent renewal?
+4) What is the monthly service fee?"
+"IT service agreement (ref. D0152)
+[1] Customer data is hosted in the Netherlands.
+[2] If uptime falls below the guarantee, the client receives a service credit of 3% of the monthly fee.
+[3] The guaranteed monthly uptime is 99.95%.
+[4] The initial contract term is 48 months.
+[5] The monthly service fee is CHF 2,200.00.","1) What is the initial contract term?
+2) When does the service start?
+3) How much is the setup fee?
+4) What uptime is guaranteed?"
+"IT service agreement (ref. D0153)
+[1] The client is Alpenrose Logistik AG.
+[2] The guaranteed monthly uptime is 99.5%.
+[3] Critical incidents receive a response within 2 hours.
+[4] The response time for normal incidents is 12 hours.
+[5] The service commencement date is 27 May 2026.","1) How quickly are critical incidents responded to?
+2) How much is the setup fee?
+3) Who is the service provider?
+4) What is the response time for normal incidents?"
+"IT service agreement (ref. D0154)
+[1] The agreement runs for an initial term of 24 months.
+[2] The response time for normal incidents is 2 hours.
+[3] The provider charges CHF 5,100.00 once for setup.
+[4] The service provider is Mirabel Optique SA.
+[5] The provider guarantees 99.0% availability per month.","1) Which company provides the service?
+2) Where is customer data hosted?
+3) What is the response time for normal incidents?
+4) What is the monthly service fee?"
+"IT service agreement (ref. D0155)
+[1] The response time for critical incidents is 12 hours.
+[2] Notice of non-renewal must be given 90 days before the term ends.
+[3] The service starts on 10 January 2028.
+[4] The service provider is Falkenried Versicherung AG.
+[5] The response time for normal incidents is 2 hours.
+[6] The guaranteed monthly uptime is 99.0%.
+[7] The client pays EUR 3,100.00 per month for the service.","1) What is the response time for normal incidents?
+2) To which company is the service provided?
+3) How quickly are critical incidents responded to?
+4) How long is the initial term of the agreement?"
+"IT service agreement (ref. D0156)
+[1] The response time for normal incidents is 12 hours.
+[2] The provider charges EUR 3,300.00 once for setup.
+[3] A service credit of 5% of the monthly fee applies when the uptime guarantee is missed.
+[4] To prevent renewal, notice is required 5 days before expiry.
+[5] The agreement runs for an initial term of 48 months.","1) How quickly are critical incidents responded to?
+2) Who is the client?
+3) How much notice is needed to prevent renewal?
+4) How much credit does the client receive when uptime falls below the guarantee?"
+"IT service agreement (ref. D0157)
+[1] The service is provided to Montebre Trading SA.
+[2] Bergkamm Analytics SA provides the service.
+[3] All data is stored in data centres in Italy.
+[4] A one-time setup fee of CHF 2,650.00 is charged.
+[5] The service commencement date is 26 November 2026.","1) How much does the client pay per month?
+2) When does the service start?
+3) Which company provides the service?
+4) How quickly are critical incidents responded to?"
+"IT service agreement (ref. D0158)
+[1] Customer data is hosted in Ireland.
+[2] A service credit of 1% of the monthly fee applies when the uptime guarantee is missed.
+[3] Tannwald Maschinenbau AG provides the service.
+[4] The guaranteed monthly uptime is 99.9%.
+[5] To prevent renewal, notice is required 60 days before expiry.
+[6] Critical incidents receive a response within 2 hours.
+[7] The service is provided to Helvar Systems GmbH.","1) How much notice is needed to prevent renewal?
+2) What is the response time for normal incidents?
+3) How long is the initial term of the agreement?
+4) Who is the service provider?"
+"IT service agreement (ref. D0159)
+[1] The initial contract term is 12 months.
+[2] The response time for normal incidents is 48 hours.
+[3] The client is Montebre Trading SA.
+[4] A one-time setup fee of EUR 2,550.00 is charged.
+[5] If uptime falls below the guarantee, the client receives a service credit of 1.5% of the monthly fee.
+[6] Eschengrund Holz GmbH provides the service.
+[7] Notice of non-renewal must be given 7 days before the term ends.","1) Which company provides the service?
+2) When does the service start?
+3) How quickly are critical incidents responded to?
+4) How much notice is needed to prevent renewal?"
+"IT service agreement (ref. D0160)
+[1] If uptime falls below the guarantee, the client receives a service credit of 4% of the monthly fee.
+[2] The service provider is Lindenhof Treuhand AG.
+[3] The monthly service fee is CHF 900.00.
+[4] To prevent renewal, notice is required 60 days before expiry.
+[5] The service starts on 3 August 2027.
+[6] The guaranteed monthly uptime is 99.95%.
+[7] Customer data is hosted in Italy.","1) What is the service commencement date?
+2) In which country is the data stored?
+3) What is the initial contract term?
+4) How much is the setup fee?"
+"IT service agreement (ref. D0161)
+[1] A one-time setup fee of CHF 6,250.00 is charged.
+[2] The service is provided to Uferweg Consulting AG.
+[3] The response time for normal incidents is 12 hours.
+[4] The service provider is Dufourstein Finanz AG.
+[5] The provider guarantees 99.9% availability per month.","1) Which company provides the service?
+2) How much does the client pay per month?
+3) What uptime is guaranteed?
+4) How much notice is needed to prevent renewal?"
+"IT service agreement (ref. D0162)
+[1] The monthly service fee is CHF 7,600.00.
+[2] The provider guarantees 99.5% availability per month.
+[3] The client is Falkenried Versicherung AG.
+[4] A one-time setup fee of CHF 6,000.00 is charged.
+[5] Normal incidents receive a response within 8 hours.
+[6] If uptime falls below the guarantee, the client receives a service credit of 3% of the monthly fee.
+[7] Notice of non-renewal must be given 45 days before the term ends.","1) How much credit does the client receive when uptime falls below the guarantee?
+2) Who is the service provider?
+3) In which country is the data stored?
+4) How much notice is needed to prevent renewal?"
+"IT service agreement (ref. D0163)
+[1] A one-time setup fee of EUR 4,900.00 is charged.
+[2] A service credit of 4% of the monthly fee applies when the uptime guarantee is missed.
+[3] Normal incidents receive a response within 2 hours.
+[4] Customer data is hosted in Italy.
+[5] The client is Rivaz Conseil SA.
+[6] The provider guarantees 99.0% availability per month.
+[7] The client pays EUR 1,850.00 per month for the service.","1) How quickly are normal incidents responded to?
+2) How quickly are critical incidents responded to?
+3) When does the service start?
+4) How much is the setup fee?"
+"IT service agreement (ref. D0164)
+[1] All data is stored in data centres in Germany.
+[2] The service starts on 18 February 2027.
+[3] Notice of non-renewal must be given 20 days before the term ends.
+[4] The provider guarantees 99.9% availability per month.
+[5] Normal incidents receive a response within 2 hours.
+[6] The service is provided to Montebre Trading SA.
+[7] The initial contract term is 12 months.","1) When does the service start?
+2) Who is the service provider?
+3) How much credit does the client receive when uptime falls below the guarantee?
+4) What monthly availability does the provider guarantee?"
+"IT service agreement (ref. D0165)
+[1] The client pays EUR 3,350.00 per month for the service.
+[2] The agreement runs for an initial term of 48 months.
+[3] The provider guarantees 99.95% availability per month.
+[4] The service provider is Alpenrose Logistik AG.
+[5] The provider charges EUR 8,650.00 once for setup.
+[6] If uptime falls below the guarantee, the client receives a service credit of 4% of the monthly fee.","1) What is the service commencement date?
+2) Who is the client?
+3) What one-time fee is charged for setup?
+4) Who is the service provider?"
+"IT service agreement (ref. D0166)
+[1] The response time for critical incidents is 1 hour.
+[2] All data is stored in data centres in the Netherlands.
+[3] Normal incidents receive a response within 24 hours.
+[4] The service provider is Dufourstein Finanz AG.
+[5] To prevent renewal, notice is required 60 days before expiry.
+[6] The initial contract term is 18 months.","1) What monthly availability does the provider guarantee?
+2) Who is the service provider?
+3) Where is customer data hosted?
+4) Who is the client?"
+"IT service agreement (ref. D0167)
+[1] The service starts on 15 August 2028.
+[2] The agreement runs for an initial term of 48 months.
+[3] Customer data is hosted in Germany.
+[4] Notice of non-renewal must be given 5 days before the term ends.
+[5] Normal incidents receive a response within 24 hours.
+[6] Nordlicht Software AG provides the service.
+[7] The monthly service fee is CHF 3,850.00.","1) How quickly are normal incidents responded to?
+2) What is the monthly service fee?
+3) To which company is the service provided?
+4) What uptime is guaranteed?"
+"IT service agreement (ref. D0168)
+[1] All data is stored in data centres in Switzerland.
+[2] The response time for critical incidents is 4 hours.
+[3] The service is provided to Oberfeld Druck GmbH.
+[4] The guaranteed monthly uptime is 99.0%.
+[5] Alpenrose Logistik AG provides the service.","1) How much does the client pay per month?
+2) How quickly are normal incidents responded to?
+3) How quickly are critical incidents responded to?
+4) Who is the client?"
+"IT service agreement (ref. D0169)
+[1] A one-time setup fee of EUR 9,350.00 is charged.
+[2] The service commencement date is 23 April 2028.
+[3] The response time for critical incidents is 24 hours.
+[4] The agreement runs for an initial term of 60 months.
+[5] Customer data is hosted in Austria.
+[6] Nordlicht Software AG provides the service.","1) Which company provides the service?
+2) What service credit applies if the uptime guarantee is missed?
+3) Who is the client?
+4) What one-time fee is charged for setup?"
+"IT service agreement (ref. D0170)
+[1] The service is provided to Brunnmatt Elektro GmbH.
+[2] The client pays EUR 9,500.00 per month for the service.
+[3] Falkenried Versicherung AG provides the service.
+[4] The response time for critical incidents is 1 hour.
+[5] To prevent renewal, notice is required 10 days before expiry.
+[6] The response time for normal incidents is 4 hours.
+[7] The initial contract term is 48 months.","1) To which company is the service provided?
+2) How much notice is needed to prevent renewal?
+3) How much credit does the client receive when uptime falls below the guarantee?
+4) What one-time fee is charged for setup?"
+"IT service agreement (ref. D0171)
+[1] The client pays EUR 7,750.00 per month for the service.
+[2] The response time for critical incidents is 8 hours.
+[3] The service is provided to Helvar Systems GmbH.
+[4] The guaranteed monthly uptime is 99.9%.
+[5] Customer data is hosted in Austria.","1) What is the response time for critical incidents?
+2) Where is customer data hosted?
+3) What is the response time for normal incidents?
+4) How long before the term ends must notice of non-renewal be given?"
+"IT service agreement (ref. D0172)
+[1] A one-time setup fee of EUR 7,350.00 is charged.
+[2] Critical incidents receive a response within 1 hour.
+[3] The response time for normal incidents is 24 hours.
+[4] The client pays EUR 3,450.00 per month for the service.
+[5] All data is stored in data centres in Austria.
+[6] The service provider is Lindenhof Treuhand AG.
+[7] The agreement runs for an initial term of 18 months.","1) To which company is the service provided?
+2) What service credit applies if the uptime guarantee is missed?
+3) What is the response time for normal incidents?
+4) Which company provides the service?"
+"IT service agreement (ref. D0173)
+[1] The initial contract term is 12 months.
+[2] A one-time setup fee of CHF 6,950.00 is charged.
+[3] The service starts on 26 May 2028.
+[4] All data is stored in data centres in Germany.
+[5] The response time for critical incidents is 24 hours.
+[6] The guaranteed monthly uptime is 99.9%.
+[7] A service credit of 5% of the monthly fee applies when the uptime guarantee is missed.","1) How much does the client pay per month?
+2) What monthly availability does the provider guarantee?
+3) Who is the service provider?
+4) In which country is the data stored?"
+"IT service agreement (ref. D0174)
+[1] The response time for normal incidents is 12 hours.
+[2] A service credit of 10% of the monthly fee applies when the uptime guarantee is missed.
+[3] The response time for critical incidents is 8 hours.
+[4] The provider guarantees 99.95% availability per month.
+[5] A one-time setup fee of EUR 7,150.00 is charged.","1) What uptime is guaranteed?
+2) What is the response time for critical incidents?
+3) How much does the client pay per month?
+4) Who is the client?"
+"IT service agreement (ref. D0175)
+[1] The monthly service fee is EUR 9,850.00.
+[2] The initial contract term is 48 months.
+[3] The client is Greifenau Bau GmbH.
+[4] The response time for normal incidents is 8 hours.
+[5] The service provider is Larchwood Robotics Ltd.","1) How much does the client pay per month?
+2) How quickly are normal incidents responded to?
+3) How much is the setup fee?
+4) What service credit applies if the uptime guarantee is missed?"
+"IT service agreement (ref. D0176)
+[1] A one-time setup fee of CHF 6,850.00 is charged.
+[2] The service commencement date is 1 February 2028.
+[3] The client is Bergkamm Analytics SA.
+[4] The client pays CHF 8,550.00 per month for the service.
+[5] The guaranteed monthly uptime is 99.95%.
+[6] A service credit of 5% of the monthly fee applies when the uptime guarantee is missed.","1) How much credit does the client receive when uptime falls below the guarantee?
+2) What is the initial contract term?
+3) Which company provides the service?
+4) What is the monthly service fee?"
+"IT service agreement (ref. D0177)
+[1] The client is Uferweg Consulting AG.
+[2] Calverio Software SA provides the service.
+[3] All data is stored in data centres in Sweden.
+[4] Normal incidents receive a response within 1 hour.
+[5] A service credit of 4% of the monthly fee applies when the uptime guarantee is missed.
+[6] Notice of non-renewal must be given 14 days before the term ends.
+[7] The service starts on 9 August 2028.","1) What is the response time for critical incidents?
+2) How quickly are normal incidents responded to?
+3) What uptime is guaranteed?
+4) Where is customer data hosted?"
+"IT service agreement (ref. D0178)
+[1] The client is Solvane Chimie SA.
+[2] Normal incidents receive a response within 8 hours.
+[3] To prevent renewal, notice is required 5 days before expiry.
+[4] The provider guarantees 99.5% availability per month.
+[5] The client pays CHF 5,800.00 per month for the service.","1) Who is the client?
+2) What one-time fee is charged for setup?
+3) How much credit does the client receive when uptime falls below the guarantee?
+4) What is the response time for normal incidents?"
+"IT service agreement (ref. D0179)
+[1] The service starts on 17 January 2026.
+[2] The provider guarantees 99.0% availability per month.
+[3] All data is stored in data centres in Germany.
+[4] If uptime falls below the guarantee, the client receives a service credit of 1% of the monthly fee.
+[5] The client is Uferweg Consulting AG.
+[6] The response time for normal incidents is 1 hour.","1) How much credit does the client receive when uptime falls below the guarantee?
+2) How much is the setup fee?
+3) What uptime is guaranteed?
+4) How quickly are critical incidents responded to?"
+"IT service agreement (ref. D0180)
+[1] The agreement runs for an initial term of 24 months.
+[2] Notice of non-renewal must be given 14 days before the term ends.
+[3] The service starts on 9 May 2027.
+[4] The monthly service fee is EUR 7,350.00.
+[5] Critical incidents receive a response within 12 hours.","1) How much is the setup fee?
+2) What is the initial contract term?
+3) How much notice is needed to prevent renewal?
+4) What uptime is guaranteed?"
+"Shipping notice (ref. D0181)
+[1] Delivery is expected on 9 July 2026.
+[2] The shipment is handled by Tannwald Maschinenbau AG.
+[3] The goods are delivered to Bern.
+[4] The tracking number is TRK-85878290.
+[5] The shipment weighs 907 kg in total.
+[6] The shipment is insured for EUR 47,500.00.","1) From where does the shipment depart?
+2) Under which number can the shipment be tracked?
+3) Of how many packages does the shipment consist?
+4) When is delivery expected?"
+"Shipping notice (ref. D0182)
+[1] The goods are delivered to Sion.
+[2] The shipment weighs 3320 kg in total.
+[3] The tracking number is TRK-92207382.
+[4] 2 packages are included in the shipment.
+[5] The goods were dispatched on 26 September 2028.
+[6] The carrier is Greifenau Bau GmbH.
+[7] The shipment departs from Lucerne.","1) What is the expected delivery date?
+2) What is the tracking number?
+3) Which carrier handles the shipment?
+4) Which company ships the goods?"
+"Shipping notice (ref. D0183)
+[1] The shipment consists of 38 packages.
+[2] The insured value of the goods is CHF 35,250.00.
+[3] The goods were dispatched on 16 January 2028.
+[4] The tracking number is TRK-69118049.
+[5] The goods are consigned to Quellwasser Energie AG.
+[6] Delivery is expected on 10 September 2026.","1) Which company ships the goods?
+2) What is the dispatch date?
+3) What is the tracking number?
+4) Which carrier handles the shipment?"
+"Shipping notice (ref. D0184)
+[1] The carrier is Aurelio Tessuti SA.
+[2] The goods were dispatched on 23 October 2028.
+[3] Delivery is expected on 24 February 2028.
+[4] The shipment consists of 29 packages.
+[5] The goods are consigned to Val Sorda Alimentari SA.
+[6] The shipment can be tracked under TRK-49582281.","1) When were the goods dispatched?
+2) Under which number can the shipment be tracked?
+3) For what amount is the shipment insured?
+4) Which company ships the goods?"
+"Shipping notice (ref. D0185)
+[1] 42 packages are included in the shipment.
+[2] The goods are delivered to Fribourg.
+[3] The total weight is 1480 kg.
+[4] The goods were dispatched on 25 March 2026.
+[5] The sender is Seefeld Immobilien AG.","1) What is the insured value of the goods?
+2) To which city are the goods delivered?
+3) When were the goods dispatched?
+4) What is the place of dispatch?"
+"Shipping notice (ref. D0186)
+[1] The recipient is Steinacker Fracht AG.
+[2] The destination is Lugano.
+[3] The shipment consists of 54 packages.
+[4] Delivery is expected on 25 June 2026.
+[5] The shipment is insured for CHF 34,500.00.","1) Under which number can the shipment be tracked?
+2) To which company are the goods consigned?
+3) Who is the sender?
+4) To which city are the goods delivered?"
+"Shipping notice (ref. D0187)
+[1] The goods are delivered to Chur.
+[2] The expected delivery date is 17 September 2028.
+[3] The total weight is 3216 kg.
+[4] The goods are consigned to Ronvaux Horlogerie SA.
+[5] The tracking number is TRK-33676033.
+[6] The shipment departs from Zurich.","1) What is the insured value of the goods?
+2) Who is the recipient?
+3) What is the total weight of the shipment?
+4) When were the goods dispatched?"
+"Shipping notice (ref. D0188)
+[1] The place of dispatch is Chur.
+[2] The expected delivery date is 13 October 2027.
+[3] The goods are consigned to Tannwald Maschinenbau AG.
+[4] The shipment is insured for CHF 26,750.00.
+[5] The shipment consists of 16 packages.","1) How much does the shipment weigh?
+2) When is delivery expected?
+3) What is the dispatch date?
+4) What is the insured value of the goods?"
+"Shipping notice (ref. D0189)
+[1] The goods are delivered to Basel.
+[2] The goods are shipped by Solvane Chimie SA.
+[3] The shipment departs from Chur.
+[4] The shipment is handled by Hartbruck Stahl AG.
+[5] The expected delivery date is 6 March 2026.
+[6] The insured value of the goods is CHF 89,000.00.
+[7] The tracking number is TRK-24567796.","1) Who is the recipient?
+2) For what amount is the shipment insured?
+3) Of how many packages does the shipment consist?
+4) Which carrier handles the shipment?"
+"Shipping notice (ref. D0190)
+[1] The total weight is 3063 kg.
+[2] The recipient is Bergkamm Analytics SA.
+[3] The place of dispatch is Sion.
+[4] The dispatch date is 22 July 2027.
+[5] The sender is Falkenried Versicherung AG.","1) What is the total weight of the shipment?
+2) To which company are the goods consigned?
+3) For what amount is the shipment insured?
+4) When is delivery expected?"
+"Shipping notice (ref. D0191)
+[1] The insured value of the goods is EUR 45,750.00.
+[2] The sender is Greifenau Bau GmbH.
+[3] The expected delivery date is 18 December 2026.
+[4] The goods are delivered to St. Gallen.
+[5] The shipment departs from Lausanne.","1) Under which number can the shipment be tracked?
+2) For what amount is the shipment insured?
+3) To which city are the goods delivered?
+4) To which company are the goods consigned?"
+"Shipping notice (ref. D0192)
+[1] The shipment departs from Sion.
+[2] The goods are consigned to Oberfeld Druck GmbH.
+[3] The shipment is handled by Uferweg Consulting AG.
+[4] Delivery is expected on 18 July 2028.
+[5] The sender is Pizzo Chiaro Trasporti SA.","1) What is the expected delivery date?
+2) How much does the shipment weigh?
+3) What is the dispatch date?
+4) To which company are the goods consigned?"
+"Shipping notice (ref. D0193)
+[1] The insured value of the goods is CHF 78,500.00.
+[2] The goods are delivered to Lucerne.
+[3] The shipment is handled by Brunnmatt Elektro GmbH.
+[4] The sender is Mirabel Optique SA.
+[5] The shipment consists of 2 packages.","1) Who is the sender?
+2) What is the tracking number?
+3) What is the place of dispatch?
+4) Of how many packages does the shipment consist?"
+"Shipping notice (ref. D0194)
+[1] The shipment is insured for EUR 41,250.00.
+[2] The sender is Falkenried Versicherung AG.
+[3] The destination is Biel.
+[4] Delivery is expected on 27 August 2026.
+[5] The dispatch date is 27 December 2027.","1) What is the expected delivery date?
+2) How many packages are in the shipment?
+3) What is the destination of the shipment?
+4) From where does the shipment depart?"
+"Shipping notice (ref. D0195)
+[1] The goods are shipped by Helvar Systems GmbH.
+[2] The shipment departs from Neuchatel.
+[3] The shipment is insured for EUR 79,000.00.
+[4] Delivery is expected on 21 October 2027.
+[5] The shipment consists of 9 packages.
+[6] The shipment weighs 3422 kg in total.
+[7] The tracking number is TRK-80312265.","1) When is delivery expected?
+2) Who is the recipient?
+3) Which carrier handles the shipment?
+4) For what amount is the shipment insured?"
+"Shipping notice (ref. D0196)
+[1] The destination is Lucerne.
+[2] The insured value of the goods is EUR 27,750.00.
+[3] The goods are consigned to Aurelio Tessuti SA.
+[4] The shipment departs from Biel.
+[5] Delivery is expected on 26 May 2028.","1) What is the destination of the shipment?
+2) For what amount is the shipment insured?
+3) Which company ships the goods?
+4) Who is the carrier?"
+"Shipping notice (ref. D0197)
+[1] The expected delivery date is 15 April 2027.
+[2] The destination is Neuchatel.
+[3] The insured value of the goods is EUR 53,500.00.
+[4] The shipment departs from Bellinzona.
+[5] The shipment weighs 2959 kg in total.","1) For what amount is the shipment insured?
+2) What is the destination of the shipment?
+3) What is the dispatch date?
+4) Who is the sender?"
+"Shipping notice (ref. D0198)
+[1] The shipment can be tracked under TRK-72186942.
+[2] The destination is Lucerne.
+[3] The total weight is 691 kg.
+[4] The carrier is Quellwasser Energie AG.
+[5] Delivery is expected on 17 June 2027.
+[6] The goods are consigned to Kieselbach Pharma AG.
+[7] The shipment consists of 27 packages.","1) For what amount is the shipment insured?
+2) Under which number can the shipment be tracked?
+3) Who is the sender?
+4) When is delivery expected?"
+"Shipping notice (ref. D0199)
+[1] The shipment can be tracked under TRK-99300990.
+[2] The shipment consists of 31 packages.
+[3] The goods are shipped by Uferweg Consulting AG.
+[4] The goods are consigned to Larchwood Robotics Ltd.
+[5] The shipment is handled by Quellwasser Energie AG.
+[6] The goods are delivered to Chur.","1) Which carrier handles the shipment?
+2) From where does the shipment depart?
+3) How many packages are in the shipment?
+4) What is the total weight of the shipment?"
+"Shipping notice (ref. D0200)
+[1] 47 packages are included in the shipment.
+[2] The total weight is 609 kg.
+[3] The expected delivery date is 9 October 2028.
+[4] The tracking number is TRK-96939761.
+[5] The recipient is Alpenrose Logistik AG.
+[6] The insured value of the goods is EUR 16,000.00.
+[7] The destination is Sion.","1) When were the goods dispatched?
+2) How many packages are in the shipment?
+3) What is the total weight of the shipment?
+4) Who is the carrier?"
+"Shipping notice (ref. D0201)
+[1] The insured value of the goods is EUR 91,250.00.
+[2] The shipment can be tracked under TRK-44726939.
+[3] 35 packages are included in the shipment.
+[4] The shipment departs from Winterthur.
+[5] The goods are shipped by Mirabel Optique SA.
+[6] The shipment is handled by Tannwald Maschinenbau AG.","1) Who is the sender?
+2) How much does the shipment weigh?
+3) Who is the carrier?
+4) Who is the recipient?"
+"Shipping notice (ref. D0202)
+[1] The insured value of the goods is EUR 61,250.00.
+[2] The shipment consists of 50 packages.
+[3] The dispatch date is 20 July 2026.
+[4] The goods are shipped by Kieselbach Pharma AG.
+[5] The tracking number is TRK-40840730.
+[6] The place of dispatch is Fribourg.
+[7] The shipment weighs 2433 kg in total.","1) Of how many packages does the shipment consist?
+2) What is the expected delivery date?
+3) What is the tracking number?
+4) Which carrier handles the shipment?"
+"Shipping notice (ref. D0203)
+[1] Delivery is expected on 26 August 2027.
+[2] The goods are shipped by Uferweg Consulting AG.
+[3] The shipment is handled by Larchwood Robotics Ltd.
+[4] The destination is Geneva.
+[5] The shipment is insured for EUR 37,750.00.
+[6] The shipment departs from Lugano.","1) What is the total weight of the shipment?
+2) What is the destination of the shipment?
+3) Who is the recipient?
+4) For what amount is the shipment insured?"
+"Shipping notice (ref. D0204)
+[1] The goods were dispatched on 25 January 2026.
+[2] The carrier is Corvatsch Medical GmbH.
+[3] The goods are delivered to Geneva.
+[4] The shipment is insured for EUR 55,500.00.
+[5] The goods are shipped by Ronvaux Horlogerie SA.","1) Under which number can the shipment be tracked?
+2) What is the expected delivery date?
+3) Which carrier handles the shipment?
+4) What is the destination of the shipment?"
+"Shipping notice (ref. D0205)
+[1] The recipient is Tannwald Maschinenbau AG.
+[2] The shipment is insured for CHF 41,750.00.
+[3] Delivery is expected on 9 February 2027.
+[4] The goods are shipped by Wintermoos Hotels AG.
+[5] The shipment consists of 60 packages.","1) To which company are the goods consigned?
+2) Which carrier handles the shipment?
+3) What is the dispatch date?
+4) Who is the sender?"
+"Shipping notice (ref. D0206)
+[1] The shipment is insured for CHF 83,750.00.
+[2] The recipient is Corvatsch Medical GmbH.
+[3] The sender is Oberfeld Druck GmbH.
+[4] The place of dispatch is Lucerne.
+[5] The goods were dispatched on 2 July 2028.","1) To which company are the goods consigned?
+2) What is the insured value of the goods?
+3) Who is the carrier?
+4) When is delivery expected?"
+"Shipping notice (ref. D0207)
+[1] The total weight is 251 kg.
+[2] The destination is Basel.
+[3] The goods were dispatched on 19 April 2026.
+[4] The shipment can be tracked under TRK-99671711.
+[5] Delivery is expected on 1 January 2027.
+[6] The goods are consigned to Oberfeld Druck GmbH.","1) What is the dispatch date?
+2) How many packages are in the shipment?
+3) From where does the shipment depart?
+4) To which company are the goods consigned?"
+"Shipping notice (ref. D0208)
+[1] The shipment departs from Bern.
+[2] The destination is Bellinzona.
+[3] The carrier is Ronvaux Horlogerie SA.
+[4] The goods were dispatched on 17 September 2026.
+[5] The recipient is Eschengrund Holz GmbH.
+[6] The shipment is insured for CHF 29,750.00.
+[7] The shipment weighs 1206 kg in total.","1) Which company ships the goods?
+2) What is the tracking number?
+3) What is the dispatch date?
+4) What is the place of dispatch?"
+"Shipping notice (ref. D0209)
+[1] The goods are consigned to Greifenau Bau GmbH.
+[2] 24 packages are included in the shipment.
+[3] The expected delivery date is 17 July 2028.
+[4] The carrier is Mirabel Optique SA.
+[5] The shipment departs from Winterthur.","1) How many packages are in the shipment?
+2) Which company ships the goods?
+3) Who is the carrier?
+4) For what amount is the shipment insured?"
+"Shipping notice (ref. D0210)
+[1] The goods are consigned to Helvar Systems GmbH.
+[2] Delivery is expected on 8 November 2026.
+[3] 55 packages are included in the shipment.
+[4] The dispatch date is 18 August 2028.
+[5] The carrier is Mirabel Optique SA.
+[6] The place of dispatch is Biel.","1) What is the total weight of the shipment?
+2) Which company ships the goods?
+3) Who is the carrier?
+4) When were the goods dispatched?"
+"Project status memo (ref. D0211)
+[1] The meeting was attended by 28 people.
+[2] The approved budget is CHF 275,000.00.
+[3] The next meeting is scheduled for 5 February 2027.
+[4] So far CHF 46,250.00 has been spent.
+[5] The project manager is Simon Frei.","1) Who is the selected software vendor?
+2) On what date will the committee meet again?
+3) Who is the project sponsor?
+4) Who is the project manager?"
+"Project status memo (ref. D0212)
+[1] The committee will meet again on 14 March 2027.
+[2] The project manager is Nicolas Blanc.
+[3] A budget of EUR 2,675,000.00 has been approved.
+[4] Nordlicht Software AG was selected as software vendor.
+[5] So far EUR 25,750.00 has been spent.
+[6] The planned go-live date is 15 June 2026.","1) Which project does the memo concern?
+2) Who sponsors the project?
+3) Who is the selected software vendor?
+4) How much budget has been approved?"
+"Project status memo (ref. D0213)
+[1] Montebre Trading SA was selected as software vendor.
+[2] Costs to date amount to EUR 75,250.00.
+[3] The planned go-live date is 7 October 2026.
+[4] The steering committee met on 19 November 2028.
+[5] 33 issues remain open.","1) What do the costs to date amount to?
+2) When is the next meeting scheduled?
+3) Who leads the project?
+4) How many issues are open?"
+"Project status memo (ref. D0214)
+[1] 35 issues remain open.
+[2] The planned go-live date is 25 March 2027.
+[3] A budget of CHF 1,750,000.00 has been approved.
+[4] The meeting was attended by 26 people.
+[5] Steinacker Fracht AG was selected as software vendor.","1) On what date did the meeting take place?
+2) How many issues are open?
+3) How much has been spent so far?
+4) How many people attended the meeting?"
+"Project status memo (ref. D0215)
+[1] The steering committee met on 20 May 2028.
+[2] The project sponsor is Nina Baumann.
+[3] The approved budget is CHF 3,125,000.00.
+[4] Costs to date amount to CHF 12,250.00.
+[5] Go-live is planned for 15 October 2027.
+[6] This memo concerns the project Horizon.
+[7] Helvar Systems GmbH was selected as software vendor.","1) When is go-live planned?
+2) How many issues are open?
+3) Who is the project manager?
+4) What do the costs to date amount to?"
+"Project status memo (ref. D0216)
+[1] This memo concerns the project Meridian.
+[2] The meeting was attended by 35 people.
+[3] The committee will meet again on 2 April 2027.
+[4] The project manager is Marie Dubois.
+[5] Dufourstein Finanz AG was selected as software vendor.","1) By how many people was the meeting attended?
+2) On what date did the meeting take place?
+3) Which project does the memo concern?
+4) How much has been spent so far?"
+"Project status memo (ref. D0217)
+[1] A budget of EUR 3,225,000.00 has been approved.
+[2] There are 32 open issues.
+[3] The steering committee met on 25 January 2028.
+[4] Costs to date amount to EUR 75,500.00.
+[5] The committee will meet again on 1 October 2026.
+[6] 36 people attended the meeting.
+[7] The project sponsor is Hugo Chappuis.","1) Who leads the project?
+2) What is the project called?
+3) How many people attended the meeting?
+4) On what date did the meeting take place?"
+"Project status memo (ref. D0218)
+[1] Go-live is planned for 3 December 2026.
+[2] The project manager is Paolo Riva.
+[3] Solvane Chimie SA was selected as software vendor.
+[4] 10 issues remain open.
+[5] The approved budget is EUR 2,525,000.00.","1) What is the planned go-live date?
+2) How much has been spent so far?
+3) On what date will the committee meet again?
+4) How many open issues are there?"
+"Project status memo (ref. D0219)
+[1] A budget of CHF 3,675,000.00 has been approved.
+[2] Go-live is planned for 5 December 2027.
+[3] The project sponsor is Paolo Riva.
+[4] Thomas Gerber leads the project as project manager.
+[5] The meeting took place on 23 December 2027.","1) How much has been spent so far?
+2) By how many people was the meeting attended?
+3) Who is the project sponsor?
+4) On what date did the meeting take place?"
+"Project status memo (ref. D0220)
+[1] The steering committee met on 15 March 2026.
+[2] Tannwald Maschinenbau AG was selected as software vendor.
+[3] Matteo Ferrari is the sponsor of the project.
+[4] So far CHF 67,750.00 has been spent.
+[5] The project manager is Julie Monnier.","1) On what date did the meeting take place?
+2) Who leads the project?
+3) How many people attended the meeting?
+4) What is the approved budget?"
+"Project status memo (ref. D0221)
+[1] Costs to date amount to CHF 66,500.00.
+[2] The steering committee met on 12 August 2026.
+[3] The meeting was attended by 22 people.
+[4] 28 issues remain open.
+[5] Solvane Chimie SA was selected as software vendor.
+[6] The project is called Kompass.
+[7] The committee will meet again on 23 April 2028.","1) Who sponsors the project?
+2) Which software vendor was selected?
+3) How much has been spent so far?
+4) What is the approved budget?"
+"Project status memo (ref. D0222)
+[1] A budget of EUR 2,475,000.00 has been approved.
+[2] The committee will meet again on 20 January 2028.
+[3] So far EUR 91,000.00 has been spent.
+[4] The project sponsor is Martina Colombo.
+[5] The planned go-live date is 21 August 2028.","1) Who leads the project?
+2) How many people attended the meeting?
+3) How much has been spent so far?
+4) How much budget has been approved?"
+"Project status memo (ref. D0223)
+[1] Go-live is planned for 11 July 2026.
+[2] The next meeting is scheduled for 4 December 2026.
+[3] Julie Monnier is the sponsor of the project.
+[4] Pizzo Chiaro Trasporti SA was selected as software vendor.
+[5] The meeting took place on 25 July 2028.
+[6] 35 people attended the meeting.","1) Which software vendor was selected?
+2) Who leads the project?
+3) How many open issues are there?
+4) When is the next meeting scheduled?"
+"Project status memo (ref. D0224)
+[1] The project sponsor is Sarah Brunner.
+[2] The steering committee met on 5 July 2026.
+[3] The meeting was attended by 35 people.
+[4] So far EUR 62,250.00 has been spent.
+[5] The project is called Aurora.","1) What is the approved budget?
+2) What is the project called?
+3) How many people attended the meeting?
+4) How many open issues are there?"
+"Project status memo (ref. D0225)
+[1] 8 issues remain open.
+[2] The committee will meet again on 5 April 2027.
+[3] The project manager is Louis Pittet.
+[4] The project is called Kompass.
+[5] The selected software vendor is Steinacker Fracht AG.","1) When is go-live planned?
+2) Who is the project manager?
+3) Who is the project sponsor?
+4) How many issues are open?"
+"Project status memo (ref. D0226)
+[1] The committee will meet again on 13 January 2028.
+[2] The project is called Polaris.
+[3] 12 people attended the meeting.
+[4] So far EUR 53,750.00 has been spent.
+[5] Falkenried Versicherung AG was selected as software vendor.","1) What is the project called?
+2) Who sponsors the project?
+3) When is the next meeting scheduled?
+4) When did the steering committee meet?"
+"Project status memo (ref. D0227)
+[1] The meeting was attended by 15 people.
+[2] The planned go-live date is 7 September 2026.
+[3] This memo concerns the project Lighthouse.
+[4] Luca Bianchi is the sponsor of the project.
+[5] The next meeting is scheduled for 17 June 2028.
+[6] Laura Schmid leads the project as project manager.","1) On what date did the meeting take place?
+2) What is the approved budget?
+3) What is the project called?
+4) When is the next meeting scheduled?"
+"Project status memo (ref. D0228)
+[1] 4 issues remain open.
+[2] Go-live is planned for 17 November 2027.
+[3] Costs to date amount to CHF 83,500.00.
+[4] A budget of CHF 3,375,000.00 has been approved.
+[5] The meeting took place on 25 January 2027.
+[6] Corvatsch Medical GmbH was selected as software vendor.","1) What is the approved budget?
+2) On what date will the committee meet again?
+3) Who leads the project?
+4) How many issues are open?"
+"Project status memo (ref. D0229)
+[1] 27 issues remain open.
+[2] The committee will meet again on 17 May 2027.
+[3] Dufourstein Finanz AG was selected as software vendor.
+[4] Marie Dubois is the sponsor of the project.
+[5] The meeting was attended by 4 people.","1) How much has been spent so far?
+2) Who sponsors the project?
+3) When did the steering committee meet?
+4) How many issues are open?"
+"Project status memo (ref. D0230)
+[1] A budget of EUR 200,000.00 has been approved.
+[2] The project manager is Thomas Gerber.
+[3] The project is called Tandem.
+[4] Martina Colombo is the sponsor of the project.
+[5] The steering committee met on 6 March 2026.","1) On what date did the meeting take place?
+2) How many people attended the meeting?
+3) When is the next meeting scheduled?
+4) Who is the project manager?"
+"Project status memo (ref. D0231)
+[1] A budget of CHF 2,125,000.00 has been approved.
+[2] The meeting was attended by 7 people.
+[3] Matteo Ferrari is the sponsor of the project.
+[4] 22 issues remain open.
+[5] Anna Keller leads the project as project manager.
+[6] The meeting took place on 18 March 2027.
+[7] The selected software vendor is Calverio Software SA.","1) What do the costs to date amount to?
+2) How many open issues are there?
+3) Which project does the memo concern?
+4) On what date did the meeting take place?"
+"Project status memo (ref. D0232)
+[1] This memo concerns the project Meridian.
+[2] A budget of EUR 475,000.00 has been approved.
+[3] The project manager is Felix Graf.
+[4] The committee will meet again on 23 November 2028.
+[5] Go-live is planned for 28 November 2027.
+[6] Costs to date amount to EUR 41,000.00.","1) How much budget has been approved?
+2) Who is the project manager?
+3) Who sponsors the project?
+4) Who is the selected software vendor?"
+"Project status memo (ref. D0233)
+[1] There are 14 open issues.
+[2] The project sponsor is Camille Rochat.
+[3] The planned go-live date is 18 December 2028.
+[4] A budget of EUR 3,850,000.00 has been approved.
+[5] The project is called Kompass.
+[6] The project manager is Marco Galli.
+[7] The next meeting is scheduled for 20 October 2026.","1) Who leads the project?
+2) How much budget has been approved?
+3) When did the steering committee meet?
+4) How many people attended the meeting?"
+"Project status memo (ref. D0234)
+[1] 6 issues remain open.
+[2] The project sponsor is Emma Jaquet.
+[3] The meeting was attended by 40 people.
+[4] So far EUR 27,000.00 has been spent.
+[5] The project manager is Matteo Ferrari.","1) What is the approved budget?
+2) Who leads the project?
+3) Who is the project sponsor?
+4) When did the steering committee meet?"
+"Project status memo (ref. D0235)
+[1] So far CHF 85,500.00 has been spent.
+[2] The approved budget is CHF 250,000.00.
+[3] The project is called Tandem.
+[4] Camille Rochat leads the project as project manager.
+[5] The meeting took place on 28 December 2028.","1) What is the approved budget?
+2) Who is the project sponsor?
+3) What is the planned go-live date?
+4) When did the steering committee meet?"
+"Project status memo (ref. D0236)
+[1] Davide Moretti is the sponsor of the project.
+[2] Mirabel Optique SA was selected as software vendor.
+[3] The approved budget is EUR 1,325,000.00.
+[4] There are 31 open issues.
+[5] Costs to date amount to EUR 47,000.00.","1) How much has been spent so far?
+2) Who sponsors the project?
+3) Who leads the project?
+4) On what date did the meeting take place?"
+"Project status memo (ref. D0237)
+[1] Matteo Ferrari leads the project as project manager.
+[2] The meeting was attended by 24 people.
+[3] Chiara Lombardi is the sponsor of the project.
+[4] This memo concerns the project Kompass.
+[5] The approved budget is EUR 4,225,000.00.
+[6] 13 issues remain open.","1) Which project does the memo concern?
+2) What do the costs to date amount to?
+3) Who sponsors the project?
+4) On what date did the meeting take place?"
+"Project status memo (ref. D0238)
+[1] The selected software vendor is Val Sorda Alimentari SA.
+[2] Go-live is planned for 26 June 2026.
+[3] The project sponsor is Lea Zimmermann.
+[4] There are 33 open issues.
+[5] 28 people attended the meeting.
+[6] Costs to date amount to EUR 87,000.00.
+[7] Marie Dubois leads the project as project manager.","1) How much has been spent so far?
+2) When did the steering committee meet?
+3) What is the planned go-live date?
+4) What is the approved budget?"
+"Project status memo (ref. D0239)
+[1] So far CHF 49,000.00 has been spent.
+[2] The planned go-live date is 11 February 2028.
+[3] The project manager is Emma Jaquet.
+[4] The approved budget is CHF 4,225,000.00.
+[5] This memo concerns the project Tandem.","1) How much has been spent so far?
+2) Which project does the memo concern?
+3) Who is the selected software vendor?
+4) Who is the project sponsor?"
+"Project status memo (ref. D0240)
+[1] Go-live is planned for 25 February 2028.
+[2] Costs to date amount to CHF 62,500.00.
+[3] The committee will meet again on 15 March 2028.
+[4] A budget of CHF 125,000.00 has been approved.
+[5] 29 issues remain open.","1) How many issues are open?
+2) What is the approved budget?
+3) On what date did the meeting take place?
+4) What is the project called?"
+"Rental agreement (ref. D0241)
+[1] The rented apartment consists of 2.5 rooms.
+[2] The monthly service charge is EUR 275.00.
+[3] The landlord may terminate the lease with 3 months notice.
+[4] Rent of EUR 3,400.00 is payable each month.
+[5] The lease runs until 14 August 2027.
+[6] The tenant may terminate the lease with 1 month notice.","1) Who is the tenant?
+2) Until what date does the lease run?
+3) On what date does the lease start?
+4) What service charge is billed each month?"
+"Rental agreement (ref. D0242)
+[1] The lease starts on 7 February 2027.
+[2] Aurelio Tessuti SA acts as landlord under this agreement.
+[3] Rent of CHF 3,150.00 is payable each month.
+[4] The fixed term ends on 5 April 2028.
+[5] The landlord may terminate the lease with 6 months notice.","1) How much notice must the landlord give to end the lease?
+2) What is the monthly rent?
+3) What security deposit does the tenant pay?
+4) In which city is the apartment located?"
+"Rental agreement (ref. D0243)
+[1] The landlord is Montebre Trading SA.
+[2] The apartment is located in Lucerne.
+[3] The lease starts on 22 August 2028.
+[4] The tenant may terminate the lease with 2 months notice.
+[5] The monthly rent is CHF 4,100.00.","1) In which city is the apartment located?
+2) How many rooms does the apartment have?
+3) What is the monthly rent?
+4) What is the tenant's name?"
+"Rental agreement (ref. D0244)
+[1] The tenant may terminate the lease with 6 months notice.
+[2] Service charges of CHF 110.00 per month are billed in addition to the rent.
+[3] Rent of CHF 7,800.00 is payable each month.
+[4] The tenant is Julie Monnier.
+[5] The tenant pays a security deposit of CHF 42,500.00.
+[6] The rented apartment consists of 2.5 rooms.","1) In which city is the apartment located?
+2) What security deposit does the tenant pay?
+3) What notice period applies when the landlord terminates the lease?
+4) What is the tenant's name?"
+"Rental agreement (ref. D0245)
+[1] Rent of EUR 4,100.00 is payable each month.
+[2] Service charges of EUR 490.00 per month are billed in addition to the rent.
+[3] The apartment has 3.5 rooms.
+[4] A notice period of 2 months applies to termination by the landlord.
+[5] The landlord is Aurelio Tessuti SA.
+[6] The apartment is located in Bern.","1) What notice period applies when the landlord terminates the lease?
+2) When does the tenancy begin?
+3) What security deposit does the tenant pay?
+4) How much rent is due each month?"
+"Employment contract (ref. D0246)
+[1] After probation, the notice period is 6 months.
+[2] A probation period of 1 month is agreed.
+[3] The employee receives a signing bonus of CHF 2,650.00.
+[4] The position is quality inspector.
+[5] Employment begins on 28 December 2027.
+[6] The employee works at the office in Fribourg.","1) What is the weekly working time?
+2) What is the gross monthly salary?
+3) What probation period is agreed?
+4) What is the notice period after probation?"
+"Employment contract (ref. D0247)
+[1] The employee is Laura Schmid.
+[2] The employee receives a signing bonus of EUR 8,450.00.
+[3] The first working day is 20 May 2026.
+[4] The employee works 45 hours per week.
+[5] The employee is hired as data engineer.
+[6] The employee is entitled to 22 vacation days per year.
+[7] The employer is Montebre Trading SA.","1) In which city does the employee work?
+2) Who is the employee?
+3) Which company is the employer?
+4) How much is the employee paid per month before deductions?"
+"Employment contract (ref. D0248)
+[1] A one-time signing bonus of CHF 5,250.00 is paid with the first salary.
+[2] The employee is entitled to 25 vacation days per year.
+[3] During probation, either party may terminate with 90 days notice.
+[4] The employer is Hartbruck Stahl AG.
+[5] The position is payroll accountant.","1) How many hours per week does the employee work?
+2) How much notice is required once probation has ended?
+3) How much notice is required during the probation period?
+4) Which company is the employer?"
+"Employment contract (ref. D0249)
+[1] The position is financial analyst.
+[2] After probation, the notice period is 2 months.
+[3] The employee receives a signing bonus of CHF 7,600.00.
+[4] The employer is Falkenried Versicherung AG.
+[5] The employee is Thomas Gerber.
+[6] The place of work is Sion.","1) Who is the employee?
+2) What is the job title?
+3) What is the gross monthly salary?
+4) What is the first working day?"
+"Employment contract (ref. D0250)
+[1] The employee works 40 hours per week.
+[2] The employee is hired as marketing assistant.
+[3] The employer is Dufourstein Finanz AG.
+[4] Once probation has ended, either party may terminate with 6 months notice.
+[5] The employee receives a signing bonus of EUR 950.00.","1) What is the job title?
+2) What signing bonus does the employee receive?
+3) When does the employment begin?
+4) What is the employee's name?"
+"Supplier invoice (ref. D0251)
+[1] VAT is charged at 7.7%.
+[2] The invoice total including VAT is CHF 66,750.00.
+[3] The invoice date is 20 July 2026.
+[4] The invoice refers to purchase order PO-87628.
+[5] The net amount is CHF 27,000.00.","1) What is the related purchase order number?
+2) What is the net amount?
+3) What is the payment due date?
+4) How much discount is given for paying early?"
+"Supplier invoice (ref. D0252)
+[1] The invoice covers the delivery of ergonomic office chairs.
+[2] This invoice carries the number INV-2026-18416.
+[3] The amount before VAT is EUR 84,500.00.
+[4] The invoice is addressed to Brunnmatt Elektro GmbH.
+[5] Payment is due on 15 July 2027.
+[6] The invoice date is 6 June 2027.","1) What is the total amount payable?
+2) What discount applies to early payment?
+3) When was the invoice issued?
+4) Which number does the invoice carry?"
+"Supplier invoice (ref. D0253)
+[1] Dufourstein Finanz AG is the supplier issuing this invoice.
+[2] The invoice was issued on 19 August 2027.
+[3] The applicable VAT rate is 19%.
+[4] The total amount payable is CHF 60,000.00.
+[5] The amount before VAT is CHF 64,000.00.
+[6] The invoice covers the delivery of thermal label printers.
+[7] A discount of 2.5% applies to early payment.","1) What discount applies to early payment?
+2) How much is the invoice before VAT?
+3) Which company is billed?
+4) Which purchase order does the invoice refer to?"
+"Supplier invoice (ref. D0254)
+[1] The invoice was issued on 28 August 2027.
+[2] The related purchase order is PO-42100.
+[3] A discount of 3% applies to early payment.
+[4] Payment is due on 18 October 2027.
+[5] The invoice is addressed to Uferweg Consulting AG.","1) What goods does the invoice cover?
+2) What is the invoice number?
+3) What is the payment due date?
+4) Who is the invoice addressed to?"
+"Supplier invoice (ref. D0255)
+[1] The due date for payment is 23 December 2027.
+[2] The total amount payable is EUR 38,750.00.
+[3] This invoice carries the number INV-2026-20796.
+[4] Rivaz Conseil SA is the supplier issuing this invoice.
+[5] The invoice is addressed to Dufourstein Finanz AG.","1) Who issued the invoice?
+2) When was the invoice issued?
+3) Who is the invoice addressed to?
+4) What goods does the invoice cover?"
+"Purchase order (ref. D0256)
+[1] The order is placed with Hartbruck Stahl AG.
+[2] The payment term is 5 days from delivery.
+[3] The purchase order is placed by Pizzo Chiaro Trasporti SA.
+[4] Each unit costs CHF 430.00.
+[5] The purchase order number is PO-49691.","1) How much are the shipping costs?
+2) In which city is the delivery warehouse?
+3) Which vendor is the order placed with?
+4) How long after delivery is payment due?"
+"Purchase order (ref. D0257)
+[1] 410 units are ordered.
+[2] Payment is due 90 days after delivery.
+[3] This order carries the number PO-59845.
+[4] The order was placed on 19 April 2026.
+[5] Each unit costs CHF 490.00.
+[6] Delivery is requested by 9 February 2028.","1) How much are the shipping costs?
+2) How many units are ordered?
+3) What is the payment term?
+4) What goods are ordered?"
+"Purchase order (ref. D0258)
+[1] The order is placed with Mirabel Optique SA.
+[2] 4620 units are ordered.
+[3] The unit price is EUR 315.00.
+[4] The goods ordered are ergonomic office chairs.
+[5] The order date is 27 January 2026.
+[6] The delivery address is the warehouse in Bellinzona.
+[7] Shipping costs of EUR 145.00 are charged.","1) By when is delivery requested?
+2) What is the payment term?
+3) What is the unit price?
+4) Who supplies the goods?"
+"Purchase order (ref. D0259)
+[1] The order is placed with Pizzo Chiaro Trasporti SA.
+[2] The goods are to be delivered to the warehouse in Lausanne.
+[3] 3220 units are ordered.
+[4] Each unit costs EUR 750.00.
+[5] The order date is 1 November 2028.
+[6] The requested delivery date is 4 September 2026.","1) Which number does the order carry?
+2) What is the order date?
+3) How many units are ordered?
+4) Which company is the buyer?"
+"Purchase order (ref. D0260)
+[1] The purchase order number is PO-12804.
+[2] The goods ordered are laboratory glassware.
+[3] Seefeld Immobilien AG is the buyer.
+[4] Delivery is requested by 15 July 2028.
+[5] The order is placed with Solvane Chimie SA.
+[6] The quantity ordered is 2070 units.","1) What quantity is ordered?
+2) When was the order placed?
+3) What does the vendor charge for shipping?
+4) What is the requested delivery date?"
+"Insurance policy (ref. D0261)
+[1] The deadline for reporting a claim is 45 days after the incident.
+[2] This policy carries the number POL-932834.
+[3] The insured sum is EUR 2,750,000.00.
+[4] A premium of EUR 8,700.00 is payable each year.
+[5] The insurer is Falkenried Versicherung AG.","1) On what date does the insurance cover start?
+2) Who is the insurer?
+3) Up to what amount is cover provided?
+4) What is the deductible per claim?"
+"Insurance policy (ref. D0262)
+[1] The policy is underwritten by Hartbruck Stahl AG.
+[2] The annual premium is EUR 7,950.00.
+[3] The policy may be cancelled with 6 months notice before the end of the term.
+[4] The insurance cover starts on 27 June 2027.
+[5] The policyholder bears EUR 695.00 of each claim.
+[6] Claims must be reported within 90 days.
+[7] The policyholder is Jonas Meier.","1) What cancellation notice applies?
+2) On what date does the insurance cover expire?
+3) What is the insured sum?
+4) What is the annual premium?"
+"Insurance policy (ref. D0263)
+[1] Cover is provided up to CHF 4,625,000.00.
+[2] The policy is issued to Laura Schmid.
+[3] The deductible per claim is CHF 55.00.
+[4] The policy number is POL-945149.
+[5] The insurance cover expires on 19 May 2027.","1) Within what time must claims be reported?
+2) On what date does the insurance cover expire?
+3) What is the insured sum?
+4) Who is the insurer?"
+"Insurance policy (ref. D0264)
+[1] The annual premium is EUR 6,900.00.
+[2] The policyholder is Camille Rochat.
+[3] The insured sum is EUR 4,800,000.00.
+[4] The policy number is POL-319956.
+[5] Coverage begins on 26 March 2027.
+[6] The policy is underwritten by Tannwald Maschinenbau AG.","1) Which number does the policy carry?
+2) How much notice is required to cancel the policy?
+3) Up to what amount is cover provided?
+4) On what date does the insurance cover expire?"
+"Insurance policy (ref. D0265)
+[1] A cancellation notice of 3 months before the end of the term is required.
+[2] The deadline for reporting a claim is 30 days after the incident.
+[3] The insured sum is EUR 1,875,000.00.
+[4] The insurance cover expires on 6 January 2028.
+[5] This policy carries the number POL-434203.
+[6] The policy is underwritten by Val Sorda Alimentari SA.","1) What cancellation notice applies?
+2) To whom is the policy issued?
+3) How much of each claim does the policyholder bear?
+4) When does coverage end?"
+"IT service agreement (ref. D0266)
+[1] Notice of non-renewal must be given 90 days before the term ends.
+[2] The service is provided to Larchwood Robotics Ltd.
+[3] The monthly service fee is CHF 8,350.00.
+[4] The service starts on 16 May 2028.
+[5] The response time for critical incidents is 48 hours.
+[6] The provider guarantees 99.5% availability per month.
+[7] The response time for normal incidents is 2 hours.","1) To which company is the service provided?
+2) What service credit applies if the uptime guarantee is missed?
+3) What uptime is guaranteed?
+4) How much is the setup fee?"
+"IT service agreement (ref. D0267)
+[1] Notice of non-renewal must be given 20 days before the term ends.
+[2] The monthly service fee is EUR 9,150.00.
+[3] The service provider is Rivaz Conseil SA.
+[4] Customer data is hosted in the Netherlands.
+[5] The response time for normal incidents is 8 hours.","1) Where is customer data hosted?
+2) Who is the client?
+3) What is the service commencement date?
+4) Who is the service provider?"
+"IT service agreement (ref. D0268)
+[1] Alpenrose Logistik AG provides the service.
+[2] The guaranteed monthly uptime is 99.0%.
+[3] All data is stored in data centres in Italy.
+[4] The service commencement date is 21 January 2028.
+[5] The initial contract term is 48 months.
+[6] A one-time setup fee of CHF 9,200.00 is charged.","1) What monthly availability does the provider guarantee?
+2) What is the monthly service fee?
+3) What is the response time for critical incidents?
+4) Where is customer data hosted?"
+"IT service agreement (ref. D0269)
+[1] The client pays CHF 1,900.00 per month for the service.
+[2] The initial contract term is 18 months.
+[3] If uptime falls below the guarantee, the client receives a service credit of 1.5% of the monthly fee.
+[4] To prevent renewal, notice is required 20 days before expiry.
+[5] Customer data is hosted in Sweden.
+[6] The guaranteed monthly uptime is 99.0%.","1) How much is the setup fee?
+2) How quickly are normal incidents responded to?
+3) What monthly availability does the provider guarantee?
+4) What is the initial contract term?"
+"IT service agreement (ref. D0270)
+[1] Notice of non-renewal must be given 30 days before the term ends.
+[2] The service starts on 19 August 2028.
+[3] The response time for normal incidents is 4 hours.
+[4] If uptime falls below the guarantee, the client receives a service credit of 10% of the monthly fee.
+[5] The service provider is Quellwasser Energie AG.
+[6] The provider guarantees 99.0% availability per month.
+[7] All data is stored in data centres in Ireland.","1) What uptime is guaranteed?
+2) How quickly are critical incidents responded to?
+3) What is the monthly service fee?
+4) Where is customer data hosted?"
+"Shipping notice (ref. D0271)
+[1] The goods are consigned to Uferweg Consulting AG.
+[2] The shipment can be tracked under TRK-75440782.
+[3] The place of dispatch is Neuchatel.
+[4] The shipment weighs 1290 kg in total.
+[5] The shipment is handled by Kieselbach Pharma AG.
+[6] The goods were dispatched on 21 August 2026.","1) What is the place of dispatch?
+2) For what amount is the shipment insured?
+3) What is the tracking number?
+4) To which city are the goods delivered?"
+"Shipping notice (ref. D0272)
+[1] The insured value of the goods is CHF 20,250.00.
+[2] The recipient is Montebre Trading SA.
+[3] The destination is Winterthur.
+[4] Delivery is expected on 21 July 2028.
+[5] The shipment weighs 1730 kg in total.
+[6] The goods were dispatched on 8 April 2027.
+[7] The shipment can be tracked under TRK-25855647.","1) For what amount is the shipment insured?
+2) What is the place of dispatch?
+3) How many packages are in the shipment?
+4) To which company are the goods consigned?"
+"Shipping notice (ref. D0273)
+[1] The carrier is Larchwood Robotics Ltd.
+[2] The goods were dispatched on 27 June 2026.
+[3] The destination is Zurich.
+[4] The total weight is 2092 kg.
+[5] The expected delivery date is 12 February 2028.","1) When were the goods dispatched?
+2) When is delivery expected?
+3) What is the place of dispatch?
+4) How many packages are in the shipment?"
+"Shipping notice (ref. D0274)
+[1] The goods were dispatched on 26 March 2026.
+[2] The expected delivery date is 27 December 2026.
+[3] The place of dispatch is Lucerne.
+[4] The tracking number is TRK-92330397.
+[5] The recipient is Bergkamm Analytics SA.
+[6] The goods are shipped by Quellwasser Energie AG.","1) Who is the carrier?
+2) Which company ships the goods?
+3) From where does the shipment depart?
+4) What is the destination of the shipment?"
+"Shipping notice (ref. D0275)
+[1] The shipment consists of 4 packages.
+[2] The goods are delivered to Lausanne.
+[3] The goods are shipped by Bergkamm Analytics SA.
+[4] The recipient is Calverio Software SA.
+[5] The shipment can be tracked under TRK-12722640.","1) What is the expected delivery date?
+2) What is the destination of the shipment?
+3) Which company ships the goods?
+4) What is the place of dispatch?"
+"Project status memo (ref. D0276)
+[1] 35 people attended the meeting.
+[2] The project sponsor is Chiara Lombardi.
+[3] Hugo Chappuis leads the project as project manager.
+[4] This memo concerns the project Polaris.
+[5] The approved budget is EUR 1,325,000.00.
+[6] Wintermoos Hotels AG was selected as software vendor.
+[7] The next meeting is scheduled for 25 August 2027.","1) How many open issues are there?
+2) Who sponsors the project?
+3) How much budget has been approved?
+4) When did the steering committee meet?"
+"Project status memo (ref. D0277)
+[1] Elena Conti is the sponsor of the project.
+[2] The project manager is Martina Colombo.
+[3] 32 people attended the meeting.
+[4] The selected software vendor is Montebre Trading SA.
+[5] 3 issues remain open.
+[6] A budget of EUR 2,325,000.00 has been approved.","1) Which project does the memo concern?
+2) How much has been spent so far?
+3) Who is the project manager?
+4) Who is the selected software vendor?"
+"Project status memo (ref. D0278)
+[1] Costs to date amount to EUR 20,500.00.
+[2] The planned go-live date is 4 May 2026.
+[3] Hartbruck Stahl AG was selected as software vendor.
+[4] Camille Rochat is the sponsor of the project.
+[5] The meeting was attended by 12 people.
+[6] This memo concerns the project Kompass.","1) When is the next meeting scheduled?
+2) Who sponsors the project?
+3) Who is the project manager?
+4) How much has been spent so far?"
+"Project status memo (ref. D0279)
+[1] This memo concerns the project Granit.
+[2] The selected software vendor is Ronvaux Horlogerie SA.
+[3] Anna Keller leads the project as project manager.
+[4] The meeting was attended by 29 people.
+[5] The approved budget is EUR 475,000.00.
+[6] Hugo Chappuis is the sponsor of the project.","1) Who is the project sponsor?
+2) When is go-live planned?
+3) Which software vendor was selected?
+4) What do the costs to date amount to?"
+"Project status memo (ref. D0280)
+[1] So far CHF 35,750.00 has been spent.
+[2] 12 people attended the meeting.
+[3] The project sponsor is Antoine Perret.
+[4] The planned go-live date is 25 May 2027.
+[5] Kieselbach Pharma AG was selected as software vendor.
+[6] The meeting took place on 7 June 2026.
+[7] Louis Pittet leads the project as project manager.","1) Who is the project manager?
+2) How much budget has been approved?
+3) How many issues are open?
+4) When did the steering committee meet?"
+"Loan agreement (ref. D0281)
+[1] The loan is granted to finance the acquisition of laboratory equipment.
+[2] Tannwald Maschinenbau AG grants the loan.
+[3] The loan is granted to Hartbruck Stahl AG.
+[4] The first repayment is due on 17 July 2026.
+[5] Early repayment incurs a fee of 1.5% of the outstanding amount.
+[6] The monthly instalment is CHF 2,050.00.
+[7] A loan of CHF 1,325,000.00 is granted.","1) What is the collateral for the loan?
+2) Who is the lender?
+3) When is the final repayment due?
+4) How much is lent?"
+"Loan agreement (ref. D0282)
+[1] The loan amount is EUR 1,850,000.00.
+[2] The final repayment is due on 16 March 2027.
+[3] The borrower is Mirabel Optique SA.
+[4] The purpose of the loan is to finance the rollout of a new IT system.
+[5] The monthly instalment is EUR 9,700.00.
+[6] The lender is Calverio Software SA.
+[7] The collateral for the loan is a mortgage on the warehouse.","1) When is the first repayment due?
+2) What is the loan term?
+3) What secures the loan?
+4) By what date must the loan be fully repaid?"
+"Loan agreement (ref. D0283)
+[1] The loan must be fully repaid by 3 February 2027.
+[2] The loan runs for 48 months.
+[3] A fee of 5% of the outstanding amount applies to early repayment.
+[4] The first repayment is due on 6 November 2028.
+[5] The purpose of the loan is to finance the renovation of the head office.
+[6] A loan of CHF 350,000.00 is granted.
+[7] Greifenau Bau GmbH grants the loan.","1) How much does the borrower repay each month?
+2) At what rate is interest charged per year?
+3) By what date must the loan be fully repaid?
+4) What is the loan term?"
+"Loan agreement (ref. D0284)
+[1] The loan amount is EUR 4,250,000.00.
+[2] Early repayment incurs a fee of 4% of the outstanding amount.
+[3] The loan term is 24 months.
+[4] Interest is charged at 2.5% per year.
+[5] The borrower repays EUR 9,750.00 each month.
+[6] The final repayment is due on 19 May 2026.
+[7] Wintermoos Hotels AG grants the loan.","1) How much is charged for repaying the loan early?
+2) What is the collateral for the loan?
+3) What is the annual interest rate?
+4) To which company is the loan granted?"
+"Loan agreement (ref. D0285)
+[1] Solvane Chimie SA grants the loan.
+[2] The purpose of the loan is to finance new delivery vehicles.
+[3] The monthly instalment is EUR 7,350.00.
+[4] The loan must be fully repaid by 27 June 2028.
+[5] The first repayment is due on 6 December 2027.","1) What secures the loan?
+2) By what date must the loan be fully repaid?
+3) How much is lent?
+4) What is the monthly instalment?"
+"Loan agreement (ref. D0286)
+[1] The loan is granted to Eschengrund Holz GmbH.
+[2] Interest is charged at 10% per year.
+[3] The loan must be fully repaid by 12 October 2028.
+[4] The loan amount is CHF 4,875,000.00.
+[5] Solvane Chimie SA grants the loan.","1) How much is lent?
+2) What is the loan term?
+3) At what rate is interest charged per year?
+4) What is the monthly instalment?"
+"Loan agreement (ref. D0287)
+[1] The loan amount is CHF 4,100,000.00.
+[2] The borrower repays CHF 3,650.00 each month.
+[3] The loan runs for 12 months.
+[4] The loan must be fully repaid by 20 October 2028.
+[5] The collateral for the loan is a pledge of the vehicle fleet.
+[6] Early repayment incurs a fee of 3% of the outstanding amount.","1) For how long does the loan run?
+2) How much is charged for repaying the loan early?
+3) When is the first repayment due?
+4) At what rate is interest charged per year?"
+"Loan agreement (ref. D0288)
+[1] The loan is granted to finance the rollout of a new IT system.
+[2] The borrower repays CHF 8,700.00 each month.
+[3] The lender is Falkenried Versicherung AG.
+[4] The loan term is 60 months.
+[5] The loan is secured by an assignment of customer receivables.
+[6] Early repayment incurs a fee of 2% of the outstanding amount.
+[7] The first repayment is due on 5 October 2028.","1) How much does the borrower repay each month?
+2) Which company grants the loan?
+3) What is the annual interest rate?
+4) Who is the borrower?"
+"Loan agreement (ref. D0289)
+[1] The lender is Eschengrund Holz GmbH.
+[2] A fee of 3% of the outstanding amount applies to early repayment.
+[3] The purpose of the loan is to finance the expansion of the warehouse.
+[4] Repayment begins on 28 July 2026.
+[5] The loan term is 24 months.","1) What is the loan term?
+2) By what date must the loan be fully repaid?
+3) What is the annual interest rate?
+4) Who is the lender?"
+"Loan agreement (ref. D0290)
+[1] The loan must be fully repaid by 27 June 2028.
+[2] A loan of EUR 1,275,000.00 is granted.
+[3] The lender is Larchwood Robotics Ltd.
+[4] Interest is charged at 2.5% per year.
+[5] The collateral for the loan is a guarantee from the parent company.
+[6] The monthly instalment is EUR 5,800.00.","1) To which company is the loan granted?
+2) How much is charged for repaying the loan early?
+3) When is the final repayment due?
+4) What is the collateral for the loan?"
+"Loan agreement (ref. D0291)
+[1] The borrower is Hartbruck Stahl AG.
+[2] The final repayment is due on 11 January 2027.
+[3] The loan is granted to finance the acquisition of laboratory equipment.
+[4] The borrower repays EUR 5,300.00 each month.
+[5] A loan of EUR 2,350,000.00 is granted.
+[6] Early repayment incurs a fee of 3% of the outstanding amount.","1) What secures the loan?
+2) What is the purpose of the loan?
+3) What is the loan amount?
+4) On what date does repayment begin?"
+"Loan agreement (ref. D0292)
+[1] The loan runs for 18 months.
+[2] The collateral for the loan is an assignment of customer receivables.
+[3] The loan amount is CHF 4,750,000.00.
+[4] The annual interest rate is 1.5%.
+[5] Early repayment incurs a fee of 4% of the outstanding amount.
+[6] The lender is Dufourstein Finanz AG.","1) What is the purpose of the loan?
+2) What is the monthly instalment?
+3) What secures the loan?
+4) How much is lent?"
+"Loan agreement (ref. D0293)
+[1] The annual interest rate is 2.5%.
+[2] The monthly instalment is EUR 8,800.00.
+[3] Repayment begins on 17 January 2028.
+[4] The loan runs for 60 months.
+[5] The final repayment is due on 26 June 2026.
+[6] The collateral for the loan is a mortgage on the warehouse.
+[7] The loan is granted to Larchwood Robotics Ltd.","1) Which company grants the loan?
+2) What fee applies to early repayment?
+3) When is the first repayment due?
+4) Who is the borrower?"
+"Loan agreement (ref. D0294)
+[1] The loan must be fully repaid by 7 March 2026.
+[2] A fee of 2.5% of the outstanding amount applies to early repayment.
+[3] The collateral for the loan is a pledge of the vehicle fleet.
+[4] A loan of EUR 4,975,000.00 is granted.
+[5] The loan is granted to finance the renovation of the head office.
+[6] The loan runs for 18 months.
+[7] The borrower is Rivaz Conseil SA.","1) At what rate is interest charged per year?
+2) Who is the lender?
+3) Who is the borrower?
+4) For how long does the loan run?"
+"Loan agreement (ref. D0295)
+[1] The borrower is Kieselbach Pharma AG.
+[2] The loan runs for 60 months.
+[3] A loan of EUR 2,175,000.00 is granted.
+[4] The borrower repays EUR 6,200.00 each month.
+[5] The final repayment is due on 4 November 2026.
+[6] The purpose of the loan is to finance the acquisition of laboratory equipment.","1) What is the annual interest rate?
+2) Which company grants the loan?
+3) What is the purpose of the loan?
+4) By what date must the loan be fully repaid?"
+"Loan agreement (ref. D0296)
+[1] Repayment begins on 5 December 2026.
+[2] The collateral for the loan is a mortgage on the warehouse.
+[3] The monthly instalment is EUR 3,800.00.
+[4] A fee of 2% of the outstanding amount applies to early repayment.
+[5] The lender is Nordlicht Software AG.
+[6] The borrower is Tannwald Maschinenbau AG.
+[7] Interest is charged at 5% per year.","1) When is the final repayment due?
+2) What is the monthly instalment?
+3) What is the loan granted to finance?
+4) On what date does repayment begin?"
+"Loan agreement (ref. D0297)
+[1] The loan is granted to Helvar Systems GmbH.
+[2] Repayment begins on 18 March 2027.
+[3] Interest is charged at 4% per year.
+[4] The collateral for the loan is an assignment of customer receivables.
+[5] The monthly instalment is EUR 3,050.00.
+[6] The loan must be fully repaid by 19 September 2028.
+[7] A fee of 2% of the outstanding amount applies to early repayment.","1) What is the loan granted to finance?
+2) How much does the borrower repay each month?
+3) Who is the lender?
+4) When is the first repayment due?"
+"Loan agreement (ref. D0298)
+[1] The monthly instalment is CHF 1,550.00.
+[2] Repayment begins on 13 August 2026.
+[3] The collateral for the loan is a guarantee from the parent company.
+[4] Interest is charged at 1.5% per year.
+[5] The loan is granted to Mirabel Optique SA.
+[6] The lender is Dufourstein Finanz AG.","1) When is the final repayment due?
+2) At what rate is interest charged per year?
+3) What fee applies to early repayment?
+4) How much does the borrower repay each month?"
+"Loan agreement (ref. D0299)
+[1] The purpose of the loan is to finance the expansion of the warehouse.
+[2] The lender is Larchwood Robotics Ltd.
+[3] The loan runs for 12 months.
+[4] The loan amount is EUR 4,250,000.00.
+[5] The loan is granted to Wintermoos Hotels AG.
+[6] The collateral for the loan is a mortgage on the office building.","1) On what date does repayment begin?
+2) Who is the borrower?
+3) What is the monthly instalment?
+4) What is the collateral for the loan?"
+"Loan agreement (ref. D0300)
+[1] The loan term is 12 months.
+[2] Early repayment incurs a fee of 4% of the outstanding amount.
+[3] The loan amount is EUR 2,725,000.00.
+[4] The loan is secured by a mortgage on the warehouse.
+[5] The loan must be fully repaid by 27 February 2027.","1) How much does the borrower repay each month?
+2) Who is the lender?
+3) For how long does the loan run?
+4) What fee applies to early repayment?"
+"Warranty certificate (ref. D0301)
+[1] The serial number is SN-8571-33733.
+[2] The purchase price was EUR 4,100.00.
+[3] The following is excluded from the warranty: accidental breakage.
+[4] The manufacturer is Nordlicht Software AG.
+[5] The retailer is Helvar Systems GmbH.
+[6] The warranty expires on 8 May 2028.
+[7] The product covered is the Velora 5 e-bike.","1) What is excluded from the warranty?
+2) How long is the warranty period?
+3) When was the product purchased?
+4) To which product does the certificate apply?"
+"Warranty certificate (ref. D0302)
+[1] This certificate applies to the Pixon 27 monitor.
+[2] The warranty period is 60 months.
+[3] Repairs are carried out at the service centre in Basel.
+[4] Warranty cover ends on 13 February 2028.
+[5] The following is excluded from the warranty: cosmetic scratches.
+[6] The repair turnaround time is 7 days.","1) Where is the authorised service centre?
+2) When does the warranty expire?
+3) Who sold the product?
+4) What is the purchase date?"
+"Warranty certificate (ref. D0303)
+[1] The product was purchased on 4 November 2026.
+[2] The repair turnaround time is 5 days.
+[3] The product was bought for CHF 9,650.00.
+[4] The warranty period is 12 months.
+[5] The manufacturer is Solvane Chimie SA.
+[6] Repairs are carried out at the service centre in Thun.
+[7] The warranty expires on 17 March 2027.","1) When does the warranty expire?
+2) When was the product purchased?
+3) Which serial number does the product carry?
+4) Which company is the retailer?"
+"Warranty certificate (ref. D0304)
+[1] The product was bought for EUR 4,100.00.
+[2] The product covered is the Sonat 90 soundbar.
+[3] The following is excluded from the warranty: accidental breakage.
+[4] The manufacturer is Greifenau Bau GmbH.
+[5] The serial number is SN-3358-32075.","1) Who sold the product?
+2) What is excluded from the warranty?
+3) To which product does the certificate apply?
+4) When was the product purchased?"
+"Warranty certificate (ref. D0305)
+[1] The warranty does not cover normal wear and tear.
+[2] The manufacturer is Uferweg Consulting AG.
+[3] The retailer is Calverio Software SA.
+[4] The warranty period is 36 months.
+[5] The authorised service centre is in Bellinzona.
+[6] The purchase date is 24 February 2027.","1) For how long is the product under warranty?
+2) In which city are repairs carried out?
+3) On what date does warranty cover end?
+4) For how much was the product bought?"
+"Warranty certificate (ref. D0306)
+[1] The purchase price was EUR 3,200.00.
+[2] The authorised service centre is in Geneva.
+[3] The warranty expires on 22 January 2028.
+[4] The product carries the serial number SN-7030-34810.
+[5] The following is excluded from the warranty: normal wear and tear.","1) Where is the authorised service centre?
+2) What is the repair turnaround time?
+3) When was the product purchased?
+4) What was the purchase price?"
+"Warranty certificate (ref. D0307)
+[1] The purchase price was CHF 8,050.00.
+[2] The product was purchased on 24 November 2028.
+[3] This certificate applies to the Terrano 18 cordless drill.
+[4] The product was sold by Helvar Systems GmbH.
+[5] Warranty cover ends on 16 March 2028.
+[6] Repairs are carried out at the service centre in Chur.","1) What is the serial number?
+2) Who sold the product?
+3) Who is the manufacturer?
+4) When does the warranty expire?"
+"Warranty certificate (ref. D0308)
+[1] The warranty does not cover accidental breakage.
+[2] Repairs are completed within 5 days.
+[3] The warranty period is 12 months.
+[4] The manufacturer is Solvane Chimie SA.
+[5] The purchase price was CHF 1,800.00.","1) When does the warranty expire?
+2) What was the purchase price?
+3) Within what time are repairs completed?
+4) Who sold the product?"
+"Warranty certificate (ref. D0309)
+[1] Warranty cover ends on 1 January 2026.
+[2] The product was bought for CHF 3,900.00.
+[3] Repairs are completed within 60 days.
+[4] The serial number is SN-7365-74040.
+[5] The authorised service centre is in Geneva.
+[6] The following is excluded from the warranty: accidental breakage.
+[7] The manufacturer is Ronvaux Horlogerie SA.","1) What does the warranty not cover?
+2) What is the serial number?
+3) To which product does the certificate apply?
+4) When was the product purchased?"
+"Warranty certificate (ref. D0310)
+[1] Repairs are carried out at the service centre in Geneva.
+[2] Repairs are completed within 30 days.
+[3] This certificate applies to the Corva 12 espresso machine.
+[4] The warranty period is 48 months.
+[5] The product is made by Seefeld Immobilien AG.","1) Who sold the product?
+2) What is excluded from the warranty?
+3) Which company makes the product?
+4) Which product is covered?"
+"Warranty certificate (ref. D0311)
+[1] The serial number is SN-1894-28575.
+[2] The manufacturer is Rivaz Conseil SA.
+[3] The authorised service centre is in Zurich.
+[4] The purchase date is 24 May 2028.
+[5] The repair turnaround time is 45 days.
+[6] The purchase price was CHF 8,900.00.","1) What does the warranty not cover?
+2) What is the serial number?
+3) Which company is the retailer?
+4) When was the product purchased?"
+"Warranty certificate (ref. D0312)
+[1] Warranty cover ends on 5 July 2028.
+[2] The warranty does not cover damage from unauthorised repairs.
+[3] The authorised service centre is in Bern.
+[4] The purchase price was EUR 1,300.00.
+[5] The product was sold by Helvar Systems GmbH.
+[6] The product was purchased on 25 October 2026.","1) Which product is covered?
+2) What was the purchase price?
+3) Who is the manufacturer?
+4) What does the warranty not cover?"
+"Warranty certificate (ref. D0313)
+[1] The product covered is the Calda 60 oven.
+[2] The serial number is SN-2325-65148.
+[3] The product is made by Val Sorda Alimentari SA.
+[4] The purchase price was EUR 6,900.00.
+[5] The warranty does not cover damage from unauthorised repairs.
+[6] The repair turnaround time is 7 days.
+[7] The warranty expires on 19 March 2028.","1) For how long is the product under warranty?
+2) Who sold the product?
+3) For how much was the product bought?
+4) Who is the manufacturer?"
+"Warranty certificate (ref. D0314)
+[1] The product is under warranty for 18 months.
+[2] The following is excluded from the warranty: damage from unauthorised repairs.
+[3] The product is made by Ronvaux Horlogerie SA.
+[4] Warranty cover ends on 8 August 2028.
+[5] The purchase price was CHF 7,700.00.
+[6] The serial number is SN-7969-26553.","1) Which company is the retailer?
+2) Who is the manufacturer?
+3) What is the serial number?
+4) What is the repair turnaround time?"
+"Warranty certificate (ref. D0315)
+[1] The product was sold by Alpenrose Logistik AG.
+[2] The warranty expires on 15 December 2028.
+[3] This certificate applies to the Pixon 27 monitor.
+[4] The product was bought for EUR 7,500.00.
+[5] The purchase date is 24 December 2027.
+[6] The authorised service centre is in Zurich.","1) How long is the warranty period?
+2) What was the purchase price?
+3) Which company makes the product?
+4) Who sold the product?"
+"Warranty certificate (ref. D0316)
+[1] The purchase date is 1 October 2027.
+[2] The manufacturer is Seefeld Immobilien AG.
+[3] The product was bought for EUR 1,350.00.
+[4] The warranty period is 36 months.
+[5] Repairs are completed within 14 days.","1) Which company is the retailer?
+2) What is excluded from the warranty?
+3) Which company makes the product?
+4) For how long is the product under warranty?"
+"Warranty certificate (ref. D0317)
+[1] This certificate applies to the Nordal 700 washing machine.
+[2] The product is under warranty for 12 months.
+[3] The retailer is Brunnmatt Elektro GmbH.
+[4] Warranty cover ends on 8 October 2028.
+[5] The repair turnaround time is 20 days.
+[6] Repairs are carried out at the service centre in St. Gallen.
+[7] The purchase price was CHF 5,200.00.","1) Which company is the retailer?
+2) In which city are repairs carried out?
+3) When was the product purchased?
+4) Which serial number does the product carry?"
+"Warranty certificate (ref. D0318)
+[1] Repairs are carried out at the service centre in Thun.
+[2] The warranty does not cover accidental breakage.
+[3] The product carries the serial number SN-1546-22277.
+[4] The product was purchased on 13 May 2028.
+[5] The product is made by Seefeld Immobilien AG.","1) Within what time are repairs completed?
+2) What is the purchase date?
+3) Which serial number does the product carry?
+4) Which company is the retailer?"
+"Warranty certificate (ref. D0319)
+[1] The purchase price was CHF 1,250.00.
+[2] The repair turnaround time is 5 days.
+[3] The product was purchased on 20 November 2027.
+[4] Warranty cover ends on 4 August 2027.
+[5] The retailer is Brunnmatt Elektro GmbH.
+[6] Repairs are carried out at the service centre in Lugano.","1) What is the purchase date?
+2) Which company makes the product?
+3) What does the warranty not cover?
+4) Where is the authorised service centre?"
+"Warranty certificate (ref. D0320)
+[1] The repair turnaround time is 30 days.
+[2] The warranty does not cover damage from unauthorised repairs.
+[3] The authorised service centre is in Biel.
+[4] The product was purchased on 28 August 2026.
+[5] The product is under warranty for 24 months.
+[6] The warranty expires on 10 September 2027.
+[7] The retailer is Montebre Trading SA.","1) When was the product purchased?
+2) Which company is the retailer?
+3) Which product is covered?
+4) Who is the manufacturer?"

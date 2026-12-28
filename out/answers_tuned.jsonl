@@ -1,0 +1,1264 @@
+{"id": "D0251-en-2", "output": "[5] The net amount is CHF 27,000.00.\n"}
+{"id": "D0273-en-2", "output": "[5] The expected delivery date is 12 February 2028.\n"}
+{"id": "D0263-en-4", "output": "Not in the source.\n"}
+{"id": "D0273-en-3", "output": "Not in the source.\n"}
+{"id": "D0273-en-1", "output": "[2] The goods were dispatched on 27 June 2026.\n"}
+{"id": "D0251-en-3", "output": "Not in the source.\n"}
+{"id": "D0263-en-3", "output": "[1] Cover is provided up to CHF 4,625,000.00.\n"}
+{"id": "D0286-en-1", "output": "[4] The loan amount is CHF 4,875,000.00.\n"}
+{"id": "D0308-en-4", "output": "[4] The manufacturer is Solvane Chimie SA.\n"}
+{"id": "D0273-en-4", "output": "Not in the source.\n"}
+{"id": "D0286-en-2", "output": "Not in the source.\n"}
+{"id": "D0243-en-3", "output": "[5] The monthly rent is CHF 4,100.00.\n"}
+{"id": "D0243-en-4", "output": "Not in the source.\n"}
+{"id": "D0316-en-1", "output": "Not in the source.\n"}
+{"id": "D0308-en-2", "output": "[5] The purchase price was CHF 1,800.00.\n"}
+{"id": "D0316-en-3", "output": "[2] The manufacturer is Seefeld Immobilien AG.\n"}
+{"id": "D0251-en-1", "output": "[4] The invoice refers to purchase order PO-87628.\n"}
+{"id": "D0308-en-1", "output": "[3] The warranty period is 12 months.\n"}
+{"id": "D0251-en-4", "output": "Not in the source.\n"}
+{"id": "D0316-en-2", "output": "Not in the source.\n"}
+{"id": "D0273-it-2", "output": "[5] La data prevista di consegna è il 12 febbraio 2028.\n"}
+{"id": "D0273-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0286-en-4", "output": "Not in the source.\n"}
+{"id": "D0273-it-1", "output": "[2] La merce è stata spedita il 27 giugno 2026.\n"}
+{"id": "D0257-en-4", "output": "Not in the source.\n"}
+{"id": "D0263-en-1", "output": "Not in the source.\n"}
+{"id": "D0254-en-2", "output": "Not in the source.\n"}
+{"id": "D0257-en-3", "output": "[2] Payment is due 90 days after delivery.\n"}
+{"id": "D0275-en-3", "output": "[3] The goods are shipped by Bergkamm Analytics SA.\n"}
+{"id": "D0275-en-4", "output": "Not in the source.\n"}
+{"id": "D0243-fr-3", "output": "[5] Le loyer mensuel est de 4 100,00 CHF.\n"}
+{"id": "D0273-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0308-en-3", "output": "[2] Repairs are completed within 5 days.\n"}
+{"id": "D0243-en-1", "output": "[2] The apartment is located in Lucerne.\n"}
+{"id": "D0243-en-2", "output": "Not in the source.\n"}
+{"id": "D0254-en-3", "output": "[4] Payment is due on 18 October 2027.\n"}
+{"id": "D0257-en-2", "output": "[1] 410 units are ordered.\n"}
+{"id": "D0316-en-4", "output": "[4] The warranty period is 36 months.\n"}
+{"id": "D0263-en-2", "output": "[5] The insurance cover expires on 19 May 2027.\n"}
+{"id": "D0273-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0243-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0254-en-4", "output": "[5] The invoice is addressed to Uferweg Consulting AG.\n"}
+{"id": "D0256-en-1", "output": "Not in the source.\n"}
+{"id": "D0275-en-1", "output": "Not in the source.\n"}
+{"id": "D0254-en-1", "output": "Not in the source.\n"}
+{"id": "D0257-en-1", "output": "Not in the source.\n"}
+{"id": "D0273-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0285-en-3", "output": "Not in the source.\n"}
+{"id": "D0286-en-3", "output": "[2] Interest is charged at 10% per year.\n"}
+{"id": "D0273-fr-2", "output": "[5] La date de livraison prévue est le 12 février 2028.\n"}
+{"id": "D0300-en-2", "output": "Not in the source.\n"}
+{"id": "D0275-en-2", "output": "[2] The goods are delivered to Lausanne.\n"}
+{"id": "D0256-en-3", "output": "[1] The order is placed with Hartbruck Stahl AG.\n"}
+{"id": "D0251-fr-2", "output": "[5] Le montant net est de 27 000,00 CHF.\n"}
+{"id": "D0256-en-4", "output": "[2] The payment term is 5 days from delivery.\n"}
+{"id": "D0263-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0273-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0285-en-1", "output": "Not in the source.\n"}
+{"id": "D0256-en-2", "output": "Not in the source.\n"}
+{"id": "D0289-en-4", "output": "[1] The lender is Eschengrund Holz GmbH.\n"}
+{"id": "D0304-fr-1", "output": "[4] Le fabricant est Greifenau Bau GmbH.\n"}
+{"id": "D0308-it-1", "output": "[3] Il periodo di garanzia è di 12 mesi.\n"}
+{"id": "D0263-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0308-fr-4", "output": "[4] Le fabricant est Solvane Chimie SA.\n"}
+{"id": "D0308-it-4", "output": "[4] Il produttore è Solvane Chimie SA.\n"}
+{"id": "D0304-en-1", "output": "Not in the source.\n"}
+{"id": "D0289-en-1", "output": "[5] The loan term is 24 months.\n"}
+{"id": "D0261-en-2", "output": "[5] The insurer is Falkenried Versicherung AG.\n"}
+{"id": "D0273-de-1", "output": "[2] Die Ware wurde am 27. Juni 2026 versandt.\n"}
+{"id": "D0308-fr-2", "output": "[5] Le prix d'achat était de 1 800,00 CHF.\n"}
+{"id": "D0308-it-2", "output": "[5] Il prezzo di acquisto era di CHF 1.800,00.\n"}
+{"id": "D0243-fr-1", "output": "[2] L'appartement est situé à Lucerne.\n"}
+{"id": "D0263-fr-3", "output": "[1] La couverture est fournie jusqu'à 4 625 000,00 CHF.\n"}
+{"id": "D0263-it-3", "output": "[1] La copertura è fornita fino a CHF 4.625.000,00.\n"}
+{"id": "D0273-fr-1", "output": "[2] Les marchandises ont été expédiées le 27 juin 2026.\n"}
+{"id": "D0243-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0285-en-4", "output": "[3] The monthly instalment is EUR 7,350.00.\n"}
+{"id": "D0300-en-3", "output": "[1] The loan term is 12 months.\n"}
+{"id": "D0306-fr-4", "output": "[1] Le prix d'achat était de 3 200,00 EUR.\n"}
+{"id": "D0310-en-1", "output": "Not in the source.\n"}
+{"id": "D0242-en-2", "output": "[3] Rent of CHF 3,150.00 is payable each month.\n"}
+{"id": "D0243-it-3", "output": "[5] L'affitto mensile è di CHF 4.100,00.\n"}
+{"id": "D0273-de-2", "output": "[5] Das voraussichtliche Lieferdatum ist der 12. Februar 2028.\n"}
+{"id": "D0304-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0308-fr-1", "output": "[3] La période de garantie est de 12 mois.\n"}
+{"id": "D0311-en-2", "output": "[1] The serial number is SN-1894-28575.\n"}
+{"id": "D0304-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0304-it-2", "output": "[3] Sono esclusi dalla garanzia: i danni accidentali.\n"}
+{"id": "D0310-en-4", "output": "[3] This certificate applies to the Corva 12 espresso machine.\n"}
+{"id": "D0251-it-2", "output": "[5] L'importo netto è di CHF 27.000,00.\n"}
+{"id": "D0273-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0300-en-4", "output": "[2] Early repayment incurs a fee of 4% of the outstanding amount.\n"}
+{"id": "D0304-en-4", "output": "Not in the source.\n"}
+{"id": "D0306-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0243-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0260-en-1", "output": "[6] The quantity ordered is 2070 units.\n"}
+{"id": "D0255-en-1", "output": "[4] Rivaz Conseil SA is the supplier issuing this invoice.\n"}
+{"id": "D0260-en-2", "output": "Not in the source.\n"}
+{"id": "D0267-en-2", "output": "Not in the source.\n"}
+{"id": "D0289-en-3", "output": "Not in the source.\n"}
+{"id": "D0311-en-3", "output": "Not in the source.\n"}
+{"id": "D0316-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0243-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0249-en-1", "output": "[5] The employee is Thomas Gerber.\n"}
+{"id": "D0275-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0275-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0304-fr-2", "output": "[3] Sont exclus de la garantie : les bris accidentels.\n"}
+{"id": "D0306-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0311-en-4", "output": "[4] The purchase date is 24 May 2028.\n"}
+{"id": "D0316-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0251-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0275-de-2", "output": "[2] Die Ware wird nach Lausanne geliefert.\n"}
+{"id": "D0304-en-2", "output": "[3] The following is excluded from the warranty: accidental breakage.\n"}
+{"id": "D0316-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0249-en-2", "output": "[1] The position is financial analyst.\n"}
+{"id": "D0275-it-3", "output": "[3] La merce è spedita da Bergkamm Analytics SA.\n"}
+{"id": "D0311-en-1", "output": "Not in the source.\n"}
+{"id": "D0254-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0261-en-4", "output": "Not in the source.\n"}
+{"id": "D0286-fr-1", "output": "[4] Le montant du prêt est de 4 875 000,00 CHF.\n"}
+{"id": "D0310-en-3", "output": "[5] The product is made by Seefeld Immobilien AG.\n"}
+{"id": "D0316-fr-3", "output": "[2] Le fabricant est Seefeld Immobilien AG.\n"}
+{"id": "D0316-it-3", "output": "[2] Il produttore è Seefeld Immobilien AG.\n"}
+{"id": "D0255-en-2", "output": "Not in the source.\n"}
+{"id": "D0264-en-1", "output": "[4] The policy number is POL-319956.\n"}
+{"id": "D0285-en-2", "output": "[4] The loan must be fully repaid by 27 June 2028.\n"}
+{"id": "D0304-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0316-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0251-fr-1", "output": "[4] La facture se réfère au bon de commande PO-87628.\n"}
+{"id": "D0254-fr-4", "output": "[5] La facture est adressée à Uferweg Consulting AG.\n"}
+{"id": "D0261-fr-2", "output": "[5] L'assureur est Falkenried Versicherung AG.\n"}
+{"id": "D0264-en-3", "output": "[3] The insured sum is EUR 4,800,000.00.\n"}
+{"id": "D0277-en-3", "output": "[2] The project manager is Martina Colombo.\n"}
+{"id": "D0286-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0300-en-1", "output": "Not in the source.\n"}
+{"id": "D0306-fr-1", "output": "[2] Le centre de service agréé se trouve à Genève.\n"}
+{"id": "D0259-en-2", "output": "[5] The order date is 1 November 2028.\n"}
+{"id": "D0261-en-3", "output": "[3] The insured sum is EUR 2,750,000.00.\n"}
+{"id": "D0275-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0275-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0304-fr-3", "output": "[2] Le produit couvert est la barre de son Sonat 90.\n"}
+{"id": "D0308-de-1", "output": "[3] Die Garantiezeit beträgt 12 Monate.\n"}
+{"id": "D0308-de-2", "output": "[5] Der Kaufpreis betrug CHF 1.800,00.\n"}
+{"id": "D0310-en-2", "output": "Not in the source.\n"}
+{"id": "D0242-en-4", "output": "Not in the source.\n"}
+{"id": "D0243-it-1", "output": "[2] L'appartamento si trova a Lucerna.\n"}
+{"id": "D0274-en-1", "output": "Not in the source.\n"}
+{"id": "D0306-en-4", "output": "[1] The purchase price was EUR 3,200.00.\n"}
+{"id": "D0255-en-3", "output": "[5] The invoice is addressed to Dufourstein Finanz AG.\n"}
+{"id": "D0308-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0318-en-2", "output": "[4] The product was purchased on 13 May 2028.\n"}
+{"id": "D0250-en-1", "output": "[2] The employee is hired as marketing assistant.\n"}
+{"id": "D0260-en-4", "output": "[4] Delivery is requested by 15 July 2028.\n"}
+{"id": "D0267-en-4", "output": "[3] The service provider is Rivaz Conseil SA.\n"}
+{"id": "D0277-en-2", "output": "Not in the source.\n"}
+{"id": "D0289-en-2", "output": "[5] The loan term is 24 months.\n"}
+{"id": "D0304-it-3", "output": "[2] Il prodotto coperto è la soundbar Sonat 90.\n"}
+{"id": "D0242-en-3", "output": "Not in the source.\n"}
+{"id": "D0249-en-4", "output": "Not in the source.\n"}
+{"id": "D0255-en-4", "output": "Not in the source.\n"}
+{"id": "D0257-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0259-en-3", "output": "[3] 3220 units are ordered.\n"}
+{"id": "D0259-en-4", "output": "Not in the source.\n"}
+{"id": "D0263-it-2", "output": "[5] La copertura assicurativa scade il 19 maggio 2027.\n"}
+{"id": "D0275-it-2", "output": "[2] La merce viene consegnata a Losanna.\n"}
+{"id": "D0304-en-3", "output": "[2] The product covered is the Sonat 90 soundbar.\n"}
+{"id": "D0306-en-3", "output": "Not in the source.\n"}
+{"id": "D0311-fr-2", "output": "[1] Le numéro de série est SN-1894-28575.\n"}
+{"id": "D0267-en-1", "output": "[4] Customer data is hosted in the Netherlands.\n"}
+{"id": "D0308-it-3", "output": "[2] Le riparazioni vengono completate entro 5 giorni.\n"}
+{"id": "D0254-fr-3", "output": "[4] Le paiement est dû le 18 octobre 2027.\n"}
+{"id": "D0311-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0318-en-4", "output": "Not in the source.\n"}
+{"id": "D0249-en-3", "output": "Not in the source.\n"}
+{"id": "D0306-it-4", "output": "[1] Il prezzo di acquisto era di EUR 3.200,00.\n"}
+{"id": "D0251-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0256-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0257-fr-2", "output": "[1] 410 unités sont commandées.\n"}
+{"id": "D0260-en-3", "output": "Not in the source.\n"}
+{"id": "D0261-en-1", "output": "Not in the source.\n"}
+{"id": "D0264-en-4", "output": "Not in the source.\n"}
+{"id": "D0277-en-1", "output": "Not in the source.\n"}
+{"id": "D0277-en-4", "output": "[4] The selected software vendor is Montebre Trading SA.\n"}
+{"id": "D0286-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0306-en-2", "output": "Not in the source.\n"}
+{"id": "D0250-en-4", "output": "Not in the source.\n"}
+{"id": "D0251-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0275-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0254-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0254-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0254-it-4", "output": "[5] La fattura è intestata a Uferweg Consulting AG.\n"}
+{"id": "D0243-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0257-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0259-en-1", "output": "Not in the source.\n"}
+{"id": "D0275-de-3", "output": "[3] Die Ware wird von Bergkamm Analytics SA versandt.\n"}
+{"id": "D0289-fr-4", "output": "[1] Le prêteur est Eschengrund Holz GmbH.\n"}
+{"id": "D0308-fr-3", "output": "[2] Les réparations sont effectuées dans un délai de 5 jours.\n"}
+{"id": "D0311-fr-4", "output": "[4] La date d'achat est le 24 mai 2028.\n"}
+{"id": "D0243-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0250-en-3", "output": "Not in the source.\n"}
+{"id": "D0254-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0257-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0257-it-2", "output": "[1] Sono ordinate 410 unità.\n"}
+{"id": "D0263-fr-2", "output": "[5] La couverture d'assurance expire le 19 mai 2027.\n"}
+{"id": "D0264-en-2", "output": "Not in the source.\n"}
+{"id": "D0274-en-2", "output": "[6] The goods are shipped by Quellwasser Energie AG.\n"}
+{"id": "D0275-fr-2", "output": "[2] Les marchandises sont livrées à Lausanne.\n"}
+{"id": "D0306-en-1", "output": "[2] The authorised service centre is in Geneva.\n"}
+{"id": "D0311-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0263-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0267-en-3", "output": "Not in the source.\n"}
+{"id": "D0275-fr-3", "output": "[3] Les marchandises sont expédiées par Bergkamm Analytics SA.\n"}
+{"id": "D0255-fr-1", "output": "[4] Rivaz Conseil SA est le fournisseur émettant cette facture.\n"}
+{"id": "D0263-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0275-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0285-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0306-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0316-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0316-it-4", "output": "[4] Il periodo di garanzia è di 36 mesi.\n"}
+{"id": "D0257-fr-3", "output": "[2] Le paiement est dû 90 jours après la livraison.\n"}
+{"id": "D0261-it-2", "output": "[5] L'assicuratore è Falkenried Versicherung AG.\n"}
+{"id": "D0278-en-2", "output": "[4] Camille Rochat is the sponsor of the project.\n"}
+{"id": "D0292-en-4", "output": "[3] The loan amount is CHF 4,750,000.00.\n"}
+{"id": "D0316-de-4", "output": "[4] Die Garantiezeit beträgt 36 Monate.\n"}
+{"id": "D0318-en-1", "output": "Not in the source.\n"}
+{"id": "D0243-de-3", "output": "[5] Der monatliche Mietzins beträgt CHF 4'100.00.\n"}
+{"id": "D0286-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0316-fr-4", "output": "[4] La période de garantie est de 36 mois.\n"}
+{"id": "D0278-en-3", "output": "Not in the source.\n"}
+{"id": "D0242-en-1", "output": "[5] The landlord may terminate the lease with 6 months notice.\n"}
+{"id": "D0249-fr-1", "output": "[5] L'employé est Thomas Gerber.\n"}
+{"id": "D0256-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0257-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0274-en-3", "output": "[3] The place of dispatch is Lucerne.\n"}
+{"id": "D0316-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0318-fr-2", "output": "[4] Le produit a été acheté le 13 mai 2028.\n"}
+{"id": "D0319-en-1", "output": "[3] The product was purchased on 20 November 2027.\n"}
+{"id": "D0251-it-1", "output": "[4] La fattura si riferisce all'ordine di acquisto PO-87628.\n"}
+{"id": "D0264-it-1", "output": "[4] Il numero di polizza è POL-319956.\n"}
+{"id": "D0285-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0315-en-4", "output": "[1] The product was sold by Alpenrose Logistik AG.\n"}
+{"id": "D0318-en-3", "output": "[3] The product carries the serial number SN-1546-22277.\n"}
+{"id": "D0289-fr-1", "output": "[5] La durée du prêt est de 24 mois.\n"}
+{"id": "D0292-en-3", "output": "[2] The collateral for the loan is an assignment of customer receivables.\n"}
+{"id": "D0274-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0278-en-4", "output": "[1] Costs to date amount to EUR 20,500.00.\n"}
+{"id": "D0286-fr-3", "output": "[2] Les intérêts sont facturés au taux de 10 % par an.\n"}
+{"id": "D0316-de-3", "output": "[2] Der Hersteller ist die Seefeld Immobilien AG.\n"}
+{"id": "D0243-de-1", "output": "[2] Die Wohnung befindet sich in Luzern.\n"}
+{"id": "D0254-it-3", "output": "[4] Il pagamento è dovuto entro il 18 ottobre 2027.\n"}
+{"id": "D0264-fr-1", "output": "[4] Le numéro de police est POL-319956.\n"}
+{"id": "D0274-en-4", "output": "Not in the source.\n"}
+{"id": "D0249-it-1", "output": "[5] Il dipendente è Thomas Gerber.\n"}
+{"id": "D0257-it-3", "output": "[2] Il pagamento è dovuto 90 giorni dopo la consegna.\n"}
+{"id": "D0286-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0298-en-1", "output": "Not in the source.\n"}
+{"id": "D0305-en-4", "output": "Not in the source.\n"}
+{"id": "D0306-it-1", "output": "[2] Il centro assistenza autorizzato si trova a Ginevra.\n"}
+{"id": "D0252-en-3", "output": "[6] The invoice date is 6 June 2027.\n"}
+{"id": "D0254-de-3", "output": "[4] Der Zahlungstermin ist der 18. Oktober 2027.\n"}
+{"id": "D0263-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0271-en-3", "output": "[2] The shipment can be tracked under TRK-75440782.\n"}
+{"id": "D0300-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0305-en-3", "output": "[4] The warranty period is 36 months.\n"}
+{"id": "D0306-de-4", "output": "[1] Der Kaufpreis betrug 3.200,00 EUR.\n"}
+{"id": "D0311-de-2", "output": "[1] Die Seriennummer ist SN-1894-28575.\n"}
+{"id": "D0319-en-2", "output": "Not in the source.\n"}
+{"id": "D0248-en-4", "output": "[4] The employer is Hartbruck Stahl AG.\n"}
+{"id": "D0251-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0278-en-1", "output": "Not in the source.\n"}
+{"id": "D0279-en-2", "output": "Not in the source.\n"}
+{"id": "D0285-fr-4", "output": "[3] La mensualité s'élève à 7 350,00 EUR.\n"}
+{"id": "D0305-en-2", "output": "[5] The authorised service centre is in Bellinzona.\n"}
+{"id": "D0306-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0319-en-3", "output": "Not in the source.\n"}
+{"id": "D0250-en-2", "output": "[5] The employee receives a signing bonus of EUR 950.00.\n"}
+{"id": "D0271-en-1", "output": "[3] The place of dispatch is Neuchatel.\n"}
+{"id": "D0289-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0315-en-2", "output": "[4] The product was bought for EUR 7,500.00.\n"}
+{"id": "D0254-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0255-fr-3", "output": "[5] La facture est adressée à Dufourstein Finanz AG.\n"}
+{"id": "D0255-it-1", "output": "[4] Rivaz Conseil SA è il fornitore che emette questa fattura.\n"}
+{"id": "D0286-it-1", "output": "[4] L'importo del prestito è di CHF 4.875.000,00.\n"}
+{"id": "D0298-en-3", "output": "Not in the source.\n"}
+{"id": "D0311-de-4", "output": "[4] Das Kaufdatum ist der 24. Mai 2028.\n"}
+{"id": "D0312-en-3", "output": "[5] The product was sold by Helvar Systems GmbH.\n"}
+{"id": "D0318-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0242-fr-2", "output": "[3] Un loyer de 3 150,00 CHF est payable chaque mois.\n"}
+{"id": "D0255-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0261-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0279-en-1", "output": "[6] Hugo Chappuis is the sponsor of the project.\n"}
+{"id": "D0304-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0306-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0311-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0312-en-1", "output": "Not in the source.\n"}
+{"id": "D0249-fr-2", "output": "[1] Le poste est celui d'analyste financier.\n"}
+{"id": "D0252-en-1", "output": "Not in the source.\n"}
+{"id": "D0256-fr-3", "output": "[1] La commande est passée auprès de Hartbruck Stahl AG.\n"}
+{"id": "D0261-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0292-en-2", "output": "Not in the source.\n"}
+{"id": "D0246-en-1", "output": "Not in the source.\n"}
+{"id": "D0246-en-3", "output": "[2] A probation period of 1 month is agreed.\n"}
+{"id": "D0292-en-1", "output": "Not in the source.\n"}
+{"id": "D0304-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0305-en-1", "output": "[4] The warranty period is 36 months.\n"}
+{"id": "D0308-de-3", "output": "[2] Reparaturen werden innerhalb von 5 Tagen abgeschlossen.\n"}
+{"id": "D0315-en-1", "output": "Not in the source.\n"}
+{"id": "D0315-en-3", "output": "Not in the source.\n"}
+{"id": "D0241-en-1", "output": "Not in the source.\n"}
+{"id": "D0246-en-2", "output": "Not in the source.\n"}
+{"id": "D0254-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0254-de-4", "output": "[5] Die Rechnung ist adressiert an Uferweg Consulting AG.\n"}
+{"id": "D0255-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0256-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0290-en-3", "output": "[1] The loan must be fully repaid by 27 June 2028.\n"}
+{"id": "D0310-fr-1", "output": "[5] Le produit est fabriqué par Seefeld Immobilien AG.\n"}
+{"id": "D0312-en-2", "output": "[4] The purchase price was EUR 1,300.00.\n"}
+{"id": "D0319-en-4", "output": "[6] Repairs are carried out at the service centre in Lugano.\n"}
+{"id": "D0252-en-4", "output": "[2] This invoice carries the number INV-2026-18416.\n"}
+{"id": "D0258-en-3", "output": "[3] The unit price is EUR 315.00.\n"}
+{"id": "D0258-en-4", "output": "[1] The order is placed with Mirabel Optique SA.\n"}
+{"id": "D0261-fr-3", "output": "[3] La somme assurée est de 2 750 000,00 EUR.\n"}
+{"id": "D0274-it-3", "output": "[3] Il luogo di spedizione è Lucerna.\n"}
+{"id": "D0311-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0315-fr-4", "output": "[1] Le produit a été vendu par Alpenrose Logistik AG.\n"}
+{"id": "D0249-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0255-it-3", "output": "[5] La fattura è indirizzata a Dufourstein Finanz AG.\n"}
+{"id": "D0256-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0268-en-4", "output": "[3] All data is stored in data centres in Italy.\n"}
+{"id": "D0277-fr-3", "output": "[2] La chef de projet est Martina Colombo.\n"}
+{"id": "D0298-en-2", "output": "[4] Interest is charged at 1.5% per year.\n"}
+{"id": "D0300-fr-3", "output": "[1] La durée du prêt est de 12 mois.\n"}
+{"id": "D0310-fr-4", "output": "[3] Ce certificat s'applique à la machine à espresso Corva 12.\n"}
+{"id": "D0258-en-2", "output": "Not in the source.\n"}
+{"id": "D0264-it-3", "output": "[3] La somma assicurata è di EUR 4.800.000,00.\n"}
+{"id": "D0271-en-4", "output": "Not in the source.\n"}
+{"id": "D0299-en-2", "output": "[5] The loan is granted to Wintermoos Hotels AG.\n"}
+{"id": "D0306-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0318-fr-3", "output": "[3] Le produit porte le numéro de série SN-1546-22277.\n"}
+{"id": "D0252-en-2", "output": "Not in the source.\n"}
+{"id": "D0255-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0256-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0264-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0268-en-2", "output": "Not in the source.\n"}
+{"id": "D0290-en-4", "output": "[5] The collateral for the loan is a guarantee from the parent company.\n"}
+{"id": "D0298-en-4", "output": "[1] The monthly instalment is CHF 1,550.00.\n"}
+{"id": "D0305-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0249-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0249-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0261-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0263-de-3", "output": "[1] Der Versicherungsschutz beträgt bis zu CHF 4.625.000,00.\n"}
+{"id": "D0271-en-2", "output": "Not in the source.\n"}
+{"id": "D0274-it-2", "output": "[6] La merce è spedita da Quellwasser Energie AG.\n"}
+{"id": "D0279-en-3", "output": "[2] The selected software vendor is Ronvaux Horlogerie SA.\n"}
+{"id": "D0290-en-1", "output": "Not in the source.\n"}
+{"id": "D0295-en-2", "output": "Not in the source.\n"}
+{"id": "D0304-de-2", "output": "[3] Von der Garantie ausgenommen sind: unbeabsichtigte Beschädigungen.\n"}
+{"id": "D0312-en-4", "output": "[2] The warranty does not cover damage from unauthorised repairs.\n"}
+{"id": "D0315-fr-2", "output": "[4] Le produit a été acheté pour 7 500,00 EUR.\n"}
+{"id": "D0318-it-2", "output": "[4] Il prodotto è stato acquistato il 13 maggio 2028.\n"}
+{"id": "D0249-it-2", "output": "[1] La posizione è analista finanziario.\n"}
+{"id": "D0249-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0251-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0256-fr-4", "output": "[2] Le délai de paiement est de 5 jours à compter de la livraison.\n"}
+{"id": "D0279-en-4", "output": "Not in the source.\n"}
+{"id": "D0307-en-2", "output": "[4] The product was sold by Helvar Systems GmbH.\n"}
+{"id": "D0311-it-2", "output": "[1] Il numero di serie è SN-1894-28575.\n"}
+{"id": "D0255-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0256-de-3", "output": "[1] Die Bestellung wird bei der Hartbruck Stahl AG aufgegeben.\n"}
+{"id": "D0256-de-4", "output": "[2] Die Zahlungsfrist beträgt 5 Tage nach Lieferung.\n"}
+{"id": "D0285-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0295-en-3", "output": "[6] The purpose of the loan is to finance the acquisition of laboratory equipment.\n"}
+{"id": "D0311-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0258-en-1", "output": "Not in the source.\n"}
+{"id": "D0261-it-3", "output": "[3] La somma assicurata è di EUR 2.750.000,00.\n"}
+{"id": "D0274-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0292-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0295-en-1", "output": "Not in the source.\n"}
+{"id": "D0298-fr-1", "output": "[2] Le remboursement commence le 13 août 2026.\n"}
+{"id": "D0246-en-4", "output": "[1] After probation, the notice period is 6 months.\n"}
+{"id": "D0251-de-2", "output": "[5] Der Nettobetrag beträgt CHF 27.000,00.\n"}
+{"id": "D0264-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0289-it-4", "output": "[1] Il finanziatore è Eschengrund Holz GmbH.\n"}
+{"id": "D0292-fr-4", "output": "[3] Le montant du prêt est de 4 750 000,00 CHF.\n"}
+{"id": "D0302-en-3", "output": "Not in the source.\n"}
+{"id": "D0307-en-3", "output": "[4] The product was sold by Helvar Systems GmbH.\n"}
+{"id": "D0314-en-2", "output": "[3] The product is made by Ronvaux Horlogerie SA.\n"}
+{"id": "D0318-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0257-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0277-it-3", "output": "[2] Il project manager è Martina Colombo.\n"}
+{"id": "D0299-fr-2", "output": "[5] Le prêt est accordé à Wintermoos Hotels AG.\n"}
+{"id": "D0248-en-1", "output": "Not in the source.\n"}
+{"id": "D0256-it-3", "output": "[1] L'ordine è stato effettuato presso Hartbruck Stahl AG.\n"}
+{"id": "D0264-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0290-fr-4", "output": "[5] La garantie du prêt est une caution de la société mère.\n"}
+{"id": "D0305-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0307-en-1", "output": "Not in the source.\n"}
+{"id": "D0311-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0314-en-3", "output": "[6] The serial number is SN-7969-26553.\n"}
+{"id": "D0256-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0274-fr-3", "output": "[3] Le lieu d'expédition est Lucerne.\n"}
+{"id": "D0295-fr-3", "output": "[6] L'objet du prêt est de financer l'acquisition d'équipements de laboratoire.\n"}
+{"id": "D0257-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0261-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0274-it-4", "output": "[5] Il destinatario è Bergkamm Analytics SA.\n"}
+{"id": "D0277-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0285-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0293-en-4", "output": "[7] The loan is granted to Larchwood Robotics Ltd.\n"}
+{"id": "D0318-de-2", "output": "[4] Das Produkt wurde am 13. Mai 2028 gekauft.\n"}
+{"id": "D0257-de-3", "output": "[2] Die Zahlung ist 90 Tage nach Lieferung fällig.\n"}
+{"id": "D0267-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0287-en-1", "output": "[3] The loan runs for 12 months.\n"}
+{"id": "D0292-fr-3", "output": "[2] La garantie du prêt est une cession de créances clients.\n"}
+{"id": "D0299-en-3", "output": "Not in the source.\n"}
+{"id": "D0302-en-4", "output": "Not in the source.\n"}
+{"id": "D0318-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0245-en-2", "output": "Not in the source.\n"}
+{"id": "D0259-it-2", "output": "[5] La data dell'ordine è il 1 novembre 2028.\n"}
+{"id": "D0264-fr-3", "output": "[3] La somme assurée est de 4 800 000,00 EUR.\n"}
+{"id": "D0277-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0285-it-4", "output": "[3] La rata mensile è di EUR 7.350,00.\n"}
+{"id": "D0287-en-3", "output": "Not in the source.\n"}
+{"id": "D0306-de-1", "output": "[2] Das autorisierte Servicezentrum befindet sich in Genf.\n"}
+{"id": "D0307-en-4", "output": "[5] Warranty cover ends on 16 March 2028.\n"}
+{"id": "D0310-fr-3", "output": "[5] Le produit est fabriqué par Seefeld Immobilien AG.\n"}
+{"id": "D0314-en-1", "output": "Not in the source.\n"}
+{"id": "D0241-en-3", "output": "Not in the source.\n"}
+{"id": "D0242-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0259-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0267-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0285-fr-2", "output": "[4] Le prêt doit être intégralement remboursé avant le 27 juin 2028.\n"}
+{"id": "D0290-en-2", "output": "Not in the source.\n"}
+{"id": "D0304-de-3", "output": "[2] Das abgedeckte Produkt ist die Soundbar Sonat 90.\n"}
+{"id": "D0310-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0315-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0319-de-1", "output": "[3] Das Produkt wurde am 20. November 2027 gekauft.\n"}
+{"id": "D0241-en-2", "output": "[5] The lease runs until 14 August 2027.\n"}
+{"id": "D0248-en-2", "output": "Not in the source.\n"}
+{"id": "D0257-de-2", "output": "[1] Es werden 410 Einheiten bestellt.\n"}
+{"id": "D0259-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0264-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0277-de-3", "output": "[2] Die Projektleiterin ist Martina Colombo.\n"}
+{"id": "D0289-it-1", "output": "[5] La durata del prestito è di 24 mesi.\n"}
+{"id": "D0299-en-1", "output": "Not in the source.\n"}
+{"id": "D0318-it-3", "output": "[3] Il prodotto reca il numero di serie SN-1546-22277.\n"}
+{"id": "D0242-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0256-it-4", "output": "[2] Il termine di pagamento è di 5 giorni dalla consegna.\n"}
+{"id": "D0259-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0272-en-2", "output": "Not in the source.\n"}
+{"id": "D0286-it-3", "output": "[2] Gli interessi sono addebitati al 10% annuo.\n"}
+{"id": "D0289-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0295-en-4", "output": "[5] The final repayment is due on 4 November 2026.\n"}
+{"id": "D0295-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0302-en-2", "output": "[4] Warranty cover ends on 13 February 2028.\n"}
+{"id": "D0305-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0311-it-4", "output": "[4] La data di acquisto è il 24 maggio 2028.\n"}
+{"id": "D0245-en-4", "output": "[1] Rent of EUR 4,100.00 is payable each month.\n"}
+{"id": "D0259-fr-2", "output": "[5] La date de commande est le 1er novembre 2028.\n"}
+{"id": "D0260-de-1", "output": "[6] Die bestellte Menge beträgt 2070 Einheiten.\n"}
+{"id": "D0263-de-2", "output": "[5] Der Versicherungsschutz läuft am 19. Mai 2027 ab.\n"}
+{"id": "D0271-fr-3", "output": "[2] L'expédition peut être suivie sous le numéro TRK-75440782.\n"}
+{"id": "D0277-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0290-fr-3", "output": "[1] Le prêt doit être entièrement remboursé avant le 27 juin 2028.\n"}
+{"id": "D0298-fr-2", "output": "[4] Les intérêts sont facturés au taux de 1,5 % par an.\n"}
+{"id": "D0299-en-4", "output": "[6] The collateral for the loan is a mortgage on the office building.\n"}
+{"id": "D0305-fr-2", "output": "[5] Le centre de service agréé se trouve à Bellinzone.\n"}
+{"id": "D0247-en-2", "output": "[1] The employee is Laura Schmid.\n"}
+{"id": "D0248-en-3", "output": "[3] During probation, either party may terminate with 90 days notice.\n"}
+{"id": "D0251-de-1", "output": "[4] Die Rechnung bezieht sich auf die Bestellung PO-87628.\n"}
+{"id": "D0290-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0292-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0299-fr-4", "output": "[6] La garantie du prêt est une hypothèque sur le bâtiment de bureaux.\n"}
+{"id": "D0305-fr-1", "output": "[4] La période de garantie est de 36 mois.\n"}
+{"id": "D0305-it-2", "output": "[5] Il centro assistenza autorizzato si trova a Bellinzona.\n"}
+{"id": "D0314-en-4", "output": "Not in the source.\n"}
+{"id": "D0249-de-1", "output": "[5] Der Arbeitnehmer ist Thomas Gerber.\n"}
+{"id": "D0259-fr-3", "output": "[3] 3220 unités sont commandées.\n"}
+{"id": "D0259-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0259-it-3", "output": "[3] Sono state ordinate 3220 unità.\n"}
+{"id": "D0261-de-2", "output": "[5] Der Versicherer ist die Falkenried Versicherung AG.\n"}
+{"id": "D0267-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0268-en-3", "output": "Not in the source.\n"}
+{"id": "D0271-fr-1", "output": "[3] Le lieu d'expédition est Neuchâtel.\n"}
+{"id": "D0286-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0291-en-1", "output": "[3] The loan is granted to finance the acquisition of laboratory equipment.\n"}
+{"id": "D0295-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0298-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0305-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0319-fr-1", "output": "[3] Le produit a été acheté le 20 novembre 2027.\n"}
+{"id": "D0250-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0259-de-2", "output": "[5] Das Bestelldatum ist der 1. November 2028.\n"}
+{"id": "D0267-de-4", "output": "[3] Der Dienstleister ist die Rivaz Conseil SA.\n"}
+{"id": "D0274-de-1", "output": "[6] Die Ware wird von Quellwasser Energie AG versandt.\n"}
+{"id": "D0277-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0289-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0298-fr-4", "output": "[1] La mensualité est de 1 550,00 CHF.\n"}
+{"id": "D0305-it-1", "output": "[4] Il periodo di garanzia è di 36 mesi.\n"}
+{"id": "D0310-it-4", "output": "[3] Questo certificato si applica alla macchina da caffè espresso Corva 12.\n"}
+{"id": "D0241-en-4", "output": "[2] The monthly service charge is EUR 275.00.\n"}
+{"id": "D0277-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0277-fr-4", "output": "[4] Le fournisseur de logiciel sélectionné est Montebre Trading SA.\n"}
+{"id": "D0277-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0286-de-1", "output": "[4] Der Darlehensbetrag beträgt CHF 4.875.000,00.\n"}
+{"id": "D0291-en-3", "output": "[5] A loan of EUR 2,350,000.00 is granted.\n"}
+{"id": "D0293-en-1", "output": "Not in the source.\n"}
+{"id": "D0246-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0263-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0274-de-3", "output": "[3] Der Versandort ist Luzern.\n"}
+{"id": "D0310-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0310-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0315-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0319-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0260-it-1", "output": "[6] La quantità ordinata è di 2070 unità.\n"}
+{"id": "D0277-it-4", "output": "[4] Il fornitore software selezionato è Montebre Trading SA.\n"}
+{"id": "D0278-fr-2", "output": "[4] Camille Rochat est le sponsor du projet.\n"}
+{"id": "D0280-en-3", "output": "Not in the source.\n"}
+{"id": "D0287-en-4", "output": "Not in the source.\n"}
+{"id": "D0293-en-3", "output": "[3] Repayment begins on 17 January 2028.\n"}
+{"id": "D0319-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0249-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0260-fr-1", "output": "[6] La quantité commandée est de 2070 unités.\n"}
+{"id": "D0268-en-1", "output": "[2] The guaranteed monthly uptime is 99.0%.\n"}
+{"id": "D0271-de-1", "output": "[3] Der Absendeort ist Neuchatel.\n"}
+{"id": "D0272-en-3", "output": "Not in the source.\n"}
+{"id": "D0274-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0274-fr-4", "output": "[5] Le destinataire est Bergkamm Analytics SA.\n"}
+{"id": "D0279-fr-1", "output": "[6] Hugo Chappuis est le sponsor du projet.\n"}
+{"id": "D0284-en-3", "output": "[4] Interest is charged at 2.5% per year.\n"}
+{"id": "D0299-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0318-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0246-fr-3", "output": "[2] Une période d'essai de 1 mois est convenue.\n"}
+{"id": "D0250-fr-1", "output": "[2] L'employé est engagé en tant qu'assistant marketing.\n"}
+{"id": "D0250-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0274-fr-2", "output": "[6] Les marchandises sont expédiées par Quellwasser Energie AG.\n"}
+{"id": "D0280-en-1", "output": "[7] Louis Pittet leads the project as project manager.\n"}
+{"id": "D0298-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0300-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0302-en-1", "output": "[3] Repairs are carried out at the service centre in Basel.\n"}
+{"id": "D0310-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0251-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0260-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0271-it-3", "output": "[2] La spedizione può essere tracciata con il codice TRK-75440782.\n"}
+{"id": "D0272-en-1", "output": "[1] The insured value of the goods is CHF 20,250.00.\n"}
+{"id": "D0278-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0318-de-3", "output": "[3] Das Produkt trägt die Seriennummer SN-1546-22277.\n"}
+{"id": "D0244-en-4", "output": "[4] The tenant is Julie Monnier.\n"}
+{"id": "D0245-en-3", "output": "Not in the source.\n"}
+{"id": "D0249-de-2", "output": "[1] Die Position ist Finanzanalyst.\n"}
+{"id": "D0260-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0260-de-4", "output": "[4] Die Lieferung wird bis zum 15. Juli 2028 erbeten.\n"}
+{"id": "D0271-it-1", "output": "[3] Il luogo di spedizione è Neuchatel.\n"}
+{"id": "D0272-en-4", "output": "[2] The recipient is Montebre Trading SA.\n"}
+{"id": "D0284-en-2", "output": "Not in the source.\n"}
+{"id": "D0286-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0293-en-2", "output": "Not in the source.\n"}
+{"id": "D0293-fr-4", "output": "[7] Le prêt est accordé à Larchwood Robotics Ltd.\n"}
+{"id": "D0298-it-4", "output": "[1] La rata mensile è di CHF 1.550,00.\n"}
+{"id": "D0299-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0300-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0247-en-3", "output": "[7] The employer is Montebre Trading SA.\n"}
+{"id": "D0252-it-4", "output": "[2] Questa fattura porta il numero INV-2026-18416.\n"}
+{"id": "D0260-it-4", "output": "[4] La consegna è richiesta entro il 15 luglio 2028.\n"}
+{"id": "D0277-de-4", "output": "[4] Der ausgewählte Softwareanbieter ist Montebre Trading SA.\n"}
+{"id": "D0284-en-4", "output": "[7] Wintermoos Hotels AG grants the loan.\n"}
+{"id": "D0303-en-1", "output": "[7] The warranty expires on 17 March 2027.\n"}
+{"id": "D0303-en-4", "output": "Not in the source.\n"}
+{"id": "D0252-fr-4", "output": "[2] Cette facture porte le numéro INV-2026-18416.\n"}
+{"id": "D0260-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0267-de-1", "output": "[4] Kundendaten werden in den Niederlanden gehostet.\n"}
+{"id": "D0267-it-4", "output": "[3] Il fornitore del servizio è Rivaz Conseil SA.\n"}
+{"id": "D0287-en-2", "output": "[6] Early repayment incurs a fee of 3% of the outstanding amount.\n"}
+{"id": "D0291-en-2", "output": "[3] The loan is granted to finance the acquisition of laboratory equipment.\n"}
+{"id": "D0302-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0303-en-2", "output": "[1] The product was purchased on 4 November 2026.\n"}
+{"id": "D0310-it-3", "output": "[5] Il prodotto è realizzato da Seefeld Immobilien AG.\n"}
+{"id": "D0313-en-2", "output": "Not in the source.\n"}
+{"id": "D0318-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0249-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0259-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0259-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0267-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0285-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0285-de-4", "output": "[3] Die monatliche Rate beträgt 7.350,00 EUR.\n"}
+{"id": "D0300-fr-4", "output": "[2] Un remboursement anticipé entraîne des frais de 4 % du montant restant dû.\n"}
+{"id": "D0319-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0248-fr-4", "output": "[4] L'employeur est Hartbruck Stahl AG.\n"}
+{"id": "D0252-it-3", "output": "[6] La data della fattura è il 6 giugno 2027.\n"}
+{"id": "D0259-de-3", "output": "[3] Es werden 3220 Einheiten bestellt.\n"}
+{"id": "D0291-en-4", "output": "Not in the source.\n"}
+{"id": "D0310-de-4", "output": "[3] Dieses Zertifikat gilt für die Espressomaschine Corva 12.\n"}
+{"id": "D0315-it-4", "output": "[1] Il prodotto è stato venduto da Alpenrose Logistik AG.\n"}
+{"id": "D0252-it-1", "output": "[3] L'importo imponibile è di EUR 84.500,00.\n"}
+{"id": "D0260-fr-4", "output": "[4] La livraison est demandée pour le 15 juillet 2028.\n"}
+{"id": "D0271-de-4", "output": "[1] Die Ware ist an Uferweg Consulting AG adressiert.\n"}
+{"id": "D0280-en-2", "output": "Not in the source.\n"}
+{"id": "D0285-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0313-en-4", "output": "[3] The product is made by Val Sorda Alimentari SA.\n"}
+{"id": "D0319-fr-4", "output": "[6] Les réparations sont effectuées au centre de service de Lugano.\n"}
+{"id": "D0242-fr-1", "output": "[5] Le bailleur peut résilier le bail avec un préavis de 6 mois.\n"}
+{"id": "D0246-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0271-de-3", "output": "[2] Die Sendung kann unter TRK-75440782 verfolgt werden.\n"}
+{"id": "D0301-it-1", "output": "[3] Sono esclusi dalla garanzia: i danni accidentali.\n"}
+{"id": "D0302-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0310-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0242-de-2", "output": "[3] Der monatliche Mietzins beträgt CHF 3'150.00.\n"}
+{"id": "D0252-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0274-de-2", "output": "[6] Die Ware wird von Quellwasser Energie AG versandt.\n"}
+{"id": "D0319-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0242-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0247-en-1", "output": "Not in the source.\n"}
+{"id": "D0260-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0267-it-1", "output": "[4] I dati del cliente sono ospitati nei Paesi Bassi.\n"}
+{"id": "D0267-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0279-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0279-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0280-en-4", "output": "[6] The meeting took place on 7 June 2026.\n"}
+{"id": "D0315-it-2", "output": "[4] Il prodotto è stato acquistato per EUR 7.500,00.\n"}
+{"id": "D0252-fr-3", "output": "[6] La date de la facture est le 6 juin 2027.\n"}
+{"id": "D0255-de-1", "output": "[4] Rivaz Conseil SA ist der Lieferant, der diese Rechnung ausstellt.\n"}
+{"id": "D0279-it-1", "output": "[6] Hugo Chappuis è lo sponsor del progetto.\n"}
+{"id": "D0301-en-3", "output": "Not in the source.\n"}
+{"id": "D0310-de-3", "output": "[5] Das Produkt wird von der Seefeld Immobilien AG hergestellt.\n"}
+{"id": "D0255-de-3", "output": "[5] Die Rechnung ist an Dufourstein Finanz AG gerichtet.\n"}
+{"id": "D0271-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0279-de-1", "output": "[6] Hugo Chappuis ist der Sponsor des Projekts.\n"}
+{"id": "D0293-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0301-en-2", "output": "[6] The warranty expires on 8 May 2028.\n"}
+{"id": "D0314-it-2", "output": "[3] Il prodotto è realizzato da Ronvaux Horlogerie SA.\n"}
+{"id": "D0255-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0260-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0261-de-3", "output": "[3] Die Versicherungssumme beträgt 2.750.000,00 EUR.\n"}
+{"id": "D0271-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0301-it-2", "output": "[6] La garanzia scade l'8 maggio 2028.\n"}
+{"id": "D0302-fr-2", "output": "[4] La couverture de la garantie prend fin le 13 février 2028.\n"}
+{"id": "D0315-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0255-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0276-en-2", "output": "[2] The project sponsor is Chiara Lombardi.\n"}
+{"id": "D0279-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0279-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0284-en-1", "output": "[2] Early repayment incurs a fee of 4% of the outstanding amount.\n"}
+{"id": "D0286-de-3", "output": "[2] Die Verzinsung erfolgt mit 10 % pro Jahr.\n"}
+{"id": "D0298-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0299-it-2", "output": "[5] Il prestito è concesso a Wintermoos Hotels AG.\n"}
+{"id": "D0300-it-3", "output": "[1] La durata del prestito è di 12 mesi.\n"}
+{"id": "D0309-en-2", "output": "[4] The serial number is SN-7365-74040.\n"}
+{"id": "D0314-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0242-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0244-en-1", "output": "Not in the source.\n"}
+{"id": "D0271-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0301-en-1", "output": "[3] The following is excluded from the warranty: accidental breakage.\n"}
+{"id": "D0301-fr-2", "output": "[6] La garantie expire le 8 mai 2028.\n"}
+{"id": "D0301-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0305-de-1", "output": "[4] Die Garantiedauer beträgt 36 Monate.\n"}
+{"id": "D0307-fr-3", "output": "[4] Le produit a été vendu par Helvar Systems GmbH.\n"}
+{"id": "D0319-de-4", "output": "[6] Reparaturen werden im Servicezentrum in Lugano durchgeführt.\n"}
+{"id": "D0250-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0261-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0285-it-2", "output": "[4] Il prestito deve essere interamente rimborsato entro il 27 giugno 2028.\n"}
+{"id": "D0301-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0303-en-3", "output": "Not in the source.\n"}
+{"id": "D0312-fr-3", "output": "[5] Le produit a été vendu par Helvar Systems GmbH.\n"}
+{"id": "D0314-fr-2", "output": "[3] Le produit est fabriqué par Ronvaux Horlogerie SA.\n"}
+{"id": "D0247-fr-2", "output": "[1] L'employée est Laura Schmid.\n"}
+{"id": "D0264-de-1", "output": "[4] Die Policennummer lautet POL-319956.\n"}
+{"id": "D0271-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0279-fr-3", "output": "[2] Le fournisseur de logiciel sélectionné est Ronvaux Horlogerie SA.\n"}
+{"id": "D0290-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0295-fr-4", "output": "[5] Le remboursement final est dû le 4 novembre 2026.\n"}
+{"id": "D0299-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0305-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0307-fr-2", "output": "[4] Le produit a été vendu par Helvar Systems GmbH.\n"}
+{"id": "D0244-en-2", "output": "[5] The tenant pays a security deposit of CHF 42,500.00.\n"}
+{"id": "D0246-fr-4", "output": "[1] Après la période d'essai, le délai de préavis est de 6 mois.\n"}
+{"id": "D0265-en-4", "output": "[4] The insurance cover expires on 6 January 2028.\n"}
+{"id": "D0271-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0278-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0278-fr-4", "output": "[1] Les coûts à ce jour s'élèvent à 20 500,00 EUR.\n"}
+{"id": "D0293-it-4", "output": "[7] Il prestito è concesso a Larchwood Robotics Ltd.\n"}
+{"id": "D0298-it-2", "output": "[4] Gli interessi sono addebitati all'1,5% annuo.\n"}
+{"id": "D0312-de-3", "output": "[5] Das Produkt wurde von Helvar Systems GmbH verkauft.\n"}
+{"id": "D0314-it-3", "output": "[6] Il numero di serie è SN-7969-26553.\n"}
+{"id": "D0320-en-4", "output": "Not in the source.\n"}
+{"id": "D0245-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0246-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0250-it-1", "output": "[2] Il dipendente è assunto come assistente marketing.\n"}
+{"id": "D0260-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0261-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0278-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0301-fr-1", "output": "[3] Sont exclus de la garantie : les bris accidentels.\n"}
+{"id": "D0309-en-4", "output": "Not in the source.\n"}
+{"id": "D0313-en-3", "output": "[4] The purchase price was EUR 6,900.00.\n"}
+{"id": "D0320-en-3", "output": "Not in the source.\n"}
+{"id": "D0272-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0276-en-1", "output": "Not in the source.\n"}
+{"id": "D0300-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0303-fr-1", "output": "[7] La garantie expire le 17 mars 2027.\n"}
+{"id": "D0305-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0312-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0315-it-1", "output": "[2] La garanzia scade il 15 dicembre 2028.\n"}
+{"id": "D0318-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0246-it-3", "output": "[2] È concordato un periodo di prova di 1 mese.\n"}
+{"id": "D0282-en-2", "output": "Not in the source.\n"}
+{"id": "D0282-en-3", "output": "[7] The collateral for the loan is a mortgage on the warehouse.\n"}
+{"id": "D0289-de-4", "output": "[1] Der Darlehensgeber ist die Eschengrund Holz GmbH.\n"}
+{"id": "D0301-it-4", "output": "[7] Il prodotto coperto è la e-bike Velora 5.\n"}
+{"id": "D0302-fr-1", "output": "[3] Les réparations sont effectuées au centre de service de Bâle.\n"}
+{"id": "D0309-en-1", "output": "[6] The following is excluded from the warranty: accidental breakage.\n"}
+{"id": "D0250-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0253-en-3", "output": "Not in the source.\n"}
+{"id": "D0267-fr-4", "output": "[3] Le prestataire de services est Rivaz Conseil SA.\n"}
+{"id": "D0293-fr-3", "output": "[3] Le remboursement commence le 17 janvier 2028.\n"}
+{"id": "D0307-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0312-de-2", "output": "[4] Der Kaufpreis betrug 1.300,00 EUR.\n"}
+{"id": "D0312-fr-2", "output": "[4] Le prix d'achat était de 1 300,00 EUR.\n"}
+{"id": "D0315-de-2", "output": "[4] Das Produkt wurde für 7.500,00 EUR gekauft.\n"}
+{"id": "D0246-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0276-en-3", "output": "[5] The approved budget is EUR 1,325,000.00.\n"}
+{"id": "D0303-fr-2", "output": "[1] Le produit a été acheté le 4 novembre 2026.\n"}
+{"id": "D0314-fr-3", "output": "[6] Le numéro de série est SN-7969-26553.\n"}
+{"id": "D0265-en-2", "output": "Not in the source.\n"}
+{"id": "D0289-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0295-it-3", "output": "[6] La finalità del prestito è finanziare l'acquisizione di attrezzature di laboratorio.\n"}
+{"id": "D0296-en-2", "output": "[3] The monthly instalment is EUR 3,800.00.\n"}
+{"id": "D0301-en-4", "output": "[7] The product covered is the Velora 5 e-bike.\n"}
+{"id": "D0303-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0315-de-4", "output": "[1] Das Produkt wurde von der Alpenrose Logistik AG verkauft.\n"}
+{"id": "D0320-en-2", "output": "[7] The retailer is Montebre Trading SA.\n"}
+{"id": "D0252-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0264-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0278-de-2", "output": "[4] Camille Rochat ist der Sponsor des Projekts.\n"}
+{"id": "D0278-de-4", "output": "[1] Die Kosten belaufen sich bislang auf 20.500,00 EUR.\n"}
+{"id": "D0279-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0296-en-1", "output": "Not in the source.\n"}
+{"id": "D0301-fr-4", "output": "[7] Le produit couvert est le vélo électrique Velora 5.\n"}
+{"id": "D0312-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0312-fr-4", "output": "[2] La garantie ne couvre pas les dommages résultant de réparations non autorisées.\n"}
+{"id": "D0320-en-1", "output": "[4] The product was purchased on 28 August 2026.\n"}
+{"id": "D0245-en-1", "output": "[4] A notice period of 2 months applies to termination by the landlord.\n"}
+{"id": "D0267-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0276-en-4", "output": "Not in the source.\n"}
+{"id": "D0279-it-3", "output": "[2] Il fornitore software selezionato è Ronvaux Horlogerie SA.\n"}
+{"id": "D0293-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0295-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0307-fr-4", "output": "[5] La couverture de la garantie prend fin le 16 mars 2028.\n"}
+{"id": "D0313-en-1", "output": "[7] The warranty expires on 19 March 2028.\n"}
+{"id": "D0248-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0250-fr-2", "output": "[5] L'employé reçoit une prime à la signature de 950,00 EUR.\n"}
+{"id": "D0279-de-3", "output": "[2] Der ausgewählte Softwareanbieter ist Ronvaux Horlogerie SA.\n"}
+{"id": "D0295-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0296-en-4", "output": "[1] Repayment begins on 5 December 2026.\n"}
+{"id": "D0299-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0305-de-2", "output": "[5] Das autorisierte Servicezentrum befindet sich in Bellinzona.\n"}
+{"id": "D0312-de-4", "output": "[2] Die Garantie deckt keine Schäden durch unbefugte Reparaturen ab.\n"}
+{"id": "D0314-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0265-en-1", "output": "[1] A cancellation notice of 3 months before the end of the term is required.\n"}
+{"id": "D0307-de-3", "output": "[4] Das Produkt wurde von der Helvar Systems GmbH verkauft.\n"}
+{"id": "D0248-it-4", "output": "[4] Il datore di lavoro è Hartbruck Stahl AG.\n"}
+{"id": "D0264-de-3", "output": "[3] Die Versicherungssumme beträgt 4.800.000,00 EUR.\n"}
+{"id": "D0278-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0296-en-3", "output": "Not in the source.\n"}
+{"id": "D0299-it-4", "output": "[6] La garanzia per il prestito è un'ipoteca sull'edificio per uffici.\n"}
+{"id": "D0246-it-4", "output": "[1] Dopo il periodo di prova, il preavviso è di 6 mesi.\n"}
+{"id": "D0250-de-1", "output": "[2] Der Arbeitnehmer wird als Marketingassistent eingestellt.\n"}
+{"id": "D0262-en-3", "output": "Not in the source.\n"}
+{"id": "D0279-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0285-de-2", "output": "[4] Das Darlehen muss bis zum 27. Juni 2028 vollständig zurückgezahlt sein.\n"}
+{"id": "D0289-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0293-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0302-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0315-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0246-de-3", "output": "[2] Eine Probezeit von 1 Monat wird vereinbart.\n"}
+{"id": "D0247-en-4", "output": "Not in the source.\n"}
+{"id": "D0252-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0282-en-1", "output": "Not in the source.\n"}
+{"id": "D0291-fr-2", "output": "[3] Le prêt est accordé pour financer l'acquisition d'équipements de laboratoire.\n"}
+{"id": "D0303-de-1", "output": "[7] Die Garantie läuft am 17. März 2027 ab.\n"}
+{"id": "D0303-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0314-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0247-fr-3", "output": "[7] L'employeur est Montebre Trading SA.\n"}
+{"id": "D0250-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0307-de-4", "output": "[5] Der Garantieschutz endet am 16. März 2028.\n"}
+{"id": "D0309-en-3", "output": "Not in the source.\n"}
+{"id": "D0317-en-1", "output": "[3] The retailer is Brunnmatt Elektro GmbH.\n"}
+{"id": "D0250-it-2", "output": "[5] Il dipendente riceve un bonus di assunzione di 950,00 EUR.\n"}
+{"id": "D0253-en-2", "output": "[5] The amount before VAT is CHF 64,000.00.\n"}
+{"id": "D0262-en-4", "output": "[2] The annual premium is EUR 7,950.00.\n"}
+{"id": "D0267-fr-1", "output": "[4] Les données du client sont hébergées aux Pays-Bas.\n"}
+{"id": "D0307-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0317-en-3", "output": "Not in the source.\n"}
+{"id": "D0289-de-1", "output": "[5] Die Laufzeit des Darlehens beträgt 24 Monate.\n"}
+{"id": "D0291-fr-3", "output": "[5] Un prêt de 2 350 000,00 EUR est accordé.\n"}
+{"id": "D0302-de-2", "output": "[4] Der Garantieschutz endet am 13. Februar 2028.\n"}
+{"id": "D0307-de-2", "output": "[4] Das Produkt wurde von der Helvar Systems GmbH verkauft.\n"}
+{"id": "D0312-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0313-fr-4", "output": "[3] Le produit est fabriqué par Val Sorda Alimentari SA.\n"}
+{"id": "D0319-it-1", "output": "[3] Il prodotto è stato acquistato il 20 novembre 2027.\n"}
+{"id": "D0319-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0244-fr-4", "output": "[4] Le locataire est Julie Monnier.\n"}
+{"id": "D0245-fr-4", "output": "[1] Un loyer de 4 100,00 EUR est payable chaque mois.\n"}
+{"id": "D0248-fr-3", "output": "[3] Pendant la période d'essai, chaque partie peut résilier le contrat avec un préavis de 90 jours.\n"}
+{"id": "D0250-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0272-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0272-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0283-en-4", "output": "[2] The loan runs for 48 months.\n"}
+{"id": "D0292-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0303-de-2", "output": "[1] Das Produkt wurde am 4. November 2026 gekauft.\n"}
+{"id": "D0314-de-2", "output": "[3] Das Produkt wird von Ronvaux Horlogerie SA hergestellt.\n"}
+{"id": "D0252-de-4", "output": "[2] Diese Rechnung trägt die Nummer INV-2026-18416.\n"}
+{"id": "D0264-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0281-en-4", "output": "[7] A loan of CHF 1,325,000.00 is granted.\n"}
+{"id": "D0297-en-3", "output": "Not in the source.\n"}
+{"id": "D0302-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0313-fr-2", "output": "[3] Le produit est fabriqué par Val Sorda Alimentari SA.\n"}
+{"id": "D0248-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0253-en-1", "output": "[7] A discount of 2.5% applies to early payment.\n"}
+{"id": "D0258-fr-3", "output": "[3] Le prix unitaire est de 315,00 EUR.\n"}
+{"id": "D0281-en-2", "output": "[2] Tannwald Maschinenbau AG grants the loan.\n"}
+{"id": "D0291-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0247-it-2", "output": "[1] Il dipendente è Laura Schmid.\n"}
+{"id": "D0269-en-1", "output": "Not in the source.\n"}
+{"id": "D0294-en-2", "output": "Not in the source.\n"}
+{"id": "D0315-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0246-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0252-de-3", "output": "[6] Das Rechnungsdatum ist der 6. Juni 2027.\n"}
+{"id": "D0262-en-1", "output": "[3] The policy may be cancelled with 6 months notice before the end of the term.\n"}
+{"id": "D0290-it-4", "output": "[5] La garanzia per il prestito è una fideiussione della società capogruppo.\n"}
+{"id": "D0293-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0312-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0314-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0246-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0258-fr-4", "output": "[1] La commande est passée auprès de Mirabel Optique SA.\n"}
+{"id": "D0272-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0278-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0292-it-3", "output": "[2] La garanzia per il prestito è una cessione dei crediti verso i clienti.\n"}
+{"id": "D0294-en-3", "output": "[7] The borrower is Rivaz Conseil SA.\n"}
+{"id": "D0300-it-4", "output": "[2] Il rimborso anticipato comporta una commissione pari al 4% dell'importo outstanding.\n"}
+{"id": "D0303-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0314-de-3", "output": "[6] Die Seriennummer lautet SN-7969-26553.\n"}
+{"id": "D0317-en-2", "output": "[6] Repairs are carried out at the service centre in St. Gallen.\n"}
+{"id": "D0320-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0248-de-4", "output": "[4] Der Arbeitgeber ist die Hartbruck Stahl AG.\n"}
+{"id": "D0284-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0312-it-4", "output": "[2] La garanzia non copre i danni derivanti da riparazioni non autorizzate.\n"}
+{"id": "D0319-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0244-en-3", "output": "Not in the source.\n"}
+{"id": "D0245-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0282-en-4", "output": "[2] The final repayment is due on 16 March 2027.\n"}
+{"id": "D0303-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0258-de-4", "output": "[1] Die Bestellung wird bei Mirabel Optique SA aufgegeben.\n"}
+{"id": "D0258-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0278-it-2", "output": "[4] Camille Rochat è lo sponsor del progetto.\n"}
+{"id": "D0278-it-4", "output": "[1] I costi sostenuti fino ad oggi ammontano a EUR 20.500,00.\n"}
+{"id": "D0288-en-4", "output": "Not in the source.\n"}
+{"id": "D0290-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0302-it-2", "output": "[4] La copertura della garanzia termina il 13 febbraio 2028.\n"}
+{"id": "D0247-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0250-de-2", "output": "[5] Der Arbeitnehmer erhält eine Einstiegsprämie in Höhe von 950,00 EUR.\n"}
+{"id": "D0272-de-1", "output": "[1] Der Versicherungswert der Ware beträgt CHF 20.250,00.\n"}
+{"id": "D0284-fr-3", "output": "[4] Les intérêts sont facturés à 2,5 % par an.\n"}
+{"id": "D0292-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0320-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0248-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0253-en-4", "output": "Not in the source.\n"}
+{"id": "D0265-en-3", "output": "Not in the source.\n"}
+{"id": "D0282-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0298-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0302-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0302-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0312-it-2", "output": "[4] Il prezzo di acquisto era di 1.300,00 EUR.\n"}
+{"id": "D0317-en-4", "output": "Not in the source.\n"}
+{"id": "D0252-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0265-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0269-en-4", "output": "[2] The initial contract term is 18 months.\n"}
+{"id": "D0272-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0291-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0292-it-4", "output": "[3] L'importo del prestito è di CHF 4.750.000,00.\n"}
+{"id": "D0307-it-3", "output": "[4] Il prodotto è stato venduto da Helvar Systems GmbH.\n"}
+{"id": "D0258-it-3", "output": "[3] Il prezzo unitario è di EUR 315,00.\n"}
+{"id": "D0265-fr-4", "output": "[4] La couverture d'assurance expire le 6 janvier 2028.\n"}
+{"id": "D0272-de-4", "output": "[2] Der Empfänger ist Montebre Trading SA.\n"}
+{"id": "D0282-fr-3", "output": "[7] La garantie du prêt est une hypothèque sur l'entrepôt.\n"}
+{"id": "D0293-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0314-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0258-de-3", "output": "[3] Der Stückpreis beträgt 315,00 EUR.\n"}
+{"id": "D0272-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0246-de-4", "output": "[1] Nach der Probezeit beträgt die Kündigungsfrist 6 Monate.\n"}
+{"id": "D0248-it-3", "output": "[3] Durante il periodo di prova, entrambe le parti possono recedere con un preavviso di 90 giorni.\n"}
+{"id": "D0295-de-3", "output": "[6] Der Zweck des Darlehens ist die Finanzierung der Anschaffung von Laborgeräten.\n"}
+{"id": "D0297-en-4", "output": "[2] Repayment begins on 18 March 2027.\n"}
+{"id": "D0244-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0248-de-3", "output": "[3] Während der Probezeit kann jede Partei mit einer Frist von 90 Tagen kündigen.\n"}
+{"id": "D0258-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0262-en-2", "output": "Not in the source.\n"}
+{"id": "D0265-fr-1", "output": "[1] Un préavis de résiliation de 3 mois avant la fin de la période est requis.\n"}
+{"id": "D0272-it-4", "output": "[2] Il destinatario è Montebre Trading SA.\n"}
+{"id": "D0281-en-3", "output": "Not in the source.\n"}
+{"id": "D0294-en-4", "output": "[6] The loan runs for 18 months.\n"}
+{"id": "D0307-it-4", "output": "[5] La copertura della garanzia termina il 16 marzo 2028.\n"}
+{"id": "D0313-it-4", "output": "[3] Il prodotto è fabbricato da Val Sorda Alimentari SA.\n"}
+{"id": "D0252-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0282-it-3", "output": "[7] La garanzia per il prestito è un'ipoteca sul magazzino.\n"}
+{"id": "D0289-de-2", "output": "[5] Die Laufzeit des Darlehens beträgt 24 Monate.\n"}
+{"id": "D0296-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0307-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0244-fr-2", "output": "[5] Le locataire verse un dépôt de garantie de 42 500,00 CHF.\n"}
+{"id": "D0258-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0272-fr-1", "output": "[1] La valeur assurée des marchandises est de 20 250,00 CHF.\n"}
+{"id": "D0280-de-1", "output": "[7] Louis Pittet leitet das Projekt als Projektmanager.\n"}
+{"id": "D0284-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0288-en-2", "output": "[3] The lender is Falkenried Versicherung AG.\n"}
+{"id": "D0307-it-2", "output": "[4] Il prodotto è stato venduto da Helvar Systems GmbH.\n"}
+{"id": "D0309-fr-2", "output": "[4] Le numéro de série est SN-7365-74040.\n"}
+{"id": "D0247-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0247-it-3", "output": "[7] Il datore di lavoro è Montebre Trading SA.\n"}
+{"id": "D0282-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0282-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0287-fr-1", "output": "[3] Le prêt est accordé pour une durée de 12 mois.\n"}
+{"id": "D0290-it-3", "output": "[1] Il prestito deve essere interamente rimborsato entro il 27 giugno 2028.\n"}
+{"id": "D0295-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0297-en-1", "output": "Not in the source.\n"}
+{"id": "D0303-it-1", "output": "[7] La garanzia scade il 17 marzo 2027.\n"}
+{"id": "D0313-fr-3", "output": "[4] Le prix d'achat était de 6 900,00 EUR.\n"}
+{"id": "D0319-it-4", "output": "[6] Le riparazioni vengono eseguite presso il centro assistenza di Lugano.\n"}
+{"id": "D0320-fr-1", "output": "[4] Le produit a été acheté le 28 août 2026.\n"}
+{"id": "D0242-de-1", "output": "[5] Der Vermieter kann den Mietvertrag unter Einhaltung einer Frist von 6 Monaten kündigen.\n"}
+{"id": "D0248-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0248-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0268-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0268-it-4", "output": "[3] Tutti i dati sono archiviati nei data center in Italia.\n"}
+{"id": "D0272-it-1", "output": "[1] Il valore assicurato della merce è di CHF 20.250,00.\n"}
+{"id": "D0281-en-1", "output": "Not in the source.\n"}
+{"id": "D0283-en-2", "output": "Not in the source.\n"}
+{"id": "D0298-de-4", "output": "[1] Die monatliche Rate beträgt CHF 1.550,00.\n"}
+{"id": "D0300-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0301-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0302-de-1", "output": "[3] Reparaturen werden im Servicecenter in Basel durchgeführt.\n"}
+{"id": "D0309-fr-1", "output": "[6] Sont exclus de la garantie : les bris accidentels.\n"}
+{"id": "D0309-it-2", "output": "[4] Il numero di serie è SN-7365-74040.\n"}
+{"id": "D0320-fr-2", "output": "[7] Le détaillant est Montebre Trading SA.\n"}
+{"id": "D0244-it-4", "output": "[4] Il locatario è Julie Monnier.\n"}
+{"id": "D0258-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0280-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0283-en-3", "output": "[1] The loan must be fully repaid by 3 February 2027.\n"}
+{"id": "D0288-en-3", "output": "Not in the source.\n"}
+{"id": "D0295-it-4", "output": "[5] Il rimborso finale è dovuto il 4 novembre 2026.\n"}
+{"id": "D0309-it-1", "output": "[6] Sono esclusi dalla garanzia: i danni accidentali.\n"}
+{"id": "D0244-de-4", "output": "[4] Der Mieter ist Julie Monnier.\n"}
+{"id": "D0247-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0278-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0280-de-4", "output": "[6] Die Sitzung fand am 7. Juni 2026 statt.\n"}
+{"id": "D0283-en-1", "output": "Not in the source.\n"}
+{"id": "D0298-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0300-de-3", "output": "[1] Die Laufzeit des Darlehens beträgt 12 Monate.\n"}
+{"id": "D0258-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0269-en-2", "output": "Not in the source.\n"}
+{"id": "D0280-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0282-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0313-it-2", "output": "[3] Il prodotto è fabbricato da Val Sorda Alimentari SA.\n"}
+{"id": "D0244-de-2", "output": "[5] Der Mieter leistet eine Kaution von CHF 42.500.00.\n"}
+{"id": "D0258-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0258-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0266-en-3", "output": "[6] The provider guarantees 99.5% availability per month.\n"}
+{"id": "D0266-en-4", "output": "Not in the source.\n"}
+{"id": "D0268-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0295-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0298-de-2", "output": "[4] Die Verzinsung erfolgt mit 1,5 % pro Jahr.\n"}
+{"id": "D0301-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0245-fr-1", "output": "[4] Un délai de préavis de 2 mois s'applique en cas de résiliation par le bailleur.\n"}
+{"id": "D0280-fr-1", "output": "[7] Louis Pittet dirige le projet en tant que chef de projet.\n"}
+{"id": "D0303-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0309-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0280-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0296-fr-2", "output": "[3] La mensualité est de 3 800,00 EUR.\n"}
+{"id": "D0301-de-1", "output": "[3] Folgendes ist von der Garantie ausgenommen: unbeabsichtigte Beschädigung.\n"}
+{"id": "D0248-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0294-en-1", "output": "Not in the source.\n"}
+{"id": "D0297-en-2", "output": "[5] The monthly instalment is EUR 3,050.00.\n"}
+{"id": "D0299-de-2", "output": "[5] Das Darlehen wird an Wintermoos Hotels AG gewährt.\n"}
+{"id": "D0245-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0296-fr-1", "output": "[1] Le remboursement commence le 5 décembre 2026.\n"}
+{"id": "D0296-it-2", "output": "[3] La rata mensile è di EUR 3.800,00.\n"}
+{"id": "D0314-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0272-fr-4", "output": "[2] Le destinataire est Montebre Trading SA.\n"}
+{"id": "D0302-it-1", "output": "[3] Le riparazioni vengono effettuate presso il centro assistenza di Basilea.\n"}
+{"id": "D0313-de-4", "output": "[3] Das Produkt wird von Val Sorda Alimentari SA hergestellt.\n"}
+{"id": "D0244-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0269-en-3", "output": "[6] The guaranteed monthly uptime is 99.0%.\n"}
+{"id": "D0276-fr-2", "output": "[2] La commanditaire du projet est Chiara Lombardi.\n"}
+{"id": "D0281-fr-2", "output": "[2] Tannwald Maschinenbau AG accorde le prêt.\n"}
+{"id": "D0293-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0317-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0320-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0265-it-4", "output": "[4] La copertura assicurativa scade il 6 gennaio 2028.\n"}
+{"id": "D0287-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0288-en-1", "output": "[2] The borrower repays CHF 8,700.00 each month.\n"}
+{"id": "D0299-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0303-it-2", "output": "[1] Il prodotto è stato acquistato il 4 novembre 2026.\n"}
+{"id": "D0309-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0317-fr-1", "output": "[3] Le détaillant est Brunnmatt Elektro GmbH.\n"}
+{"id": "D0244-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0265-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0280-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0290-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0245-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0268-it-1", "output": "[2] Il tempo di attività mensile garantito è del 99,0%.\n"}
+{"id": "D0287-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0291-it-1", "output": "[3] Il prestito è concesso per finanziare l'acquisizione di attrezzature di laboratorio.\n"}
+{"id": "D0296-fr-4", "output": "[1] Le remboursement commence le 5 décembre 2026.\n"}
+{"id": "D0301-de-4", "output": "[7] Das abgedeckte Produkt ist das E-Bike Velora 5.\n"}
+{"id": "D0303-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0268-fr-4", "output": "[3] Toutes les données sont stockées dans des centres de données en Italie.\n"}
+{"id": "D0287-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0309-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0313-fr-1", "output": "[7] La garantie expire le 19 mars 2028.\n"}
+{"id": "D0268-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0280-it-1", "output": "[7] Louis Pittet guida il progetto in qualità di project manager.\n"}
+{"id": "D0291-it-3", "output": "[5] Viene concesso un prestito di 2.350.000,00 EUR.\n"}
+{"id": "D0313-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0313-it-3", "output": "[4] Il prezzo di acquisto era di EUR 6.900,00.\n"}
+{"id": "D0320-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0245-de-4", "output": "[1] Die Miete von 4.100,00 EUR ist monatlich zahlbar.\n"}
+{"id": "D0296-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0309-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0276-de-2", "output": "[2] Der Projektsponsor ist Chiara Lombardi.\n"}
+{"id": "D0281-fr-4", "output": "[7] Un prêt de 1 325 000,00 CHF est accordé.\n"}
+{"id": "D0284-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0284-it-3", "output": "[4] Gli interessi sono addebitati al 2,5% annuo.\n"}
+{"id": "D0287-it-1", "output": "[3] La durata del prestito è di 12 mesi.\n"}
+{"id": "D0291-it-2", "output": "[3] Il prestito è concesso per finanziare l'acquisizione di attrezzature di laboratorio.\n"}
+{"id": "D0296-it-4", "output": "[1] Il rimborso inizia il 5 dicembre 2026.\n"}
+{"id": "D0320-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0266-en-1", "output": "[2] The service is provided to Larchwood Robotics Ltd.\n"}
+{"id": "D0280-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0282-fr-4", "output": "[2] Le remboursement final est dû le 16 mars 2027.\n"}
+{"id": "D0299-de-4", "output": "[6] Die Sicherheit für das Darlehen ist eine Hypothek auf das Bürogebäude.\n"}
+{"id": "D0300-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0317-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0320-de-1", "output": "[4] Das Produkt wurde am 28. August 2026 gekauft.\n"}
+{"id": "D0244-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0299-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0300-de-4", "output": "[2] Eine vorzeitige Rückzahlung zieht eine Gebühr von 4 % des ausstehenden Betrags nach sich.\n"}
+{"id": "D0293-de-3", "output": "[3] Die Rückzahlung beginnt am 17. Januar 2028.\n"}
+{"id": "D0295-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0320-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0241-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0280-fr-4", "output": "[6] La réunion a eu lieu le 7 juin 2026.\n"}
+{"id": "D0284-fr-1", "output": "[2] Un remboursement anticipé entraîne des frais de 4 % du montant restant dû.\n"}
+{"id": "D0291-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0292-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0253-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0265-it-1", "output": "[1] È richiesto un preavviso di disdetta di 3 mesi prima della scadenza del termine.\n"}
+{"id": "D0276-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0280-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0281-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0290-de-3", "output": "[1] Das Darlehen muss bis zum 27. Juni 2028 vollständig zurückgezahlt werden.\n"}
+{"id": "D0244-it-2", "output": "[5] Il locatario versa un deposito cauzionale di CHF 42.500,00.\n"}
+{"id": "D0276-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0290-de-4", "output": "[5] Die Sicherheit für das Darlehen ist eine Garantie der Muttergesellschaft.\n"}
+{"id": "D0293-de-1", "output": "[7] Das Darlehen wird an Larchwood Robotics Ltd. gewährt.\n"}
+{"id": "D0313-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0320-de-2", "output": "[7] Der Händler ist Montebre Trading SA.\n"}
+{"id": "D0247-de-2", "output": "[1] Der Arbeitnehmer ist Laura Schmid.\n"}
+{"id": "D0268-fr-1", "output": "[2] La disponibilité mensuelle garantie est de 99,0 %.\n"}
+{"id": "D0268-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0276-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0276-de-3", "output": "[5] Das genehmigte Budget beträgt 1.325.000,00 EUR.\n"}
+{"id": "D0292-de-3", "output": "[2] Die Sicherheit für das Darlehen ist eine Abtretung von Kundenforderungen.\n"}
+{"id": "D0292-de-4", "output": "[3] Der Darlehensbetrag beträgt CHF 4.750.000,00.\n"}
+{"id": "D0284-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0297-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0309-de-2", "output": "[4] Die Seriennummer lautet SN-7365-74040.\n"}
+{"id": "D0313-de-3", "output": "[4] Der Kaufpreis betrug 6.900,00 EUR.\n"}
+{"id": "D0276-fr-3", "output": "[5] Le budget approuvé est de 1 325 000,00 EUR.\n"}
+{"id": "D0313-it-1", "output": "[7] La garanzia scade il 19 marzo 2028.\n"}
+{"id": "D0320-it-2", "output": "[7] Il rivenditore è Montebre Trading SA.\n"}
+{"id": "D0247-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0265-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0309-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0265-de-1", "output": "[1] Eine Kündigungsfrist von 3 Monaten vor Ablauf der Laufzeit ist erforderlich.\n"}
+{"id": "D0309-de-1", "output": "[6] Von der Garantie ausgenommen sind: unbeabsichtigte Beschädigungen.\n"}
+{"id": "D0276-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0281-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0287-fr-2", "output": "[6] Un remboursement anticipé entraîne des frais de 3 % du montant restant dû.\n"}
+{"id": "D0287-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0317-fr-2", "output": "[6] Les réparations sont effectuées au centre de service de Saint-Gall.\n"}
+{"id": "D0268-de-4", "output": "[3] Alle Daten werden in Rechenzentren in Italien gespeichert.\n"}
+{"id": "D0276-it-2", "output": "[2] Lo sponsor del progetto è Chiara Lombardi.\n"}
+{"id": "D0282-it-4", "output": "[2] Il rimborso finale è dovuto il 16 marzo 2027.\n"}
+{"id": "D0290-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0292-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0293-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0296-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0317-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0320-it-1", "output": "[4] Il prodotto è stato acquistato il 28 agosto 2026.\n"}
+{"id": "D0253-fr-2", "output": "[5] Le montant hors TVA est de 64 000,00 CHF.\n"}
+{"id": "D0294-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0262-it-4", "output": "[2] Il premio annuale è di EUR 7.950,00.\n"}
+{"id": "D0276-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0280-it-4", "output": "[6] La riunione si è svolta il 7 giugno 2026.\n"}
+{"id": "D0317-it-1", "output": "[3] Il rivenditore è Brunnmatt Elektro GmbH.\n"}
+{"id": "D0241-de-2", "output": "[5] Das Mietverhältnis läuft bis zum 14. August 2027.\n"}
+{"id": "D0253-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0265-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0265-de-4", "output": "[4] Der Versicherungsschutz läuft am 6. Januar 2028 ab.\n"}
+{"id": "D0276-it-3", "output": "[5] Il budget approvato è di EUR 1.325.000,00.\n"}
+{"id": "D0294-fr-3", "output": "[7] L'emprunteur est Rivaz Conseil SA.\n"}
+{"id": "D0262-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0283-fr-4", "output": "[2] La durée du prêt est de 48 mois.\n"}
+{"id": "D0317-de-1", "output": "[3] Der Händler ist die Brunnmatt Elektro GmbH.\n"}
+{"id": "D0247-de-3", "output": "[7] Der Arbeitgeber ist Montebre Trading SA.\n"}
+{"id": "D0266-en-2", "output": "Not in the source.\n"}
+{"id": "D0268-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0265-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0281-it-2", "output": "[3] Il prestito è concesso a Hartbruck Stahl AG.\n"}
+{"id": "D0317-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0244-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0247-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0288-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0317-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0294-fr-4", "output": "[6] La durée du prêt est de 18 mois.\n"}
+{"id": "D0253-fr-1", "output": "[7] Une remise de 2,5 % s'applique en cas de paiement anticipé.\n"}
+{"id": "D0281-it-4", "output": "[7] Viene concesso un prestito di CHF 1.325.000,00.\n"}
+{"id": "D0317-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0253-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0309-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0241-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0276-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0284-it-1", "output": "[2] Il rimborso anticipato comporta una commissione pari al 4% dell'importo residuo.\n"}
+{"id": "D0287-it-2", "output": "[6] Il rimborso anticipato comporta una commissione pari al 3% dell'importo in essere.\n"}
+{"id": "D0291-de-1", "output": "[3] Das Darlehen wird zur Finanzierung der Anschaffung von Laborgeräten gewährt.\n"}
+{"id": "D0262-it-1", "output": "[3] La polizza può essere disdetta con un preavviso di 6 mesi prima della scadenza del termine.\n"}
+{"id": "D0245-de-1", "output": "[4] Bei einer Kündigung durch den Vermieter gilt eine Kündigungsfrist von 2 Monaten.\n"}
+{"id": "D0241-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0268-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0291-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0317-de-2", "output": "[6] Reparaturen werden im Servicecenter in St. Gallen durchgeführt.\n"}
+{"id": "D0253-it-2", "output": "[5] L'importo prima dell'IVA è di CHF 64.000,00.\n"}
+{"id": "D0281-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0288-fr-2", "output": "[3] Le prêteur est Falkenried Versicherung AG.\n"}
+{"id": "D0290-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0268-de-1", "output": "[2] Die garantierte monatliche Verfügbarkeit beträgt 99,0 %.\n"}
+{"id": "D0297-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0317-it-2", "output": "[6] Le riparazioni vengono eseguite presso il centro assistenza di St. Gallen.\n"}
+{"id": "D0283-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0244-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0288-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0291-de-3", "output": "[5] Es wird ein Darlehen über 2.350.000,00 EUR gewährt.\n"}
+{"id": "D0262-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0270-en-1", "output": "[6] The provider guarantees 99.0% availability per month.\n"}
+{"id": "D0253-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0281-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0253-it-1", "output": "[7] Si applica uno sconto del 2,5% per il pagamento anticipato.\n"}
+{"id": "D0294-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0265-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0270-en-4", "output": "[7] All data is stored in data centres in Ireland.\n"}
+{"id": "D0297-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0288-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0270-en-3", "output": "Not in the source.\n"}
+{"id": "D0283-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0297-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0247-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0284-de-3", "output": "[4] Die Verzinsung erfolgt mit 2,5 % pro Jahr.\n"}
+{"id": "D0262-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0269-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0262-fr-4", "output": "[2] La prime annuelle s'élève à 7 950,00 EUR.\n"}
+{"id": "D0283-fr-3", "output": "[1] Le prêt doit être entièrement remboursé au plus tard le 3 février 2027.\n"}
+{"id": "D0291-de-2", "output": "[3] Das Darlehen wird zur Finanzierung der Anschaffung von Laborgeräten gewährt.\n"}
+{"id": "D0287-de-1", "output": "[3] Die Laufzeit des Darlehens beträgt 12 Monate.\n"}
+{"id": "D0297-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0296-de-2", "output": "[3] Die monatliche Rate beträgt 3.800,00 EUR.\n"}
+{"id": "D0296-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0269-it-4", "output": "[2] La durata iniziale del contratto è di 18 mesi.\n"}
+{"id": "D0283-it-4", "output": "[2] La durata del prestito è di 48 mesi.\n"}
+{"id": "D0282-de-3", "output": "[7] Die Sicherheit für das Darlehen ist eine Hypothek auf das Lagerhaus.\n"}
+{"id": "D0288-fr-1", "output": "[2] L'emprunteur rembourse 8 700,00 CHF chaque mois.\n"}
+{"id": "D0288-it-2", "output": "[3] Il finanziatore è Falkenried Versicherung AG.\n"}
+{"id": "D0294-it-3", "output": "[7] Il mutuatario è Rivaz Conseil SA.\n"}
+{"id": "D0296-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0282-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0288-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0262-fr-1", "output": "[3] La police peut être résiliée avec un préavis de 6 mois avant la fin de la durée du contrat.\n"}
+{"id": "D0284-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0287-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0294-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0296-de-4", "output": "[1] Die Rückzahlung beginnt am 5. Dezember 2026.\n"}
+{"id": "D0297-fr-2", "output": "[5] La mensualité est de 3 050,00 EUR.\n"}
+{"id": "D0253-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0270-en-2", "output": "Not in the source.\n"}
+{"id": "D0281-de-2", "output": "[2] Tannwald Maschinenbau AG gewährt das Darlehen.\n"}
+{"id": "D0297-it-2", "output": "[5] La rata mensile è di EUR 3.050,00.\n"}
+{"id": "D0282-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0284-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0288-it-1", "output": "[2] Il mutuatario rimborsa CHF 8.700,00 ogni mese.\n"}
+{"id": "D0283-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0269-it-3", "output": "[6] L'uptime mensile garantito è del 99,0%.\n"}
+{"id": "D0281-de-4", "output": "[7] Ein Darlehen über CHF 1.325.000,00 wird gewährt.\n"}
+{"id": "D0253-de-1", "output": "[7] Bei vorzeitiger Zahlung gilt ein Rabatt von 2,5 %.\n"}
+{"id": "D0266-it-3", "output": "[6] Il fornitore garantisce una disponibilità del 99,5% al mese.\n"}
+{"id": "D0297-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0266-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0269-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0266-de-3", "output": "[6] Der Anbieter garantiert eine Verfügbarkeit von 99,5 % pro Monat.\n"}
+{"id": "D0269-fr-4", "output": "[2] La durée initiale du contrat est de 18 mois.\n"}
+{"id": "D0287-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0294-it-4", "output": "[6] La durata del prestito è di 18 mesi.\n"}
+{"id": "D0281-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0283-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0253-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0262-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0266-fr-3", "output": "[6] Le fournisseur garantit une disponibilité de 99,5 % par mois.\n"}
+{"id": "D0253-de-2", "output": "[5] Der Betrag vor Mehrwertsteuer beträgt CHF 64.000,00.\n"}
+{"id": "D0262-de-1", "output": "[3] Die Police kann mit einer Frist von 6 Monaten zum Ende der Laufzeit gekündigt werden.\n"}
+{"id": "D0269-fr-1", "output": "Pas dans la source.\n"}
+{"id": "D0282-de-4", "output": "[2] Die letzte Rückzahlung ist am 16. März 2027 fällig.\n"}
+{"id": "D0297-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0266-fr-1", "output": "[2] Le service est fourni à Larchwood Robotics Ltd.\n"}
+{"id": "D0266-fr-4", "output": "Pas dans la source.\n"}
+{"id": "D0281-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0284-de-1", "output": "[2] Eine vorzeitige Rückzahlung zieht eine Gebühr von 4 % des ausstehenden Betrags nach sich.\n"}
+{"id": "D0297-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0262-de-4", "output": "[2] Der jährliche Beitrag beträgt 7.950,00 EUR.\n"}
+{"id": "D0262-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0266-it-1", "output": "[2] Il servizio è fornito a Larchwood Robotics Ltd.\n"}
+{"id": "D0294-it-1", "output": "Non presente nella fonte.\n"}
+{"id": "D0269-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0266-it-4", "output": "Non presente nella fonte.\n"}
+{"id": "D0283-de-4", "output": "[2] Das Darlehen läuft über 48 Monate.\n"}
+{"id": "D0283-it-3", "output": "[1] Il prestito deve essere interamente rimborsato entro il 3 febbraio 2027.\n"}
+{"id": "D0297-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0266-de-1", "output": "[2] Die Dienstleistung wird für Larchwood Robotics Ltd. erbracht.\n"}
+{"id": "D0287-de-2", "output": "[6] Eine vorzeitige Rückzahlung zieht eine Gebühr in Höhe von 3 % des ausstehenden Betrags nach sich.\n"}
+{"id": "D0269-fr-3", "output": "[6] La disponibilité mensuelle garantie est de 99,0 %.\n"}
+{"id": "D0269-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0262-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0297-de-2", "output": "[5] Die monatliche Rate beträgt 3.050,00 EUR.\n"}
+{"id": "D0283-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0283-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0269-de-4", "output": "[2] Die anfängliche Vertragslaufzeit beträgt 18 Monate.\n"}
+{"id": "D0269-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0283-de-3", "output": "[1] Das Darlehen muss bis zum 3. Februar 2027 vollständig zurückgezahlt sein.\n"}
+{"id": "D0269-de-3", "output": "[6] Die garantierte monatliche Verfügbarkeit beträgt 99,0 %.\n"}
+{"id": "D0266-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0294-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0294-de-3", "output": "[7] Der Darlehensnehmer ist die Rivaz Conseil SA.\n"}
+{"id": "D0294-de-4", "output": "[6] Die Laufzeit des Darlehens beträgt 18 Monate.\n"}
+{"id": "D0266-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0270-it-1", "output": "[6] Il fornitore garantisce una disponibilità del 99,0% al mese.\n"}
+{"id": "D0266-fr-2", "output": "Pas dans la source.\n"}
+{"id": "D0270-de-4", "output": "[7] Alle Daten werden in Rechenzentren in Irland gespeichert.\n"}
+{"id": "D0270-de-1", "output": "[6] Der Anbieter garantiert eine monatliche Verfügbarkeit von 99,0 %.\n"}
+{"id": "D0288-de-4", "output": "Nicht in der Quelle.\n"}
+{"id": "D0270-it-4", "output": "[7] Tutti i dati sono archiviati in data center in Irlanda.\n"}
+{"id": "D0270-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0270-it-3", "output": "Non presente nella fonte.\n"}
+{"id": "D0288-de-3", "output": "Nicht in der Quelle.\n"}
+{"id": "D0270-de-2", "output": "Nicht in der Quelle.\n"}
+{"id": "D0288-de-2", "output": "[3] Der Darlehensgeber ist die Falkenried Versicherung AG.\n"}
+{"id": "D0294-de-1", "output": "Nicht in der Quelle.\n"}
+{"id": "D0270-fr-1", "output": "[6] Le fournisseur garantit une disponibilité de 99,0 % par mois.\n"}
+{"id": "D0270-it-2", "output": "Non presente nella fonte.\n"}
+{"id": "D0288-de-1", "output": "[2] Der Darlehensnehmer zahlt monatlich CHF 8.700,00 zurück.\n"}
+{"id": "D0270-fr-3", "output": "Pas dans la source.\n"}
+{"id": "D0270-fr-4", "output": "[7] Toutes les données sont stockées dans des centres de données en Irlande.\n"}
+{"id": "D0270-fr-2", "output": "Pas dans la source.\n"}
