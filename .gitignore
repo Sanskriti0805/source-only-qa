@@ -2,6 +2,11 @@
 models/
 downloads/adapter_archive/
 
+# public question sets and the test file rebuilt from them by real_sets.py
+downloads/real/
+out/real_test.jsonl
+out/piaf_test_contexts.json
+
 # private working log
 NOTES.md
 

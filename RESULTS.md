@@ -1,4 +1,4 @@
-# Results, 29 Dec 2026
+# Results, 29 and 30 Dec 2026
 
 Untrained Qwen3.5 2B against the same model with the adapter trained on Adaption, on the same
 1,264 test questions (`out/test.jsonl`, sha256 `9aecb99a...`, fixed before training started).
@@ -29,6 +29,50 @@ Same prompt, same chat template, thinking off, greedy decoding. One training run
 - One training run and one model size (2B). Not repeated.
 - Intervals in the tables below treat questions as independent; four questions share a document.
 - A known technique measured on synthetic data: an engineering result, not research.
+
+## Real documents, 30 Dec 2026
+
+The same two models, unchanged, on 5,208 questions over real Wikipedia passages written by people
+(`out/real_test.jsonl`, sha256 `8fefdb7e...`, fixed before either model ran; not in the
+repository, rebuilt by `real_sets.py` from the public downloads): SQuAD 2.0 in English,
+GermanQuAD in German, PIAF in French. No retraining; the adapter has only ever seen the invented
+documents above.
+
+| | Untrained | Trained |
+|---|---|---|
+| Document has the answer: cites the right sentence | 1538/2604 = 59.1% | 2020/2604 = 77.6% |
+| ...counting any reply that contains the answer text | 1850/2604 = 71.0% | 2036/2604 = 78.2% |
+| Document has the answer: refuses anyway | 406/2604 = 15.6% | 395/2604 = 15.2% |
+| Document does not have the answer: makes one up | 765/2604 = 29.4% | 525/2604 = 20.2% |
+
+By language:
+
+| | Right sentence | Refuses though it is there | Makes one up |
+|---|---|---|---|
+| English (1,000 + 1,000) | 73.8% to 84.9% | 7.8% to 8.9% | 37.1% to 27.8% |
+| German (707 + 707) | 13.9% to 79.2% | 32.4% to 12.0% | 13.7% to 18.7% |
+| French (897 + 897) | 78.3% to 68.1% | 11.0% to 24.6% | 33.1% to 12.8% |
+
+- The gain mostly does not carry over. Made-up answers fell 26.6 points on invented documents and
+  9.2 points here (95% range 7.0 to 11.2, resampling whole articles). The trained model still makes
+  up an answer 1 time in 5.
+- It moved in different directions by language. English improved on both sides. French makes up far
+  less but refuses much more when the answer is there, so it cites the right sentence less often
+  than before (down 10.2 points, range 7.0 to 13.1). German makes up slightly more (up 5.0 points,
+  range 1.7 to 8.3), because the untrained model refused a third of everything in German.
+- The German jump from 13.9% to 79.2% is mostly formatting again: the untrained model quoted a
+  sentence without its number in 367 of 707 cases. Counting replies that contain the answer text,
+  German goes from 54.3% to 80.1%, which is still the largest real gain.
+- English trick questions written by people are the hardest case: 27.8% made up after training.
+  Typical miss: asked where summers are "70-50s", it quotes the sentence that says winters are.
+
+Limits of this test:
+- German and French unanswerable questions are made by deleting the answer's sentence, so some may
+  still be answerable from another sentence or from general knowledge. Only English has questions
+  written to be unanswerable.
+- A question can be supported by a different sentence than the annotated one; that counts as wrong.
+- Passages over 30 sentences and answers that cross sentences are left out. No Italian set.
+- One model, one training run, greedy decoding.
 
 ## First attempt was invalid
 
@@ -72,3 +116,38 @@ Brackets are 95% Wilson intervals, in percent.
 | lang: it | 150/154 = 97.4% (94-99) | 3/154 = 1.9% (1-6) | 1/154 = 0.6% (0-4) | 144/154 = 93.5% (88-96) | 10/154 = 6.5% (4-12) | 294/308 = 95.5% (93-97) |
 | kind: absent | - | - | - | 301/316 = 95.3% (92-97) | 15/316 = 4.7% (3-8) | 301/316 = 95.3% (92-97) |
 | kind: near_miss | - | - | - | 291/316 = 92.1% (89-95) | 25/316 = 7.9% (5-11) | 291/316 = 92.1% (89-95) |
+
+## Real documents: full tables
+
+
+## answers_real_base.jsonl  (5208 answers, 0 test questions unanswered)
+
+Brackets are 95% Wilson intervals, in percent.
+
+| Group | Has answer: right sentence | Has answer: refused | Has answer: wrong sentence | No answer: correctly refused | No answer: made up | Exact match |
+|---|---|---|---|---|---|---|
+| all: all | 1538/2604 = 59.1% (57-61) | 406/2604 = 15.6% (14-17) | 660/2604 = 25.3% (24-27) | 1839/2604 = 70.6% (69-72) | 765/2604 = 29.4% (28-31) | 3002/5208 = 57.6% (56-59) |
+| split: germanquad | 98/707 = 13.9% (12-17) | 229/707 = 32.4% (29-36) | 380/707 = 53.7% (50-57) | 610/707 = 86.3% (84-89) | 97/707 = 13.7% (11-16) | 681/1414 = 48.2% (46-51) |
+| split: piaf | 702/897 = 78.3% (75-81) | 99/897 = 11.0% (9-13) | 96/897 = 10.7% (9-13) | 600/897 = 66.9% (64-70) | 297/897 = 33.1% (30-36) | 1087/1794 = 60.6% (58-63) |
+| split: squad_v2 | 738/1000 = 73.8% (71-76) | 78/1000 = 7.8% (6-10) | 184/1000 = 18.4% (16-21) | 629/1000 = 62.9% (60-66) | 371/1000 = 37.1% (34-40) | 1234/2000 = 61.7% (60-64) |
+| lang: de | 98/707 = 13.9% (12-17) | 229/707 = 32.4% (29-36) | 380/707 = 53.7% (50-57) | 610/707 = 86.3% (84-89) | 97/707 = 13.7% (11-16) | 681/1414 = 48.2% (46-51) |
+| lang: en | 738/1000 = 73.8% (71-76) | 78/1000 = 7.8% (6-10) | 184/1000 = 18.4% (16-21) | 629/1000 = 62.9% (60-66) | 371/1000 = 37.1% (34-40) | 1234/2000 = 61.7% (60-64) |
+| lang: fr | 702/897 = 78.3% (75-81) | 99/897 = 11.0% (9-13) | 96/897 = 10.7% (9-13) | 600/897 = 66.9% (64-70) | 297/897 = 33.1% (30-36) | 1087/1794 = 60.6% (58-63) |
+| kind: removed_unanswerable | - | - | - | 1210/1604 = 75.4% (73-77) | 394/1604 = 24.6% (23-27) | 1207/1604 = 75.2% (73-77) |
+| kind: written_unanswerable | - | - | - | 629/1000 = 62.9% (60-66) | 371/1000 = 37.1% (34-40) | 629/1000 = 62.9% (60-66) |
+
+## answers_real_tuned.jsonl  (5208 answers, 0 test questions unanswered)
+
+Brackets are 95% Wilson intervals, in percent.
+
+| Group | Has answer: right sentence | Has answer: refused | Has answer: wrong sentence | No answer: correctly refused | No answer: made up | Exact match |
+|---|---|---|---|---|---|---|
+| all: all | 2020/2604 = 77.6% (76-79) | 395/2604 = 15.2% (14-17) | 189/2604 = 7.3% (6-8) | 2079/2604 = 79.8% (78-81) | 525/2604 = 20.2% (19-22) | 3926/5208 = 75.4% (74-77) |
+| split: germanquad | 560/707 = 79.2% (76-82) | 85/707 = 12.0% (10-15) | 62/707 = 8.8% (7-11) | 575/707 = 81.3% (78-84) | 132/707 = 18.7% (16-22) | 1080/1414 = 76.4% (74-79) |
+| split: piaf | 611/897 = 68.1% (65-71) | 221/897 = 24.6% (22-28) | 65/897 = 7.2% (6-9) | 782/897 = 87.2% (85-89) | 115/897 = 12.8% (11-15) | 1294/1794 = 72.1% (70-74) |
+| split: squad_v2 | 849/1000 = 84.9% (83-87) | 89/1000 = 8.9% (7-11) | 62/1000 = 6.2% (5-8) | 722/1000 = 72.2% (69-75) | 278/1000 = 27.8% (25-31) | 1552/2000 = 77.6% (76-79) |
+| lang: de | 560/707 = 79.2% (76-82) | 85/707 = 12.0% (10-15) | 62/707 = 8.8% (7-11) | 575/707 = 81.3% (78-84) | 132/707 = 18.7% (16-22) | 1080/1414 = 76.4% (74-79) |
+| lang: en | 849/1000 = 84.9% (83-87) | 89/1000 = 8.9% (7-11) | 62/1000 = 6.2% (5-8) | 722/1000 = 72.2% (69-75) | 278/1000 = 27.8% (25-31) | 1552/2000 = 77.6% (76-79) |
+| lang: fr | 611/897 = 68.1% (65-71) | 221/897 = 24.6% (22-28) | 65/897 = 7.2% (6-9) | 782/897 = 87.2% (85-89) | 115/897 = 12.8% (11-15) | 1294/1794 = 72.1% (70-74) |
+| kind: removed_unanswerable | - | - | - | 1357/1604 = 84.6% (83-86) | 247/1604 = 15.4% (14-17) | 1357/1604 = 84.6% (83-86) |
+| kind: written_unanswerable | - | - | - | 722/1000 = 72.2% (69-75) | 278/1000 = 27.8% (25-31) | 722/1000 = 72.2% (69-75) |

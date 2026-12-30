@@ -70,7 +70,12 @@ def table(rows):
 
 def main(paths):
     sys.stdout.reconfigure(encoding="utf-8")
-    examples = [json.loads(l) for l in open(HERE / "out" / "test.jsonl", encoding="utf-8")]
+    test = HERE / "out" / "test.jsonl"
+    if "--test" in paths:           # python -I report.py --test out/real_test.jsonl answers...
+        i = paths.index("--test")
+        test = Path(paths[i + 1])
+        paths = paths[:i] + paths[i + 2:]
+    examples = [json.loads(l) for l in open(test, encoding="utf-8")]
     for p in paths:
         answers = {}
         for l in open(p, encoding="utf-8"):

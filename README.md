@@ -24,12 +24,35 @@ The gain is in refusing. Most of the "right sentence" gain is formatting: the un
 usually quoted the right sentence but left off its number. Full tables, per language and per
 question kind, are in [RESULTS.md](RESULTS.md), along with a first attempt that was invalid and why.
 
+## Result on real documents
+
+The table above is on invented documents. The same two models, with no retraining, were then run
+on 5,208 questions over real Wikipedia passages written by people (English SQuAD 2.0, German
+GermanQuAD, French PIAF). **Most of the gain did not carry over.**
+
+| | Untrained | Trained |
+|---|---|---|
+| Document has no answer: the model makes one up | 765/2604 = 29.4% | 525/2604 = 20.2% |
+| Document has the answer: cites the right sentence | 1538/2604 = 59.1% | 2020/2604 = 77.6% |
+| Same, counting any reply that contains the answer text | 1850/2604 = 71.0% | 2036/2604 = 78.2% |
+| Document has the answer: refuses anyway | 406/2604 = 15.6% | 395/2604 = 15.2% |
+
+Made-up answers fell 26.6 points on invented documents and 9.2 points on real ones. By language
+it moved in different directions: English improved on both sides (made up 37.1% to 27.8%); French
+makes up far less (33.1% to 12.8%) but refuses too often, so it finds the right sentence less
+often than before (78.3% to 68.1%); German makes up slightly more (13.7% to 18.7%). Details and
+the limits of this test are in [RESULTS.md](RESULTS.md).
+
 ## Limits
 
 State these whenever a number from this project is quoted.
 
-- The documents are template-generated, not real. The "unseen types" test is the harder one, and
-  it is still synthetic.
+- The training documents and the first test are template-generated, not real. The "unseen types"
+  test is still synthetic. On real documents the trained model still makes up an answer about
+  1 time in 5.
+- In the real-document test, the German and French unanswerable questions are made by deleting the
+  sentence that holds the answer, so some may still be answerable from the rest of the passage.
+  Only the English set has questions written to be unanswerable. There is no Italian set.
 - The German, French and Italian text is machine translation. It was spot-read with an AI
   assistant and not checked by a native speaker. The instruction and refusal wording in those
   languages was also AI-written.
@@ -97,7 +120,25 @@ row of 3,753 is not from this project.) The recipe AutoScientist kept: LoRA rank
 rate against the untrained model on its internal evaluation; the table above is the measurement
 made here, on a test file fixed before training started.
 
+## Real-document test data
+
+`real_sets.py` converts three public question sets into the numbered-sentence format. It keeps
+passages of up to 30 sentences whose answer sits inside one sentence, and samples with a fixed seed.
+
+- SQuAD 2.0 (Rajpurkar et al.), validation split, `rajpurkar/squad_v2` on Hugging Face, CC BY-SA 4.0
+- GermanQuAD (deepset), test split, `deepset/germanquad` on Hugging Face, CC BY 4.0
+- PIAF (Etalab), `AgentPublic/piaf` on Hugging Face, MIT. It has no test split, so 456 passages
+  are held out for testing.
+
+The passages come from Wikipedia. The answer files in `out/` quote single sentences from these
+sets, under the licences above.
+
 ## What is not in this repository
+
+- The three question sets and the test file built from them (`out/real_test.jsonl`, 9 MB,
+  sha256 `8fefdb7e4cfdea5cee335317c059010397922ddde3a72f5ea1a00001b9859b08`). Download the parquet
+  files into `downloads/real/squad_v2/`, `downloads/real/germanquad/` and `downloads/real/piaf/`
+  and run `real_sets.py` to rebuild it.
 
 - The base model. It is `Qwen/Qwen3.5-2B` on Hugging Face (Apache-2.0, 4.6 GB).
 - The trained adapter. Adaption's plans page lists a commercial licence for model checkpoints only
@@ -109,12 +150,18 @@ Tests and data building need only Python 3.11+ and `pytest`. Evaluation needs `t
 `transformers`, `peft` and a GPU with about 5 GB free.
 
 ```
-python -m pytest -q test_qa.py     # 15 tests
+python -m pytest -q test_qa.py     # 15 tests (test_real_sets.py: 8 more, needs pysbd)
 python build.py                    # writes out/docs.jsonl and the files to translate
 python -I assemble.py downloads/translated/source_only_docs_translated.jsonl --write   # build train and test
 python -I evaluate.py --model models/Qwen3.5-2B --out out/answers_base.jsonl                             # untrained
 python -I evaluate.py --model models/Qwen3.5-2B --adapter models/adapter --out out/answers_tuned.jsonl   # trained
 python -I report.py out/answers_base.jsonl out/answers_tuned.jsonl
+
+# real documents (needs pysbd and the three downloads)
+python -I real_sets.py
+python -I evaluate.py --model models/Qwen3.5-2B --test out/real_test.jsonl --out out/answers_real_base.jsonl --batch-size 6 --max-new-tokens 160
+python -I evaluate.py --model models/Qwen3.5-2B --adapter models/adapter --test out/real_test.jsonl --out out/answers_real_tuned.jsonl --batch-size 6 --max-new-tokens 160
+python -I report.py --test out/real_test.jsonl out/answers_real_base.jsonl out/answers_real_tuned.jsonl
 ```
 
 Built by me, with the help of Claude Code as the main agent.
