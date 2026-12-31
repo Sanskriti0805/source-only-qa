@@ -43,6 +43,23 @@ makes up far less (33.1% to 12.8%) but refuses too often, so it finds the right 
 often than before (78.3% to 68.1%); German makes up slightly more (13.7% to 18.7%). Details and
 the limits of this test are in [RESULTS.md](RESULTS.md).
 
+## Retraining on real passages did not help
+
+One more training run added 4,481 examples built from the training splits of the same three
+public sets (no article, passage or question shared with the test). Measured on the same two test
+files:
+
+| Document has no answer: the model makes one up | Untrained | First training | Retrained |
+|---|---|---|---|
+| Real documents | 765/2604 = 29.4% | 525/2604 = 20.2% | 538/2604 = 20.7% |
+| Invented documents | 207/632 = 32.8% | 40/632 = 6.3% | 76/632 = 12.0% |
+
+On real documents the retrained model is the same as the first within noise (right sentence
+77.6% both times) and it is worse on invented ones. It moved errors around by language instead of
+removing them. The platform's recipe for the larger file was lighter (2 epochs, peak learning rate
+3e-5, against 3 epochs and 1.5e-4), which is a likely cause but was not tested. The first adapter
+stays the project's model; this was the one planned retraining run.
+
 ## Limits
 
 State these whenever a number from this project is quoted.
@@ -56,7 +73,7 @@ State these whenever a number from this project is quoted.
 - The German, French and Italian text is machine translation. It was spot-read with an AI
   assistant and not checked by a native speaker. The instruction and refusal wording in those
   languages was also AI-written.
-- One training run, one model size.
+- One model size. Two training runs, each done once; the second did not improve on the first.
 - The translation check compares digits and names. It cannot tell whether a question was
   translated with a changed meaning.
 - "Not in the source" means "no sentence states it". Some missing facts could be worked out from
@@ -120,6 +137,10 @@ row of 3,753 is not from this project.) The recipe AutoScientist kept: LoRA rank
 rate against the untrained model on its internal evaluation; the table above is the measurement
 made here, on a test file fixed before training started.
 
+The retraining run used the same settings on 8,233 examples (`real_train.py` adds the real
+passages; one more row is Adaption's). Its recipe: 2 epochs, peak learning rate 3e-5. Adaption's
+score for it was 66.8%.
+
 ## Real-document test data
 
 `real_sets.py` converts three public question sets into the numbered-sentence format. It keeps
@@ -140,6 +161,8 @@ sets, under the licences above.
   files into `downloads/real/squad_v2/`, `downloads/real/germanquad/` and `downloads/real/piaf/`
   and run `real_sets.py` to rebuild it.
 
+- The second training file (`out/train_v2.csv`, `out/train_real.jsonl`). `real_train.py` rebuilds
+  it from the same downloads.
 - The base model. It is `Qwen/Qwen3.5-2B` on Hugging Face (Apache-2.0, 4.6 GB).
 - The trained adapter. Adaption's plans page lists a commercial licence for model checkpoints only
   under its Enterprise plan, so the weights are not redistributed here.
@@ -150,7 +173,7 @@ Tests and data building need only Python 3.11+ and `pytest`. Evaluation needs `t
 `transformers`, `peft` and a GPU with about 5 GB free.
 
 ```
-python -m pytest -q test_qa.py     # 15 tests (test_real_sets.py: 8 more, needs pysbd)
+python -m pytest -q test_qa.py     # 15 tests (test_real_sets.py and test_real_train.py: 13 more, need pysbd)
 python build.py                    # writes out/docs.jsonl and the files to translate
 python -I assemble.py downloads/translated/source_only_docs_translated.jsonl --write   # build train and test
 python -I evaluate.py --model models/Qwen3.5-2B --out out/answers_base.jsonl                             # untrained
@@ -162,6 +185,9 @@ python -I real_sets.py
 python -I evaluate.py --model models/Qwen3.5-2B --test out/real_test.jsonl --out out/answers_real_base.jsonl --batch-size 6 --max-new-tokens 160
 python -I evaluate.py --model models/Qwen3.5-2B --adapter models/adapter --test out/real_test.jsonl --out out/answers_real_tuned.jsonl --batch-size 6 --max-new-tokens 160
 python -I report.py --test out/real_test.jsonl out/answers_real_base.jsonl out/answers_real_tuned.jsonl
+
+# second training file (invented plus real passages); refuses to write if anything overlaps the test
+python -I real_train.py
 ```
 
 Built by me, with the help of Claude Code as the main agent.

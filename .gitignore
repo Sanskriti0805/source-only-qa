@@ -1,11 +1,16 @@
 # model weights and raw archives (large; see README "What is not in this repository")
 models/
 downloads/adapter_archive/
+downloads/adapter_v2_archive/
 
 # public question sets and the test file rebuilt from them by real_sets.py
 downloads/real/
 out/real_test.jsonl
 out/piaf_test_contexts.json
+
+# second training file, rebuilt by real_train.py from the same public sets
+out/train_real.jsonl
+out/train_v2.csv
 
 # private working log
 NOTES.md

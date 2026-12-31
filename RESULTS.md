@@ -1,4 +1,4 @@
-# Results, 29 and 30 Dec 2026
+# Results, 29 to 31 Dec 2026
 
 Untrained Qwen3.5 2B against the same model with the adapter trained on Adaption, on the same
 1,264 test questions (`out/test.jsonl`, sha256 `9aecb99a...`, fixed before training started).
@@ -73,6 +73,56 @@ Limits of this test:
 - A question can be supported by a different sentence than the annotated one; that counts as wrong.
 - Passages over 30 sentences and answers that cross sentences are left out. No Italian set.
 - One model, one training run, greedy decoding.
+
+## Retraining with real passages, 31 Dec 2026
+
+One more training run, planned before its result was known: the 3,752 invented-document examples
+plus 4,481 examples built from the training splits of the same three public sets (`real_train.py`:
+SQuAD 2.0 2,000, GermanQuAD 2,000, PIAF 481), 8,233 in all. No training article, passage or
+question appears in the test file. That rule is why French is thin: most GermanQuAD and PIAF
+training passages share an article with a test passage and were dropped. Both test files and all
+settings are unchanged.
+
+**It did not help.**
+
+| Real documents (5,208 questions) | Untrained | First training | Retrained |
+|---|---|---|---|
+| Document has the answer: cites the right sentence | 1538/2604 = 59.1% | 2020/2604 = 77.6% | 2022/2604 = 77.6% |
+| ...counting any reply that contains the answer text | 1850/2604 = 71.0% | 2036/2604 = 78.2% | 2061/2604 = 79.1% |
+| Document has the answer: refuses anyway | 406/2604 = 15.6% | 395/2604 = 15.2% | 390/2604 = 15.0% |
+| Document does not have the answer: makes one up | 765/2604 = 29.4% | 525/2604 = 20.2% | 538/2604 = 20.7% |
+
+| Invented documents (1,264 questions) | Untrained | First training | Retrained |
+|---|---|---|---|
+| Document has the answer: cites the right sentence | 561/632 = 88.8% | 623/632 = 98.6% | 600/632 = 94.9% |
+| Document has the answer: refuses anyway | 15/632 = 2.4% | 8/632 = 1.3% | 30/632 = 4.7% |
+| Document does not have the answer: makes one up | 207/632 = 32.8% | 40/632 = 6.3% | 76/632 = 12.0% |
+| ...on document types never seen in training | 140/320 = 43.8% | 35/320 = 10.9% | 63/320 = 19.7% |
+
+First training against retrained, on real documents, by language:
+
+| | Right sentence | Refuses though it is there | Makes one up |
+|---|---|---|---|
+| English | 84.9% to 81.4% | 8.9% to 13.6% | 27.8% to 23.4% |
+| German | 79.2% to 79.6% | 12.0% to 10.2% | 18.7% to 22.1% |
+| French | 68.1% to 71.9% | 24.6% to 20.3% | 12.8% to 16.5% |
+
+- On real documents the retrained model is the same as the first within noise. Made-up answers
+  changed by 0.5 points (95% range -1.1 to +2.2, resampling whole articles) and right-sentence
+  answers by 0.1 (range -1.4 to +1.6). The two models give the identical reply on 4,388 of 5,208
+  questions.
+- It moved errors around instead of removing them. English became more cautious: fewer made-up
+  answers (range -6.9 to -1.8 points) and more refusals when the answer is there (+2.2 to +7.4).
+  French went the other way: it refuses less and cites the right sentence more (+1.0 to +6.7), and
+  makes up more (+1.7 to +5.7). German makes up more (+0.9 to +5.8).
+- On invented documents the retrained model is worse than the first on every line, though still
+  well ahead of the untrained model.
+- A likely cause, not tested: lighter training. For 8,233 examples the platform's recipe was
+  2 epochs, 46 steps and a peak learning rate of 3e-5; the first run had 3 epochs, 63 steps and
+  1.5e-4 for 3,752 examples. Adaption's own score went up (64.2% to 66.8% win rate against the
+  untrained model) while the measurement here did not.
+- The first adapter stays the project's model. This was the one planned retraining run; nothing
+  further is tuned against these two test files.
 
 ## First attempt was invalid
 
@@ -151,3 +201,37 @@ Brackets are 95% Wilson intervals, in percent.
 | lang: fr | 611/897 = 68.1% (65-71) | 221/897 = 24.6% (22-28) | 65/897 = 7.2% (6-9) | 782/897 = 87.2% (85-89) | 115/897 = 12.8% (11-15) | 1294/1794 = 72.1% (70-74) |
 | kind: removed_unanswerable | - | - | - | 1357/1604 = 84.6% (83-86) | 247/1604 = 15.4% (14-17) | 1357/1604 = 84.6% (83-86) |
 | kind: written_unanswerable | - | - | - | 722/1000 = 72.2% (69-75) | 278/1000 = 27.8% (25-31) | 722/1000 = 72.2% (69-75) |
+
+## Retrained model: full tables
+
+## answers_tuned_v2.jsonl  (1264 answers, 0 test questions unanswered)
+
+Brackets are 95% Wilson intervals, in percent.
+
+| Group | Has answer: right sentence | Has answer: refused | Has answer: wrong sentence | No answer: correctly refused | No answer: made up | Exact match |
+|---|---|---|---|---|---|---|
+| all: all | 600/632 = 94.9% (93-96) | 30/632 = 4.7% (3-7) | 2/632 = 0.3% (0-1) | 556/632 = 88.0% (85-90) | 76/632 = 12.0% (10-15) | 1156/1264 = 91.5% (90-93) |
+| split: test_seen | 293/312 = 93.9% (91-96) | 17/312 = 5.4% (3-9) | 2/312 = 0.6% (0-2) | 299/312 = 95.8% (93-98) | 13/312 = 4.2% (2-7) | 592/624 = 94.9% (93-96) |
+| split: test_unseen | 307/320 = 95.9% (93-98) | 13/320 = 4.1% (2-7) | 0/320 = 0.0% (0-1) | 257/320 = 80.3% (76-84) | 63/320 = 19.7% (16-24) | 564/640 = 88.1% (85-90) |
+| lang: de | 146/160 = 91.2% (86-95) | 13/160 = 8.1% (5-13) | 1/160 = 0.6% (0-3) | 146/160 = 91.2% (86-95) | 14/160 = 8.8% (5-14) | 292/320 = 91.2% (88-94) |
+| lang: en | 156/160 = 97.5% (94-99) | 4/160 = 2.5% (1-6) | 0/160 = 0.0% (0-2) | 146/160 = 91.2% (86-95) | 14/160 = 8.8% (5-14) | 302/320 = 94.4% (91-96) |
+| lang: fr | 153/158 = 96.8% (93-99) | 5/158 = 3.2% (1-7) | 0/158 = 0.0% (0-2) | 130/158 = 82.3% (76-87) | 28/158 = 17.7% (13-24) | 283/316 = 89.6% (86-92) |
+| lang: it | 145/154 = 94.2% (89-97) | 8/154 = 5.2% (3-10) | 1/154 = 0.6% (0-4) | 134/154 = 87.0% (81-91) | 20/154 = 13.0% (9-19) | 279/308 = 90.6% (87-93) |
+| kind: absent | - | - | - | 293/316 = 92.7% (89-95) | 23/316 = 7.3% (5-11) | 293/316 = 92.7% (89-95) |
+| kind: near_miss | - | - | - | 263/316 = 83.2% (79-87) | 53/316 = 16.8% (13-21) | 263/316 = 83.2% (79-87) |
+
+## answers_real_tuned_v2.jsonl  (5208 answers, 0 test questions unanswered)
+
+Brackets are 95% Wilson intervals, in percent.
+
+| Group | Has answer: right sentence | Has answer: refused | Has answer: wrong sentence | No answer: correctly refused | No answer: made up | Exact match |
+|---|---|---|---|---|---|---|
+| all: all | 2022/2604 = 77.6% (76-79) | 390/2604 = 15.0% (14-16) | 192/2604 = 7.4% (6-8) | 2066/2604 = 79.3% (78-81) | 538/2604 = 20.7% (19-22) | 4046/5208 = 77.7% (77-79) |
+| split: germanquad | 563/707 = 79.6% (77-82) | 72/707 = 10.2% (8-13) | 72/707 = 10.2% (8-13) | 551/707 = 77.9% (75-81) | 156/707 = 22.1% (19-25) | 1097/1414 = 77.6% (75-80) |
+| split: piaf | 645/897 = 71.9% (69-75) | 182/897 = 20.3% (18-23) | 70/897 = 7.8% (6-10) | 749/897 = 83.5% (81-86) | 148/897 = 16.5% (14-19) | 1374/1794 = 76.6% (75-78) |
+| split: squad_v2 | 814/1000 = 81.4% (79-84) | 136/1000 = 13.6% (12-16) | 50/1000 = 5.0% (4-7) | 766/1000 = 76.6% (74-79) | 234/1000 = 23.4% (21-26) | 1575/2000 = 78.8% (77-80) |
+| lang: de | 563/707 = 79.6% (77-82) | 72/707 = 10.2% (8-13) | 72/707 = 10.2% (8-13) | 551/707 = 77.9% (75-81) | 156/707 = 22.1% (19-25) | 1097/1414 = 77.6% (75-80) |
+| lang: en | 814/1000 = 81.4% (79-84) | 136/1000 = 13.6% (12-16) | 50/1000 = 5.0% (4-7) | 766/1000 = 76.6% (74-79) | 234/1000 = 23.4% (21-26) | 1575/2000 = 78.8% (77-80) |
+| lang: fr | 645/897 = 71.9% (69-75) | 182/897 = 20.3% (18-23) | 70/897 = 7.8% (6-10) | 749/897 = 83.5% (81-86) | 148/897 = 16.5% (14-19) | 1374/1794 = 76.6% (75-78) |
+| kind: removed_unanswerable | - | - | - | 1300/1604 = 81.0% (79-83) | 304/1604 = 19.0% (17-21) | 1300/1604 = 81.0% (79-83) |
+| kind: written_unanswerable | - | - | - | 766/1000 = 76.6% (74-79) | 234/1000 = 23.4% (21-26) | 766/1000 = 76.6% (74-79) |
