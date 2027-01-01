@@ -9,13 +9,13 @@ helm, and the Python environment used for the evaluation (`torch`, `transformers
 python -I serve/model_server.py --model models/Qwen3.5-2B --adapter models/adapter --max-queue 16
 
 # 2. the image for the API and the checks
-docker build -f deploy/Dockerfile -t source-only-qa:0.1.0 .
+docker build -f deploy/Dockerfile -t source-only-qa:0.1.1 .
 
 # 3. the cluster; the API is published at http://127.0.0.1:8090
 kind create cluster --config deploy/kind/cluster.yaml
 
 # 4. put the image into the cluster's node (no registry needed)
-docker save source-only-qa:0.1.0 | docker exec -i source-only-qa-control-plane \
+docker save source-only-qa:0.1.1 | docker exec -i source-only-qa-control-plane \
   ctr --namespace=k8s.io images import --digests --snapshotter=overlayfs -
 
 # 5. install, telling it which weights it is meant to be running

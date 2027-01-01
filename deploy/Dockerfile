@@ -1,5 +1,5 @@
 # The API and the checker (one image, two commands). Build from the repository root:
-#   docker build -f deploy/Dockerfile -t source-only-qa:0.1.0 .
+#   docker build -f deploy/Dockerfile -t source-only-qa:0.1.1 .
 # The model is not in this image. It runs on the host's graphics card (serve/model_server.py).
 FROM python:3.13-slim
 

@@ -1,0 +1,1302 @@
+[
+ {
+  "id": "art_42",
+  "title": "Code des obligations, Art. 42",
+  "target": 1,
+  "sentences": [
+   "La preuve du dommage incombe au demandeur.",
+   "Lorsque le montant exact du dommage ne peut être établi, le juge le détermine équitablement en considération du cours ordinaire des choses et des mesures prises par la partie lésée.",
+   "Les frais de traitement pour les animaux qui vivent en milieu domestique et ne sont pas gardés dans un but patrimonial ou de gain font l’objet d’un remboursement approprié, même s’ils sont supérieurs à la valeur de l’animal."
+  ]
+ },
+ {
+  "id": "art_56",
+  "title": "Code des obligations, Art. 56",
+  "target": 1,
+  "sentences": [
+   "En cas de dommage causé par un animal, la personne qui le détient est responsable, si elle ne prouve qu’elle l’a gardé et surveillé avec toute l’attention commandée par les circonstances ou que sa diligence n’eût pas empêché le dommage de se produire.",
+   "Son recours demeure réservé, si l’animal a été excité soit par un tiers, soit par un animal appartenant à autrui.",
+   "…"
+  ]
+ },
+ {
+  "id": "art_87",
+  "title": "Code des obligations, Art. 87",
+  "target": 2,
+  "sentences": [
+   "Lorsqu’il n’existe pas de déclaration valable, ou que la quittance ne porte aucune imputation, le paiement s’impute sur la dette exigible; si plusieurs dettes sont exigibles, sur celle qui a donné lieu aux premières poursuites contre le débiteur; s’il n’y a pas eu de poursuites, sur la dette échue la première.",
+   "Si plusieurs dettes sont échues en même temps, l’imputation se fait proportionnellement.",
+   "Si aucune des dettes n’est échue, l’imputation se fait sur celle qui présente le moins de garanties pour le créancier."
+  ]
+ },
+ {
+  "id": "art_89",
+  "title": "Code des obligations, Art. 89",
+  "target": 3,
+  "sentences": [
+   "Lorsqu’il s’agit d’intérêts ou d’autres redevances périodiques, le créancier qui donne quittance pour un terme, sans faire de réserves, est présumé avoir perçu les termes antérieurs.",
+   "S’il donne quittance pour le capital, il est présumé avoir perçu les intérêts.",
+   "La remise du titre au débiteur fait présumer l’extinction de la dette."
+  ]
+ },
+ {
+  "id": "art_99",
+  "title": "Code des obligations, Art. 99",
+  "target": 1,
+  "sentences": [
+   "En général, le débiteur répond de toute faute.",
+   "Cette responsabilité est plus ou moins étendue selon la nature particulière de l’affaire; elle s’apprécie notamment avec moins de rigueur lorsque l’affaire n’est pas destinée à procurer un avantage au débiteur.",
+   "Les règles relatives à la responsabilité dérivant d’actes illicites s’appliquent par analogie aux effets de la faute contractuelle."
+  ]
+ },
+ {
+  "id": "art_119",
+  "title": "Code des obligations, Art. 119",
+  "target": 2,
+  "sentences": [
+   "L’obligation s’éteint lorsque l’exécution en devient impossible par suite de circonstances non imputables au débiteur.",
+   "Dans les contrats bilatéraux, le débiteur ainsi libéré est tenu de restituer, selon les règles de l’enrichissement illégitime, ce qu’il a déjà reçu et il ne peut plus réclamer ce qui lui restait dû.",
+   "Sont exceptés les cas dans lesquels la loi ou le contrat mettent les risques à la charge du créancier avant même que l’obligation soit exécutée."
+  ]
+ },
+ {
+  "id": "art_141",
+  "title": "Code des obligations, Art. 141",
+  "target": 6,
+  "sentences": [
+   "Le débiteur peut renoncer à soulever l’exception de prescription, à chaque fois pour dix ans au plus, à compter du début du délai de prescription.",
+   "La renonciation s’effectue par écrit.",
+   "Seul l’utilisateur des conditions générales peut renoncer dans celles-ci à soulever l’exception de prescription.",
+   "La renonciation faite par l’un des codébiteurs solidaires n’est pas opposable aux autres.",
+   "Il en est de même si elle émane de l’un des codébiteurs d’une dette indivisible, et la renonciation faite par le débiteur principal n’est pas non plus opposable à la caution.",
+   "La renonciation faite par le débiteur est opposable à l’assureur et inversement, s’il existe un droit d’action direct contre ce dernier."
+  ]
+ },
+ {
+  "id": "art_158",
+  "title": "Code des obligations, Art. 158",
+  "target": 2,
+  "sentences": [
+   "Celui qui donne des arrhes est réputé les donner en signe de la conclusion du contrat, et non à titre de dédit.",
+   "Sauf usage local ou convention contraire, celui qui a reçu les arrhes les garde sans avoir à les imputer sur sa créance.",
+   "Lorsqu’un dédit a été stipulé, chacun des contractants est censé pouvoir se départir du contrat, celui qui a versé la somme en l’abandonnant, celui qui l’a reçue en la restituant au double."
+  ]
+ },
+ {
+  "id": "art_175",
+  "title": "Code des obligations, Art. 175",
+  "target": 2,
+  "sentences": [
+   "La promesse faite à un débiteur de reprendre sa dette oblige le reprenant à le libérer soit en payant le créancier, soit en se chargeant de la dette du consentement de celui-ci.",
+   "Le reprenant ne peut être actionné en exécution de cet engagement par le débiteur, aussi longtemps que ce dernier n’a pas accompli envers lui ses obligations dérivant du contrat de reprise de dette.",
+   "L’ancien débiteur qui n’est pas libéré peut demander des sûretés au reprenant."
+  ]
+ },
+ {
+  "id": "art_189",
+  "title": "Code des obligations, Art. 189",
+  "target": 2,
+  "sentences": [
+   "Sauf usage ou convention contraire, les frais de transport sont à la charge de l’acheteur si la chose vendue doit être expédiée dans un autre lieu que celui de l’exécution du contrat.",
+   "Le vendeur est présumé avoir pris à sa charge les frais de transport, si la livraison a été stipulée franco.",
+   "S’il a été convenu que la livraison se ferait sans frais de port et de douane, le vendeur est présumé avoir pris à sa charge les droits de sortie, de transit et d’entrée perçus pendant le transport, mais non les droits de consommation prélevés lors de la réception de la chose."
+  ]
+ },
+ {
+  "id": "art_208",
+  "title": "Code des obligations, Art. 208",
+  "target": 2,
+  "sentences": [
+   "En cas de résiliation de la vente, l’acheteur est tenu de rendre au vendeur la chose avec les profits qu’il en a retirés.",
+   "Le vendeur doit restituer à l’acheteur le prix payé, avec intérêts, et, comme en matière d’éviction totale, les frais de procès et les impenses; il indemnise, en outre, l’acheteur du dommage résultant directement de la livraison de marchandises défectueuses.",
+   "Le vendeur est tenu d’indemniser aussi l’acheteur de tout autre dommage, s’il ne prouve qu’aucune faute ne lui est imputable."
+  ]
+ },
+ {
+  "id": "art_212",
+  "title": "Code des obligations, Art. 212",
+  "target": 1,
+  "sentences": [
+   "Si l’acheteur a fait une commande ferme, mais sans indication de prix, la vente est présumée conclue au cours moyen du jour et du lieu de l’exécution.",
+   "Lorsque le prix se calcule sur le poids de la marchandise, le poids de l’emballage (tare) est déduit.",
+   "Sont réservés les usages particuliers du commerce, d’après lesquels le prix de certaines marchandises se calcule, soit sur le poids brut, soit avec une déduction fixe ou de tant pour cent."
+  ]
+ },
+ {
+  "id": "art_243",
+  "title": "Code des obligations, Art. 243",
+  "target": 3,
+  "sentences": [
+   "La promesse de donner n’est valable que si elle est faite par écrit.",
+   "La promesse de donner un immeuble ou un droit réel immobilier n’est valable que si elle est faite par acte authentique.",
+   "Dès que la promesse est exécutée, elle est assimilée à une donation manuelle."
+  ]
+ },
+ {
+  "id": "art_253_a",
+  "title": "Code des obligations, Art. 253a",
+  "target": 2,
+  "sentences": [
+   "Les dispositions concernant les baux d’habitations et de locaux commerciaux s’appliquent aussi aux choses dont l’usage est cédé avec ces habitations ou locaux commerciaux.",
+   "Elles ne sont pas applicables aux appartements de vacances loués pour trois mois ou moins.",
+   "Le Conseil fédéral édicte les dispositions d’exécution."
+  ]
+ },
+ {
+  "id": "art_253_b",
+  "title": "Code des obligations, Art. 253b",
+  "target": 3,
+  "sentences": [
+   "Les dispositions sur la protection contre les loyers abusifs (art. 269 et s.) s’appliquent par analogie aux baux à ferme non agricoles et aux autres contrats qui visent principalement la cession à titre onéreux de l’usage d’habitations ou de locaux commerciaux.",
+   "Elles ne s’appliquent pas aux baux d’appartements et de maisons familiales de luxe comprenant six pièces ou plus (cuisine non comprise).",
+   "Les dispositions relatives à la contestation des loyers abusifs ne s’appliquent pas aux locaux d’habitation en faveur desquels des mesures d’encouragement ont été prises par les pouvoirs publics et dont le loyer est soumis au contrôle d’une autorité."
+  ]
+ },
+ {
+  "id": "art_257_d",
+  "title": "Code des obligations, Art. 257d",
+  "target": 2,
+  "sentences": [
+   "Lorsque, après la réception de la chose, le locataire a du retard pour s’acquitter d’un terme ou de frais accessoires échus, le bailleur peut lui fixer par écrit un délai de paiement et lui signifier qu’à défaut de paiement dans ce délai il résiliera le bail.",
+   "Ce délai sera de dix jours au moins et, pour les baux d’habitations ou de locaux commerciaux, de 30 jours au moins.",
+   "Faute de paiement dans le délai fixé, le bailleur peut résilier le contrat avec effet immédiat; les baux d’habitations et de locaux commerciaux peuvent être résiliés moyennant un délai de congé minimum de 30 jours pour la fin d’un mois."
+  ]
+ },
+ {
+  "id": "art_267_a",
+  "title": "Code des obligations, Art. 267a",
+  "target": 2,
+  "sentences": [
+   "Lors de la restitution, le bailleur doit vérifier l’état de la chose et aviser immédiatement le locataire des défauts dont celui-ci répond.",
+   "Si le bailleur néglige de le faire, le locataire est déchargé de toute responsabilité, à moins qu’il ne s’agisse de défauts qui ne pouvaient pas être découverts à l’aide des vérifications usuelles.",
+   "Si le bailleur découvre plus tard des défauts de ce genre, il doit les signaler immédiatement au locataire."
+  ]
+ },
+ {
+  "id": "art_272_b",
+  "title": "Code des obligations, Art. 272b",
+  "target": 3,
+  "sentences": [
+   "Le bail d’habitations peut être prolongé de quatre ans au maximum, celui de locaux commerciaux de six ans.",
+   "Dans ces limites, une ou deux prolongations peuvent être accordées.",
+   "Lorsque les parties conviennent d’une prolongation du bail, elles ne sont liées à aucune durée maximale et le locataire peut renoncer à une deuxième prolongation."
+  ]
+ },
+ {
+  "id": "art_273_a",
+  "title": "Code des obligations, Art. 273a",
+  "target": 2,
+  "sentences": [
+   "Lorsque la chose louée sert de logement à la famille, le conjoint du locataire peut aussi contester le congé, demander la prolongation du bail et exercer les autres droits du locataire en cas de congé.",
+   "Les conventions prévoyant une prolongation du bail ne sont valables que si elles sont conclues avec les deux époux.",
+   "Le présent article s’applique par analogie aux partenaires enregistrés."
+  ]
+ },
+ {
+  "id": "art_273_b",
+  "title": "Code des obligations, Art. 273b",
+  "target": 3,
+  "sentences": [
+   "Les dispositions du présent chapitre s’appliquent à la sous-location jusqu’à l’extinction du bail principal.",
+   "La prolongation n’est possible que pour la durée du bail principal.",
+   "Lorsque la sous-location a pour but principal d’éluder les dispositions sur la protection contre le congé, le sous-locataire bénéficie de cette protection sans égard au bail principal.",
+   "Si ce dernier est résilié, le bailleur principal est subrogé au sous-bailleur dans le contrat avec le sous-locataire."
+  ]
+ },
+ {
+  "id": "art_296",
+  "title": "Code des obligations, Art. 296",
+  "target": 1,
+  "sentences": [
+   "Lorsque le bail est de durée indéterminée, une partie peut le résilier en observant un délai de congé de six mois pour n’importe quel terme, s’il n’existe ni convention ni usage local contraires et si la nature de la chose ne laisse présumer aucune autre volonté des parties.",
+   "Une partie peut résilier le bail à ferme portant sur des habitations ou des locaux commerciaux conclu pour une durée indéterminée en observant un délai de congé minimum de six mois pour le terme fixé par l’usage local ou, à défaut d’un tel usage, pour la fin d’un trimestre de bail.",
+   "Les parties peuvent convenir d’un délai plus long ou d’un autre terme.",
+   "Lorsque le délai ou le terme de congé n’est pas respecté, la résiliation produit effet pour le prochain terme pertinent."
+  ]
+ },
+ {
+  "id": "art_299_a",
+  "title": "Code des obligations, Art. 299a",
+  "target": 1,
+  "sentences": [
+   "Lors de la restitution, le bailleur doit vérifier l’état de la chose et aviser immédiatement le fermier des défauts dont celui-ci répond.",
+   "Si le bailleur néglige de le faire, le fermier est déchargé de toute responsabilité, à moins qu’il ne s’agisse de défauts qui ne pouvaient pas être découverts à l’aide des vérifications usuelles.",
+   "Si le bailleur découvre plus tard des défauts de ce genre, il doit les signaler immédiatement au fermier."
+  ]
+ },
+ {
+  "id": "art_323_a",
+  "title": "Code des obligations, Art. 323a",
+  "target": 3,
+  "sentences": [
+   "En tant que le prévoit un accord, l’usage, un contrat-type de travail ou une convention collective, l’employeur peut retenir une partie du salaire.",
+   "La retenue ne doit pas excéder un dixième du salaire dû le jour de la paie ni, au total, le salaire d’une semaine de travail; toutefois, le contrat-type de travail ou la convention collective peut prévoir une retenue plus élevée.",
+   "Sauf accord ou usage contraire ou disposition dérogatoire d’un contrat-type de travail ou d’une convention collective, la retenue est réputée garantir les créances de l’employeur découlant des rapports de travail, sans avoir le caractère d’une peine conventionnelle."
+  ]
+ },
+ {
+  "id": "art_329_d",
+  "title": "Code des obligations, Art. 329d",
+  "target": 3,
+  "sentences": [
+   "L’employeur verse au travailleur le salaire total afférent aux vacances et une indemnité équitable en compensation du salaire en nature.",
+   "Tant que durent les rapports de travail, les vacances ne peuvent pas être remplacées par des prestations en argent ou d’autres avantages.",
+   "Si, pendant les vacances, le travailleur exécute un travail rémunéré pour un tiers au mépris des intérêts légitimes de l’employeur, celui-ci peut lui refuser le salaire afférent aux vacances ou en exiger le remboursement s’il l’a déjà versé."
+  ]
+ },
+ {
+  "id": "art_335_g",
+  "title": "Code des obligations, Art. 335g",
+  "target": 3,
+  "sentences": [
+   "L’employeur est tenu de notifier par écrit à l’office cantonal du travail tout projet de licenciement collectif et de transmettre à la représentation des travailleurs ou, à défaut, aux travailleurs une copie de cette notification.",
+   "La notification doit contenir les résultats de consultation de la représentation des travailleurs (art. 335f) ainsi que tous les renseignements utiles concernant le projet de licenciement collectif.",
+   "L’office cantonal du travail tente de trouver des solutions aux problèmes posés par le licenciement collectif projeté.",
+   "La représentation des travailleurs ou, à défaut, les travailleurs peuvent lui communiquer leurs observations.",
+   "Si le contrat de travail est résilié dans le cadre d’un licenciement collectif, les rapports de travail prennent fin 30 jours après la notification du projet de licenciement collectif à l’office cantonal du travail, à moins que, selon les dispositions contractuelles ou légales, le congé ne produise effet à un terme ultérieur."
+  ]
+ },
+ {
+  "id": "art_336_b",
+  "title": "Code des obligations, Art. 336b",
+  "target": 3,
+  "sentences": [
+   "La partie qui entend demander l’indemnité fondée sur les art. 336 et 336a doit faire opposition au congé par écrit auprès de l’autre partie au plus tard jusqu’à la fin du délai de congé.",
+   "Si l’opposition est valable et que les parties ne s’entendent pas pour maintenir le rapport de travail, la partie qui a reçu le congé peut faire valoir sa prétention à une indemnité.",
+   "Elle doit agir par voie d’action en justice dans les 180 jours à compter de la fin du contrat, sous peine de péremption."
+  ]
+ },
+ {
+  "id": "art_339_a",
+  "title": "Code des obligations, Art. 339a",
+  "target": 1,
+  "sentences": [
+   "Au moment où le contrat prend fin, les parties se rendent tout ce qu’elles se sont remis pour la durée du contrat, de même que tout ce que l’une d’elles pourrait avoir reçu de tiers pour le compte de l’autre.",
+   "Le travailleur restitue notamment les véhicules à moteur et les permis de circulation, de même que les avances de salaire et de frais dans la mesure où elles excèdent ses créances.",
+   "Les droits de rétention des parties sont réservés."
+  ]
+ },
+ {
+  "id": "art_345_a",
+  "title": "Code des obligations, Art. 345a",
+  "target": 1,
+  "sentences": [
+   "L’employeur veille à ce que la personne en formation soit formée sous la responsabilité d’une personne du métier ayant les capacités professionnelles et les qualités personnelles nécessaires.",
+   "Il laisse à la personne en formation, sans réduction de salaire, le temps nécessaire pour suivre les cours de l’école professionnelle et les cours interentreprises, et pour passer l’examen de fin d’apprentissage.",
+   "Il accorde à la personne en formation, jusqu’à l’âge de 20 ans révolus, au moins cinq semaines de vacances par année d’apprentissage.",
+   "Il ne peut occuper la personne en formation à des travaux étrangers à l’activité professionnelle envisagée et à des travaux aux pièces ou à la tâche que s’ils sont en relation avec l’exercice de la profession et que sa formation n’est pas compromise."
+  ]
+ },
+ {
+  "id": "art_356_a",
+  "title": "Code des obligations, Art. 356a",
+  "target": 2,
+  "sentences": [
+   "Les clauses de la convention et les accords entre les parties qui tendent à contraindre des employeurs ou des travailleurs à s’affilier à une association contractante sont nuls.",
+   "Les clauses de la convention et les accords entre les parties qui tendent à empêcher ou à limiter l’exercice d’une profession ou d’une activité déterminée par le travailleur ou encore l’acquisition de la formation nécessaire à cet effet, sont nuls.",
+   "Les clauses et les accords visés à l’alinéa précédent sont exceptionnellement valables s’ils sont justifiés par des intérêts prépondérants dignes de protection, tels que la sécurité et la santé de personnes ou la qualité du travail; toutefois, l’intérêt d’éloigner de nouvelles personnes de la profession n’est pas digne de protection."
+  ]
+ },
+ {
+  "id": "art_359_a",
+  "title": "Code des obligations, Art. 359a",
+  "target": 2,
+  "sentences": [
+   "Le Conseil fédéral édicte les contrats-types valables pour plusieurs cantons; les cantons sont compétents dans les autres cas.",
+   "Avant d’être édicté, le contrat-type de travail est publié d’une manière suffisante, avec indication d’un délai pendant lequel quiconque justifie d’un intérêt peut présenter des observations par écrit; en outre, l’autorité prend l’avis des associations professionnelles et des sociétés d’utilité publique intéressées.",
+   "Le contrat-type entre en vigueur après avoir été publié conformément aux prescriptions valables pour les publications officielles.",
+   "La même procédure est applicable à l’abrogation et à la modification d’un contrat-type de travail."
+  ]
+ },
+ {
+  "id": "art_371",
+  "title": "Code des obligations, Art. 371",
+  "target": 1,
+  "sentences": [
+   "Les droits du maître en raison des défauts de l’ouvrage se prescrivent par deux ans à compter de la réception de l’ouvrage.",
+   "Le délai est cependant de cinq ans si les défauts d’un ouvrage mobilier intégré dans un ouvrage immobilier conformément à l’usage auquel il est normalement destiné sont à l’origine des défauts de l’ouvrage.",
+   "Les droits du maître en raison des défauts d’un ouvrage immobilier envers l’entrepreneur et envers l’architecte ou l’ingénieur qui ont collaboré à l’exécution de l’ouvrage se prescrivent par cinq ans à compter de la réception de l’ouvrage.",
+   "Le délai de prescription de cinq ans ne peut pas être modifié au détriment du maître.",
+   "Pour le reste, les règles relatives à la prescription des droits de l’acheteur sont applicables par analogie."
+  ]
+ },
+ {
+  "id": "art_376",
+  "title": "Code des obligations, Art. 376",
+  "target": 2,
+  "sentences": [
+   "Si, avant la livraison, l’ouvrage périt par cas fortuit, l’entrepreneur ne peut réclamer ni le prix de son travail, ni le remboursement de ses dépenses, à moins que le maître ne soit en demeure de prendre livraison.",
+   "La perte de la matière est, dans ce cas, à la charge de la partie qui l’a fournie.",
+   "Lorsque l’ouvrage a péri soit par suite d’un défaut de la matière fournie ou du terrain désigné par le maître, soit par l’effet du mode d’exécution prescrit par lui, l’entrepreneur peut, s’il a en temps utile signalé ces risques au maître, réclamer le prix du travail fait et le remboursement des dépenses non comprises dans ce prix; il a droit en outre à des dommages-intérêts, s’il y a faute du maître."
+  ]
+ },
+ {
+  "id": "art_383",
+  "title": "Code des obligations, Art. 383",
+  "target": 2,
+  "sentences": [
+   "Si le contrat ne précise pas le nombre des éditions à faire, l’éditeur n’a le droit d’en publier qu’une seule.",
+   "Sauf stipulation contraire, l’éditeur est libre, pour chaque édition, de fixer le chiffre des exemplaires, mais il est tenu, si l’autre partie l’exige, d’en imprimer au moins un nombre suffisant pour donner à l’ouvrage une publicité convenable; une fois le premier tirage terminé, l’éditeur ne peut en faire de nouveaux.",
+   "Si la convention autorise l’éditeur à publier plusieurs éditions ou toutes les éditions d’un ouvrage, et qu’il néglige de préparer une édition nouvelle après que la dernière est épuisée, l’auteur ou ses ayants cause peuvent lui faire fixer par le juge un délai pour la publication d’une édition nouvelle; faute par l’éditeur de s’exécuter dans ce délai, il est déchu de son droit."
+  ]
+ },
+ {
+  "id": "art_406_b",
+  "title": "Code des obligations, Art. 406b",
+  "target": 3,
+  "sentences": [
+   "En cas de présentation de personnes venant de l’étranger ou s’y rendant, le mandataire est tenu de rembourser les frais de rapatriement si le voyage de retour est entrepris dans les six mois qui suivent l’arrivée.",
+   "Si la collectivité publique a supporté les frais de rapatriement, elle est subrogée aux prétentions des personnes présentées contre le mandataire.",
+   "Le mandant n’est tenu de rembourser au mandataire les frais de rapatriement que jusqu’à concurrence du montant maximum prévu par le contrat."
+  ]
+ },
+ {
+  "id": "art_407",
+  "title": "Code des obligations, Art. 407",
+  "target": 1,
+  "sentences": [
+   "Est soumise aux règles du mandat et de l’assignation, la lettre de crédit par laquelle le destinataire est chargé de remettre, avec ou sans fixation d’un maximum, à une personne déterminée les valeurs dont celle-ci fera la demande.",
+   "Si aucun maximum n’est fixé et que le crédité fasse des demandes en disproportion évidente avec la position des intéressés, le destinataire doit prévenir son correspondant et, jusqu’à ce qu’il en ait reçu des instructions, surseoir au paiement.",
+   "Le mandat conféré par une lettre de crédit n’est réputé accepté que si l’acceptation a été faite pour une somme déterminée."
+  ]
+ },
+ {
+  "id": "art_418_f",
+  "title": "Code des obligations, Art. 418f",
+  "target": 4,
+  "sentences": [
+   "Le mandant doit faire tout ce qu’il peut pour permettre à l’agent d’exercer son activité avec succès.",
+   "En particulier, il doit mettre à sa disposition les documents nécessaires.",
+   "Il est tenu de faire savoir sans délai à l’agent s’il prévoit que les affaires ne pourront ou ne devront être conclues que dans une mesure sensiblement moindre que celle qui avait été convenue ou que les circonstances permettaient d’attendre.",
+   "Sauf convention écrite prévoyant le contraire, l’agent à qui est attribué une clientèle ou un rayon déterminé en a l’exclusivité."
+  ]
+ },
+ {
+  "id": "art_418_p",
+  "title": "Code des obligations, Art. 418p",
+  "target": 1,
+  "sentences": [
+   "Le contrat d’agence fait pour une durée déterminée ou dont la durée résulte de son but prend fin à l’expiration du temps prévu, sans qu’il soit nécessaire de donner congé.",
+   "Si le contrat fait pour une durée déterminée est tacitement prolongé de part et d’autre, il est réputé renouvelé pour le même temps, mais pour une année au plus.",
+   "Lorsque la résiliation est subordonnée à un congé préalable, le contrat est réputé renouvelé si aucune des parties n’a donné congé."
+  ]
+ },
+ {
+  "id": "art_435",
+  "title": "Code des obligations, Art. 435",
+  "target": 3,
+  "sentences": [
+   "Si les marchandises n’ont pu se vendre, ou si l’ordre de vente a été révoqué par le commettant et que celui-ci tarde outre mesure à les reprendre ou à en disposer, le commissionnaire peut en poursuivre la vente aux enchères devant l’autorité compétente du lieu où elles se trouvent.",
+   "Lorsque le commettant n’est ni présent ni représenté sur la place, la vente peut être ordonnée sans qu’il ait été entendu.",
+   "Un avis officiel doit lui être préalablement adressé, à moins qu’il ne s’agisse de choses exposées à une prompte dépréciation."
+  ]
+ },
+ {
+  "id": "art_458",
+  "title": "Code des obligations, Art. 458",
+  "target": 1,
+  "sentences": [
+   "Le fondé de procuration est la personne qui a reçu du chef d’une maison de commerce d’une fabrique ou de quelque autre établissement exploité en la forme commerciale, l’autorisation expresse ou tacite de gérer ses affaires et de signer par procura en se servant de la signature de la maison.",
+   "Le chef de la maison doit pourvoir à l’inscription de la procuration au registre du commerce; il est néanmoins lié, dès avant l’inscription, par les actes de son représentant.",
+   "Lorsqu’il s’agit d’autres espèces d’établissements ou d’affaires, le fondé de procuration ne peut être constitué que par une inscription au registre du commerce."
+  ]
+ },
+ {
+  "id": "art_481",
+  "title": "Code des obligations, Art. 481",
+  "target": 2,
+  "sentences": [
+   "S’il a été convenu expressément ou tacitement que le dépositaire d’une somme d’argent serait tenu de restituer, non les mêmes espèces, mais seulement la même somme, il en a les profits et les risques.",
+   "Une convention tacite se présume, dans le sens indiqué, si la somme a été remise non scellée et non close.",
+   "Lorsque le dépôt consiste en d’autres choses fongibles ou en papiers-valeurs, le dépositaire n’a le droit d’en disposer que s’il y a été expressément autorisé par le déposant."
+  ]
+ },
+ {
+  "id": "art_483",
+  "title": "Code des obligations, Art. 483",
+  "target": 3,
+  "sentences": [
+   "L’entrepositaire est tenu d’apporter à la garde des marchandises les mêmes soins qu’un commissionnaire.",
+   "Il avise, si possible, le déposant lorsque des changements subis par la chose paraissent exiger d’autres mesures.",
+   "Il doit lui permettre de constater l’état des marchandises, et de procéder à des essais pendant le temps consacré aux affaires, ainsi que de prendre en tout temps les mesures conservatoires nécessaires."
+  ]
+ },
+ {
+  "id": "art_484",
+  "title": "Code des obligations, Art. 484",
+  "target": 3,
+  "sentences": [
+   "L’entrepositaire ne peut mélanger des choses fongibles avec d’autres de même espèce et qualité que si ce droit lui a été expressément conféré.",
+   "Tout déposant peut réclamer, sur des choses ainsi mélangées, une part proportionnelle à ses droits.",
+   "L’entrepositaire peut alors assigner la part de ce déposant sans le concours des autres."
+  ]
+ },
+ {
+  "id": "art_485",
+  "title": "Code des obligations, Art. 485",
+  "target": 3,
+  "sentences": [
+   "L’entrepositaire a droit à la taxe d’entrepôt convenue ou usuelle, ainsi qu’au remboursement de toutes les dépenses qui n’ont pas été causées par la garde même des marchandises (frais de transport, de douane, d’entretien).",
+   "Ces dépenses doivent être remboursées sans délai; la taxe d’entrepôt est payable après chaque trimestre et, dans tous les cas, lors de la reprise totale ou partielle des marchandises.",
+   "Les créances de l’entrepositaire sont garanties par un droit de rétention sur les marchandises, aussi longtemps qu’il est en possession de celles-ci ou qu’il en peut disposer au moyen du titre qui les représente."
+  ]
+ },
+ {
+  "id": "art_495",
+  "title": "Code des obligations, Art. 495",
+  "target": 1,
+  "sentences": [
+   "Le créancier ne peut exiger le paiement de la caution simple que si, après qu’elle s’est engagée, le débiteur a été déclaré en faillite ou a obtenu un sursis concordataire ou a été, de la part du créancier, qui a observé la diligence nécessaire, l’objet de poursuites ayant abouti à la délivrance d’un acte de défaut de biens définitif ou a transféré son domicile à l’étranger et ne peut plus être recherché en Suisse ou encore qu’en raison du transfert de son domicile d’un État étranger dans un autre l’exercice du droit du créancier est sensiblement entravé.",
+   "Lorsque la créance est garantie par des gages, la caution simple peut exiger que le créancier se paie d’abord sur eux, à moins que le débiteur ne soit en faillite ou n’ait obtenu un sursis concordataire.",
+   "Lorsque la caution s’est engagée seulement à rembourser au créancier le montant de sa perte, elle ne peut être recherchée que si un acte de défaut de biens définitif a été délivré contre le débiteur ou si celui-ci a transféré son domicile à l’étranger ou si en raison du transfert de son domicile d’un État étranger dans un autre l’exercice du droit du créancier est sensiblement entravé.",
+   "Lorsqu’un concordat a été conclu, la caution peut être recherchée immédiatement après son entrée en vigueur pour la partie remise de la dette.",
+   "Sont réservées les conventions contraires."
+  ]
+ },
+ {
+  "id": "art_505",
+  "title": "Code des obligations, Art. 505",
+  "target": 1,
+  "sentences": [
+   "Lorsque le débiteur est en retard de six mois pour un paiement de capital ou pour l’intérêt d’un semestre ou pour un amortissement annuel, le créancier doit aviser la caution.",
+   "Sur demande, il doit en tout temps la renseigner sur l’état de la dette.",
+   "Si le débiteur est déclaré en faillite ou demande un concordat, le créancier est tenu de produire sa créance et de faire tout ce qui peut être exigé de lui pour sauvegarder les droits.",
+   "Il doit porter la faillite et le sursis concordataire à la connaissance de la caution dès qu’il en est lui-même informé.",
+   "Si le créancier omet l’une de ces formalités, il perd ses droits contre la caution à concurrence du préjudice résultant pour elle de cette omission."
+  ]
+ },
+ {
+  "id": "art_512",
+  "title": "Code des obligations, Art. 512",
+  "target": 1,
+  "sentences": [
+   "Le cautionnement d’un officier public peut, s’il est de durée indéterminée, être dénoncé pour la fin de chaque période de nomination par avertissement donné une année à l’avance.",
+   "S’il s’agit d’un office public qui n’est pas conféré pour une période fixe, le cautionnement peut, par avertissement donné une année à l’avance, être dénoncé pour la fin de chaque période de quatre ans comptée à partir de l’entrée en fonctions.",
+   "Dans le cautionnement d’employés donné pour une durée indéterminée, la caution a le même droit de dénonciation que s’il s’agissait d’officiers publics.",
+   "Sont réservées les conventions contraires."
+  ]
+ },
+ {
+  "id": "art_527",
+  "title": "Code des obligations, Art. 527",
+  "target": 2,
+  "sentences": [
+   "Chacune des parties est autorisée à résilier unilatéralement le contrat, lorsque la continuation en est devenue intolérable en raison d’une violation des charges imposées, ou lorsque d’autres justes motifs rendent cette continuation impossible ou onéreuse à l’excès.",
+   "Si le contrat est annulé pour l’une de ces causes, la partie qui est en faute doit, outre la restitution de ce qu’elle a reçu, une indemnité équitable à celle qui n’a commis aucune faute.",
+   "Au lieu d’annuler le contrat, le juge peut, à la demande de l’une des parties ou d’office, prononcer la cessation de la vie en commun et allouer au créancier une rente viagère à titre de compensation."
+  ]
+ },
+ {
+  "id": "art_544",
+  "title": "Code des obligations, Art. 544",
+  "target": 3,
+  "sentences": [
+   "Les choses, créances et droits réels transférés ou acquis à la société appartiennent en commun aux associés dans les termes du contrat de société.",
+   "Les créanciers d’un associé ne peuvent exercer leurs droits que sur sa part de liquidation, à moins que le contrat de la société n’en dispose autrement.",
+   "Les associés sont solidairement responsables des engagements qu’ils ont assumés envers les tiers, en agissant conjointement ou par l’entremise d’un représentant; toutes conventions contraires sont réservées."
+  ]
+ },
+ {
+  "id": "art_548",
+  "title": "Code des obligations, Art. 548",
+  "target": 3,
+  "sentences": [
+   "Celui qui a fait un apport en propriété ne le reprend pas en nature dans la liquidation à laquelle les associés procèdent après la dissolution de la société.",
+   "Il a droit au prix pour lequel son apport a été accepté.",
+   "Si ce prix n’a pas été déterminé, la restitution se fait d’après la valeur de la chose au moment de l’apport."
+  ]
+ },
+ {
+  "id": "art_558",
+  "title": "Code des obligations, Art. 558",
+  "target": 1,
+  "sentences": [
+   "À la fin de l’exercice, les bénéfices ou les pertes ainsi que la part de chaque associé sont déterminés sur la base des comptes annuels.",
+   "L’intérêt d’une part de l’actif social peut être bonifié à l’associé, dans les conditions fixées par le contrat, même si elle a été diminuée par des pertes subies au cours de l’exercice.",
+   "Si le contrat n’en dispose pas autrement, l’intérêt est de 4 %.",
+   "Lors du calcul des bénéfices et des pertes, les honoraires convenus pour le travail d’un associé sont assimilés à une dette de la société."
+  ]
+ },
+ {
+  "id": "art_559",
+  "title": "Code des obligations, Art. 559",
+  "target": 2,
+  "sentences": [
+   "Chaque associé a le droit de retirer de la caisse sociale les bénéfices, intérêts et honoraires afférents à l’exercice écoulé.",
+   "Si le contrat le prévoit, les intérêts et honoraires peuvent être perçus au cours de l’exercice; les bénéfices ne sont perçus qu’après l’approbation du rapport de gestion.",
+   "Les bénéfices, intérêts et honoraires que l’associé n’a pas perçus sont ajoutés à sa part de l’actif social après l’approbation du rapport de gestion, si aucun des autres associés ne s’y oppose."
+  ]
+ },
+ {
+  "id": "art_573",
+  "title": "Code des obligations, Art. 573",
+  "target": 3,
+  "sentences": [
+   "Le débiteur de la société ne peut compenser une créance de celle-ci avec ce que lui doit personnellement un associé.",
+   "De même, un associé ne peut opposer à son créancier la compensation avec ce que ce dernier doit à la société.",
+   "Toutefois, lorsqu’un créancier de la société est en même temps débiteur personnel d’un associé, la compensation est opposable aussi bien à l’un qu’à l’autre dès l’instant où l’associé peut être recherché personnellement pour une dette de la société."
+  ]
+ },
+ {
+  "id": "art_585",
+  "title": "Code des obligations, Art. 585",
+  "target": 1,
+  "sentences": [
+   "Les liquidateurs ont pour mission de terminer les affaires courantes, d’exécuter les engagements, de faire rentrer les créances de la société dissoute et de réaliser l’actif social dans la mesure exigée pour la répartition.",
+   "Ils représentent la société pour les actes juridiques impliqués par la liquidation; ils peuvent plaider, transiger, compromettre et même, en tant que de besoin, entreprendre de nouvelles opérations.",
+   "Lorsqu’un associé s’oppose à la décision des liquidateurs d’opérer ou de refuser une vente en bloc ou au mode adopté pour l’aliénation d’immeubles, le tribunal statue à sa requête.",
+   "La société répond du dommage résultant d’actes illicites qu’un liquidateur commet dans la gestion des affaires sociales."
+  ]
+ },
+ {
+  "id": "art_643",
+  "title": "Code des obligations, Art. 643",
+  "target": 5,
+  "sentences": [
+   "La société n’acquiert la personnalité que par son inscription sur le registre du commerce.",
+   "La personnalité est acquise de par l’inscription, même si les conditions de celle-ci n’étaient pas remplies.",
+   "Toutefois, lorsque les intérêts de créanciers ou d’actionnaires sont gravement menacés ou compromis par le fait que des dispositions légales ou statutaires ont été violées lors de la fondation, le tribunal peut, à la requête d’un de ces créanciers ou actionnaires, prononcer la dissolution de la société.",
+   "…",
+   "L’action s’éteint si elle n’est pas introduite au plus tard trois mois dès la publication dans la Feuille officielle suisse du commerce."
+  ]
+ },
+ {
+  "id": "art_652",
+  "title": "Code des obligations, Art. 652",
+  "target": 1,
+  "sentences": [
+   "Les actions sont souscrites dans un document particulier (bulletin de souscription) selon les règles en vigueur pour la fondation.",
+   "Le bulletin de souscription doit se référer à la décision d’augmentation du capital-actions prise par l’assemblée générale et à la décision correspondante du conseil d’administration.",
+   "Si un prospectus est exigé par la loi, le bulletin de souscription s’y réfère également.",
+   "…"
+  ]
+ },
+ {
+  "id": "art_653_k",
+  "title": "Code des obligations, Art. 653k",
+  "target": 2,
+  "sentences": [
+   "Lorsqu’il est prévu de réduire le capital-actions, le conseil d’administration informe les créanciers qu’ils peuvent exiger des sûretés s’ils produisent leurs créances.",
+   "L’appel est publié dans la Feuille officielle suisse du commerce.",
+   "Les créances sont produites par écrit, en précisant leur montant et leur motif juridique.",
+   "La société garantit les créances à concurrence de la diminution de la couverture résultant de la réduction du capital lorsque les créanciers l’exigent dans les 30 jours qui suivent la parution dans la Feuille officielle suisse du commerce.",
+   "L’obligation de fournir des sûretés s’éteint si la société exécute la créance ou prouve que la réduction du capital ne compromet pas l’exécution de la créance.",
+   "S’il existe une attestation de vérification, l’exécution de la créance est réputée ne pas être compromise."
+  ]
+ },
+ {
+  "id": "art_653_m",
+  "title": "Code des obligations, Art. 653m",
+  "target": 1,
+  "sentences": [
+   "Un expert-réviseur agréé atteste par écrit, en se fondant sur les comptes et sur l’issue de l’appel aux créanciers, que les créances restent entièrement couvertes malgré la réduction du capital.",
+   "Si l’attestation de vérification est déjà disponible lorsque l’assemblée générale statue sur la réduction du capital-actions, le conseil d’administration informe du résultat.",
+   "L’expert-réviseur agréé doit alors être présent à l’assemblée générale, à moins que cette dernière ne décide à l’unanimité de se passer de sa présence."
+  ]
+ },
+ {
+  "id": "art_653_q",
+  "title": "Code des obligations, Art. 653q",
+  "target": 1,
+  "sentences": [
+   "Lorsque le capital-actions est réduit et simultanément augmenté à nouveau à concurrence d’un montant au moins équivalent et que les apports effectués ne sont pas réduits, les dispositions régissant la réduction du capital qui concernent la garantie des créances, les comptes intermédiaires, l’attestation de vérification et les constatations du conseil d’administration ne s’appliquent pas.",
+   "Les dispositions régissant l’augmentation ordinaire du capital s’appliquent par analogie.",
+   "Le conseil d’administration n’est pas tenu de modifier les statuts lorsque le nombre et la valeur nominale des actions ainsi que le montant des apports effectués restent inchangés."
+  ]
+ },
+ {
+  "id": "art_657",
+  "title": "Code des obligations, Art. 657",
+  "target": 5,
+  "sentences": [
+   "Les statuts peuvent prévoir l’attribution de bons de jouissance à des personnes liées à la société par des mises de fonds antérieures, à des actionnaires, des créanciers, des travailleurs ou à des personnes liées à la société à un titre analogue.",
+   "Ils doivent indiquer le nombre des bons de jouissance émis et le contenu des droits qui leur sont attachés.",
+   "Les bons de jouissance ne peuvent conférer qu’un droit à une part du bénéfice résultant du bilan ou du produit de liquidation ou qu’un droit préférentiel à la souscription d’actions nouvelles.",
+   "Le bon de jouissance ne peut avoir de valeur nominale; il ne peut être désigné comme bon de participation ni être émis contre un apport qui soit porté à l’actif du bilan.",
+   "Les porteurs de bons de jouissance constituent de plein droit une communauté à laquelle les dispositions sur la communauté des créanciers dans les emprunts par obligations sont applicables par analogie.",
+   "Toutefois, la décision de renoncer à certains droits ou à tous les droits découlant des bons de jouissance n’est obligatoire pour tous les porteurs que si elle est prise à la majorité des titulaires de tous les bons en circulation.",
+   "Des bons de jouissance ne peuvent être créés en faveur des fondateurs de la société que si les statuts initiaux le prévoient."
+  ]
+ },
+ {
+  "id": "art_659_a",
+  "title": "Code des obligations, Art. 659a",
+  "target": 1,
+  "sentences": [
+   "Si la société acquiert ses propres actions, le droit de vote lié à ces actions et les droits qui lui sont attachés sont suspendus.",
+   "Le droit de vote et les autres droits attachés aux actions sont également suspendus lorsque la société aliène ses propres actions et conclut un contrat sur la reprise ou la restitution desdites actions.",
+   "Les dispositions sur la participation sans droit à l’assemblée générale (art. 691) s’appliquent lorsque le droit de vote est exercé bien qu’il soit suspendu.",
+   "Dans le bilan, la société fait figurer un montant correspondant à la valeur d’acquisition des propres actions en diminution des capitaux propres (art. 959a, al. 2, ch. 3, let. e)."
+  ]
+ },
+ {
+  "id": "art_676",
+  "title": "Code des obligations, Art. 676",
+  "target": 3,
+  "sentences": [
+   "Un intérêt d’un montant déterminé, qui est porté au débit du compte d’installation, peut être prévu en faveur des actionnaires pour la période des travaux de préparation et de construction de l’entreprise; il cessera d’être payé dès l’exploitation normale de celle-ci.",
+   "Les statuts indiqueront, dans ces limites, le moment à partir duquel le paiement des intérêts cessera.",
+   "Lorsque la société décide, pour étendre le cercle de ses opérations, d’émettre de nouvelles actions, elle peut attribuer à celles-ci un intérêt déterminé, qui est mis à la charge du compte d’installation; cet intérêt n’est consenti que jusqu’à une date exactement fixée et qui ne pourra être postérieure à la mise en exploitation des installations nouvelles."
+  ]
+ },
+ {
+  "id": "art_678_a",
+  "title": "Code des obligations, Art. 678a",
+  "target": 3,
+  "sentences": [
+   "Le droit à la restitution se prescrit par trois ans à compter du jour où la société ou l’actionnaire en a eu connaissance et, dans tous les cas, par dix ans à compter de la naissance de ce droit.",
+   "Ce délai est suspendu pendant la procédure visant l’institution d’un examen spécial et son exécution.",
+   "Si le fait qui donne lieu à la prétention résulte d’un acte punissable de la personne tenue à restitution, l’action se prescrit au plus tôt à l’échéance du délai de prescription de l’action pénale.",
+   "Si la prescription de l’action pénale ne court plus parce qu’un jugement de première instance a été rendu, l’action civile se prescrit au plus tôt par trois ans à compter de la notification du jugement."
+  ]
+ },
+ {
+  "id": "art_681",
+  "title": "Code des obligations, Art. 681",
+  "target": 2,
+  "sentences": [
+   "Les actionnaires qui ne libèrent pas leurs actions en temps utile doivent des intérêts moratoires.",
+   "Le conseil d’administration peut déclarer en outre qu’ils sont déchus des droits résultant de leur souscription et que leurs versements sont acquis à la société, et émettre des actions nouvelles en lieu et place de celles qui ont été ainsi annulées.",
+   "Si les titres déjà émis ne sont pas restitués, l’annulation sera publiée dans la Feuille officielle suisse du commerce et, au surplus, en la forme prévue par les statuts.",
+   "Les statuts peuvent aussi frapper d’une peine conventionnelle les actionnaires en demeure."
+  ]
+ },
+ {
+  "id": "art_685_c",
+  "title": "Code des obligations, Art. 685c",
+  "target": 2,
+  "sentences": [
+   "Tant que l’approbation nécessaire au transfert des actions n’est pas donnée, la propriété des actions et tous les droits en découlant restent à l’aliénateur.",
+   "En cas d’acquisition d’actions par succession, partage successoral, en vertu du régime matrimonial ou dans une procédure d’exécution forcée, la propriété du titre et les droits patrimoniaux passent immédiatement à l’acquéreur, les droits sociaux, seulement au moment de l’approbation par la société.",
+   "L’approbation est réputée accordée si la société ne la refuse pas dans les trois mois qui suivent la réception de la requête ou rejette celle-ci à tort."
+  ]
+ },
+ {
+  "id": "art_687",
+  "title": "Code des obligations, Art. 687",
+  "target": 4,
+  "sentences": [
+   "L’acquéreur d’une action nominative qui n’est pas intégralement libéré répond des versements à l’égard de la société dès qu’il est inscrit sur le registre des actions.",
+   "Lorsque le souscripteur aliène son action, il peut être recherché pour le montant non versé si la société est déclarée en faillite dans les deux ans qui suivent son inscription sur le registre du commerce et si l’ayant cause a été déclaré déchu de ses droits d’actionnaire.",
+   "L’aliénateur qui n’est pas souscripteur est, dès l’inscription de l’acquéreur sur le registre des actions, délié de l’obligation de faire des versements.",
+   "Tant que des actions nominatives ne sont pas libérées à concurrence de leur valeur nominale, le montant versé doit être indiqué sur le titre."
+  ]
+ },
+ {
+  "id": "art_688",
+  "title": "Code des obligations, Art. 688",
+  "target": 6,
+  "sentences": [
+   "Il ne peut être établi de certificats intérimaires au porteur que pour les actions au porteur libérées à concurrence de leur valeur nominale.",
+   "Les certificats établis avant la libération sont nuls.",
+   "Demeure réservée l’action en dommages-intérêts.",
+   "S’il est établi des certificats intérimaires nominatifs pour des actions au porteur, ils ne peuvent être transférés qu’en la forme prévue pour la cession de créances; toutefois, le transfert n’a effet envers la société que s’il lui a été communiqué.",
+   "Pour les actions nominatives, les certificats intérimaires doivent être nominatifs.",
+   "Le transfert est régi par les dispositions applicables à ces actions."
+  ]
+ },
+ {
+  "id": "art_689_b",
+  "title": "Code des obligations, Art. 689b",
+  "target": 8,
+  "sentences": [
+   "L’actionnaire peut exercer ses droits sociaux, en particulier son droit de vote, par l’intermédiaire d’un représentant de son choix.",
+   "La représentation par un membre d’un organe de la société et la représentation par un dépositaire sont interdites dans le cas de sociétés dont les actions sont cotées en bourse.",
+   "Si la société prévoit l’institution d’un représentant indépendant ou d’une représentation par un membre d’un organe de la société, le représentant est tenu d’exercer les droits de vote conformément aux instructions.",
+   "Lorsqu’il n’a pas reçu d’instructions, il s’abstient.",
+   "Le conseil d’administration établit les formulaires qui doivent être utilisés pour l’attribution des pouvoirs et instructions.",
+   "L’indépendance du représentant indépendant ne doit être restreinte ni dans les faits, ni en apparence.",
+   "Les dispositions concernant l’indépendance de l’organe de révision lors du contrôle ordinaire (art. 728, al. 2 à 6) sont applicables par analogie.",
+   "Le représentant indépendant peut être une personne physique ou morale ou une société de personnes."
+  ]
+ },
+ {
+  "id": "art_697",
+  "title": "Code des obligations, Art. 697",
+  "target": 1,
+  "sentences": [
+   "Lors de l’assemblée générale, tout actionnaire peut demander des renseignements au conseil d’administration sur les affaires de la société et à l’organe de révision sur l’exécution et le résultat de sa vérification.",
+   "Dans les sociétés dont les actions ne sont pas cotées en bourse, des actionnaires représentant ensemble au moins 10 % du capital-actions ou des voix peuvent demander par écrit des renseignements au conseil d’administration sur les affaires de la société.",
+   "Le conseil d’administration fournit les renseignements dans un délai de quatre mois.",
+   "Les réponses du conseil d’administration sont mises à la disposition des actionnaires pour consultation au plus tard lors de l’assemblée générale suivante.",
+   "Les renseignements doivent être fournis dans la mesure où ils sont nécessaires à l’exercice des droits de l’actionnaire et ne compromettent pas le secret des affaires ni d’autres intérêts sociaux dignes de protection.",
+   "Tout refus de fournir les renseignements demandés doit être motivé par écrit."
+  ]
+ },
+ {
+  "id": "art_697_f",
+  "title": "Code des obligations, Art. 697f",
+  "target": 1,
+  "sentences": [
+   "L’examen spécial doit être effectué dans un délai utile sans perturber inutilement la marche des affaires.",
+   "Les fondateurs, les organes, les mandataires, les travailleurs, les commissaires et les liquidateurs sont tenus de renseigner les experts sur tous les faits importants.",
+   "En cas de litige, le tribunal tranche.",
+   "Les experts entendent la société sur les résultats de l’examen spécial.",
+   "Ils sont tenus à la confidentialité."
+  ]
+ },
+ {
+  "id": "art_697_g",
+  "title": "Code des obligations, Art. 697g",
+  "target": 4,
+  "sentences": [
+   "Les experts rendent compte par écrit du résultat de leur examen de manière détaillée.",
+   "Lorsque l’examen spécial a été ordonné par un tribunal, les experts soumettent leur rapport au tribunal.",
+   "Le tribunal transmet le rapport à la société et, à la demande de celle-ci, décide si certaines parties du rapport portent atteinte au secret des affaires ou à d’autres intérêts sociaux dignes de protection, et si ces passages doivent de ce fait être soustraits à la consultation des requérants.",
+   "Il donne l’occasion au conseil d’administration et aux requérants de prendre position sur le rapport épuré et de poser des questions supplémentaires."
+  ]
+ },
+ {
+  "id": "art_697_n",
+  "title": "Code des obligations, Art. 697n",
+  "target": 2,
+  "sentences": [
+   "Les statuts peuvent prévoir que les différends relevant du droit des sociétés sont tranchés par un tribunal arbitral sis en Suisse.",
+   "Sauf disposition contraire des statuts, la société, ses organes, les membres des organes et les actionnaires sont liés par la clause d’arbitrage.",
+   "La procédure arbitrale est régie par la 3e partie du code de procédure civile; le chapitre 12 de la loi fédérale du 18 décembre 1987 sur le droit international privé n’est pas applicable.",
+   "Les statuts peuvent régler les modalités, notamment par le biais d’un renvoi à un règlement d’arbitrage.",
+   "Ils veillent à ce que les personnes qui peuvent être directement concernées par les effets juridiques de la sentence arbitrale soient informées de l’introduction et de la conclusion de la procédure et puissent participer à la constitution du tribunal arbitral et à la procédure en tant qu’intervenants."
+  ]
+ },
+ {
+  "id": "art_701_a",
+  "title": "Code des obligations, Art. 701a",
+  "target": 4,
+  "sentences": [
+   "Le conseil d’administration décide du lieu où se tient l’assemblée générale.",
+   "La détermination du lieu de réunion ne doit, pour aucun actionnaire, compliquer l’exercice de ses droits liés à l’assemblée générale de manière non fondée.",
+   "L’assemblée générale peut se tenir simultanément en plusieurs lieux.",
+   "En pareil cas, les interventions sont retransmises en direct par des moyens audiovisuels sur tous les sites de réunion."
+  ]
+ },
+ {
+  "id": "art_706_a",
+  "title": "Code des obligations, Art. 706a",
+  "target": 1,
+  "sentences": [
+   "L’action s’éteint si elle n’est pas exercée au plus tard dans les deux mois qui suivent l’assemblée générale.",
+   "Si l’action est intentée par le conseil d’administration, le tribunal désigne un représentant de la société.",
+   "…"
+  ]
+ },
+ {
+  "id": "art_712",
+  "title": "Code des obligations, Art. 712",
+  "target": 3,
+  "sentences": [
+   "L’assemblée générale des sociétés dont les actions sont cotées en bourse élit un président parmi les membres du conseil d’administration.",
+   "Le mandat du président s’achève au plus tard à la fin de l’assemblée générale ordinaire suivante.",
+   "Lorsque les actions de la société ne sont pas cotées en bourse, le conseil d’administration élit un président parmi ses membres.",
+   "Les statuts peuvent prévoir que le président est élu par l’assemblée générale.",
+   "La réélection est possible.",
+   "Lorsque la fonction de président est vacante, le conseil d’administration désigne un nouveau président pour la durée du mandat restante.",
+   "Les statuts peuvent prévoir d’autres dispositions afin de remédier à cette carence dans l’organisation."
+  ]
+ },
+ {
+  "id": "art_715_a",
+  "title": "Code des obligations, Art. 715a",
+  "target": 1,
+  "sentences": [
+   "Chaque membre du conseil d’administration a le droit d’obtenir des renseignements sur toutes les affaires de la société.",
+   "Pendant les séances, chaque membre du conseil d’administration peut exiger des renseignements des autres membres ainsi que des personnes chargées de la gestion.",
+   "En dehors des séances, chaque membre du conseil d’administration peut exiger des personnes chargées de la gestion des renseignements sur la marche de l’entreprise et, avec l’autorisation du président, sur des affaires déterminées.",
+   "Dans la mesure où cela est nécessaire à l’accomplissement de ses tâches, chaque membre du conseil d’administration peut demander au président la production des livres ou des dossiers.",
+   "Si le président rejette une demande de renseignement, d’audition ou de consultation, le conseil d’administration tranche.",
+   "Les réglementations ou décisions du conseil d’administration, qui élargissent le droit aux renseignements et à la consultation des documents des membres du conseil d’administration, sont réservées."
+  ]
+ },
+ {
+  "id": "art_716_b",
+  "title": "Code des obligations, Art. 716b",
+  "target": 1,
+  "sentences": [
+   "Si les statuts n’en disposent pas autrement, le conseil d’administration peut déléguer tout ou partie de la gestion à un ou plusieurs de ses membres ou à des tiers (direction) sur la base d’un règlement d’organisation.",
+   "Pour les sociétés cotées en bourse, la gestion peut être déléguée à un ou plusieurs membres du conseil d’administration ou à d’autres personnes physiques.",
+   "La gestion de fortune peut également être déléguée à une personne morale.",
+   "Le règlement d’organisation fixe les modalités de la gestion, détermine les postes nécessaires, en définit les attributions et règle en particulier l’obligation de faire rapport.",
+   "À la requête d’actionnaires ou de créanciers de la société qui rendent vraisemblable l’existence d’un intérêt digne de protection, le conseil d’administration les informe par écrit ou par voie électronique sur l’organisation de la gestion.",
+   "Lorsque la gestion n’a pas été déléguée, elle est exercée conjointement par tous les membres du conseil d’administration."
+  ]
+ },
+ {
+  "id": "art_727_b",
+  "title": "Code des obligations, Art. 727b",
+  "target": 2,
+  "sentences": [
+   "Les sociétés ouvertes au public désignent comme organe de révision une entreprise de révision soumise à la surveillance de l’État conformément à la loi du 16 décembre 2005 sur la surveillance de la révision.",
+   "Elles doivent également charger une entreprise de révision soumise à la surveillance de l’État de réaliser les contrôles qui, selon la loi, doivent être effectués par un réviseur agréé ou par un expert-réviseur agréé.",
+   "Les autres sociétés tenues à un contrôle ordinaire désignent comme organe de révision un expert-réviseur agréé au sens de la loi du 16 décembre 2005 sur la surveillance de la révision.",
+   "Elles doivent également charger un expert-réviseur agréé de réaliser les contrôles qui, selon la loi, doivent être effectués par un réviseur agréé."
+  ]
+ },
+ {
+  "id": "art_731",
+  "title": "Code des obligations, Art. 731",
+  "target": 3,
+  "sentences": [
+   "Pour les sociétés ayant l’obligation de faire contrôler leurs comptes annuels et, le cas échéant, leurs comptes consolidés par un organe de révision, le rapport de révision doit être disponible avant que l’assemblée générale approuve les comptes annuels et les comptes consolidés et se prononce sur l’emploi du bénéfice.",
+   "En cas de contrôle ordinaire, l’organe de révision doit être présent à l’assemblée générale.",
+   "Celle-ci peut renoncer à la présence de l’organe de révision par une décision prise à l’unanimité.",
+   "Si le rapport de révision n’a pas été présenté, les décisions d’approbation des comptes annuels et des comptes consolidés ainsi que la décision concernant l’emploi du bénéfice sont nulles.",
+   "Si les dispositions concernant la présence de l’organe de révision ne sont pas respectées, ces décisions sont annulables."
+  ]
+ },
+ {
+  "id": "art_759",
+  "title": "Code des obligations, Art. 759",
+  "target": 3,
+  "sentences": [
+   "Si plusieurs personnes répondent d’un même dommage, chacune d’elles est solidairement responsable dans la mesure où le dommage peut lui être imputé personnellement en raison de sa faute et au vu des circonstances.",
+   "Le demandeur peut actionner plusieurs responsables pour la totalité du dommage et demander au tribunal de fixer au cours de la même procédure les dommages-intérêts dus par chacun des défendeurs.",
+   "Le tribunal règle le recours entre plusieurs responsables en tenant compte de toutes les circonstances."
+  ]
+ },
+ {
+  "id": "art_782",
+  "title": "Code des obligations, Art. 782",
+  "target": 1,
+  "sentences": [
+   "L’assemblée des associés peut décider de réduire le capital social.",
+   "Le capital social ne peut être réduit à un montant inférieur à 20 000 francs que s’il est augmenté simultanément au moins à concurrence de ce montant.",
+   "Le capital social ne peut être réduit dans le but de supprimer un excédent passif constaté au bilan et résultant de pertes que si les associés se sont entièrement acquittés de leur obligation statutaire d’effectuer des versements supplémentaires.",
+   "Pour le surplus, les dispositions du droit de la société anonyme concernant la réduction du capital-actions sont applicables par analogie."
+  ]
+ },
+ {
+  "id": "art_788",
+  "title": "Code des obligations, Art. 788",
+  "target": 4,
+  "sentences": [
+   "Lorsque des parts sociales sont acquises par succession, par partage successoral, en vertu du régime matrimonial ou dans une procédure d’exécution forcée, l’ensemble des droits et obligations qui y sont attachés passent à l’acquéreur sans l’approbation de l’assemblée des associés.",
+   "Pour pouvoir exercer son droit de vote et les droits qui y sont attachés, l’acquéreur doit toutefois être reconnu en tant qu’associé avec droit de vote par l’assemblée des associés.",
+   "L’assemblée des associés ne peut lui refuser la reconnaissance que si la société lui propose de lui reprendre ses parts sociales à leur valeur réelle au moment de la requête.",
+   "L’offre peut être faite pour le propre compte de la société, pour le compte d’autres associés ou pour celui de tiers.",
+   "Si l’acquéreur ne rejette pas l’offre de reprise de la société dans le délai d’un mois après qu’il a eu connaissance de la valeur réelle, l’offre est réputée acceptée.",
+   "La reconnaissance est réputée accordée si l’assemblée des associés ne la refuse pas dans les six mois suivant le dépôt de la demande.",
+   "Les statuts peuvent renoncer à l’exigence de la reconnaissance."
+  ]
+ },
+ {
+  "id": "art_789_b",
+  "title": "Code des obligations, Art. 789b",
+  "target": 1,
+  "sentences": [
+   "Les statuts peuvent prévoir que la constitution d’un droit de gage sur une part sociale requiert l’approbation de l’assemblée des associés.",
+   "Celle-ci ne peut refuser son approbation que pour de justes motifs.",
+   "Lorsque les statuts excluent la cession de parts sociales, la constitution d’un droit de gage sur une part sociale est également exclue."
+  ]
+ },
+ {
+  "id": "art_802",
+  "title": "Code des obligations, Art. 802",
+  "target": 1,
+  "sentences": [
+   "Chaque associé peut exiger des gérants des renseignements sur toutes les affaires de la société.",
+   "Lorsqu’une société n’a pas d’organe de révision, chaque associé peut consulter les livres et les dossiers sans restrictions.",
+   "Lorsqu’elle a un organe de révision, le droit de consulter les livres et les dossiers n’est accordé que dans la mesure où un intérêt légitime est rendu vraisemblable.",
+   "S’il existe un risque que l’associé utilise les informations obtenues pour des buts étrangers à la société et au préjudice de cette dernière, les gérants peuvent lui refuser le renseignement ou la consultation dans la mesure nécessaire; sur requête de l’associé, l’assemblée des associés décide.",
+   "Si les renseignements ou la consultation ont été refusés indûment, l’associé peut demander au tribunal d’ordonner à la société de fournir les renseignements ou d’accorder le droit de consultation."
+  ]
+ },
+ {
+  "id": "art_837",
+  "title": "Code des obligations, Art. 837",
+  "target": 2,
+  "sentences": [
+   "La société coopérative tient une liste des associés où sont mentionnés soit le prénom et le nom, soit la raison sociale ainsi que l’adresse de chaque associé.",
+   "Elle tient cette liste de manière à ce qu’il soit possible d’y accéder en tout temps en Suisse.",
+   "Les pièces justificatives de l’inscription doivent être conservées pendant dix ans après la radiation de l’associé concerné de la liste."
+  ]
+ },
+ {
+  "id": "art_847",
+  "title": "Code des obligations, Art. 847",
+  "target": 2,
+  "sentences": [
+   "La qualité d’associé s’éteint par le décès.",
+   "Les statuts peuvent disposer toutefois que les héritiers sont de plein droit membres de la société.",
+   "Ils peuvent prescrire aussi que les héritiers ou l’un d’eux devront, sur demande écrite, être reconnus membres de la société à la place du défunt.",
+   "La communauté des héritiers désigne un représentant de ses intérêts dans la société."
+  ]
+ },
+ {
+  "id": "art_853",
+  "title": "Code des obligations, Art. 853",
+  "target": 2,
+  "sentences": [
+   "Lorsque les parts sociales sont constatées par des titres, toute personne qui entre dans la société doit en acquérir un au moins.",
+   "Les statuts peuvent permettre l’acquisition de plusieurs de ces titres dans les limites d’un maximum.",
+   "Les titres constatant les parts sociales sont créés au nom de l’associé.",
+   "Toutefois, ils n’ont pas le caractère de papiers-valeurs et ne constituent que des preuves."
+  ]
+ },
+ {
+  "id": "art_860",
+  "title": "Code des obligations, Art. 860",
+  "target": 2,
+  "sentences": [
+   "Lorsque le bénéfice de l’exercice est employé à une autre destination qu’à l’augmentation de la fortune sociale, un vingtième au moins doit être affecté annuellement à la constitution d’une réserve.",
+   "Cette affectation doit se poursuivre pendant vingt ans au moins et, en outre, s’il existe des titres constatant les parts sociales, jusqu’à ce que la réserve atteigne un cinquième du capital social.",
+   "Les statuts peuvent prescrire une dotation plus large de la réserve.",
+   "Lorsque les réserves ne dépassent pas la moitié de la fortune sociale restante ou, s’il existe des titres constatant les parts sociales, la moitié du capital social, elles ne peuvent être affectées qu’à couvrir des pertes ou à des mesures tendant à permettre que le but social soit atteint en temps de crise.",
+   "…"
+  ]
+ },
+ {
+  "id": "art_863",
+  "title": "Code des obligations, Art. 863",
+  "target": 2,
+  "sentences": [
+   "Les versements à faire au fonds de réserve ou à d’autres fonds en application de la loi et des statuts sont prélevés d’abord sur le bénéfice de l’exercice à distribuer.",
+   "L’assemblée générale peut de même constituer d’autres réserves qui ne sont prévues ni par la loi, ni par les statuts, ou qui excédent les exigences de la loi et des statuts, dans la mesure nécessaire pour assurer d’une manière durable la prospérité de l’entreprise.",
+   "D’autres sommes peuvent être prélevées de la même manière sur le bénéfice de l’exercice pour créer et soutenir des institutions de prévoyance au profit d’employés, d’ouvriers et d’associés, ou telles autres institutions analogues, même si les statuts ne le prévoient pas; ces prélèvements sont soumis aux dispositions qui régissent les fonds statutaires de prévoyance ."
+  ]
+ },
+ {
+  "id": "art_886",
+  "title": "Code des obligations, Art. 886",
+  "target": 2,
+  "sentences": [
+   "Le droit de vote peut être exercé en assemblée générale par l’intermédiaire d’un autre associé, mais aucun membre ne peut représenter plus d’un associé.",
+   "Les sociétés de plus de mille membres peuvent disposer, dans leurs statuts, qu’un associé a le droit de représenter jusqu’à neuf membres.",
+   "Les statuts peuvent permettre à un associé de se faire représenter par un membre de sa famille ayant l’exercice des droits civils."
+  ]
+ },
+ {
+  "id": "art_892",
+  "title": "Code des obligations, Art. 892",
+  "target": 3,
+  "sentences": [
+   "Les sociétés de plus de trois cents membres, de même que celles où la majorité des membres est formée de sociétés coopératives, peuvent disposer, dans leurs statuts, que les attributions de l’assemblée générale sont exercées, en tout ou en partie, par une assemblée de délégués.",
+   "Les statuts règlent la composition, le mode d’élection et la convocation de l’assemblée des délégués.",
+   "Sauf disposition contraire des statuts, chaque délégué dispose d’une voix.",
+   "Pour le surplus, l’assemblée des délégués est soumise aux dispositions de la loi qui régissent l’assemblée générale."
+  ]
+ },
+ {
+  "id": "art_915",
+  "title": "Code des obligations, Art. 915",
+  "target": 3,
+  "sentences": [
+   "Lorsque les biens d’une société coopérative sont repris par la Confédération, par un canton ou, sous la garantie du canton, par un district ou une commune, la liquidation peut être conventionnellement exclue si l’assemblée générale y consent.",
+   "L’assemblée générale se prononce suivant les règles applicables à la dissolution, et sa décision est inscrite sur le registre du commerce.",
+   "Dès cette inscription, le transfert de l’actif et du passif est accompli, et la raison sociale de la société doit être radiée."
+  ]
+ },
+ {
+  "id": "art_928",
+  "title": "Code des obligations, Art. 928",
+  "target": 3,
+  "sentences": [
+   "Les offices du registre du commerce relèvent des cantons.",
+   "Ces derniers sont libres d’instituer un registre supracantonal.",
+   "La Confédération exerce la haute surveillance sur la tenue du registre du commerce."
+  ]
+ },
+ {
+  "id": "art_933",
+  "title": "Code des obligations, Art. 933",
+  "target": 2,
+  "sentences": [
+   "Toute modification de faits inscrits au registre du commerce doit elle aussi être inscrite.",
+   "Toute personne qui quitte ses fonctions peut requérir la radiation de son inscription au registre du commerce.",
+   "Les détails sont réglés dans l’ordonnance."
+  ]
+ },
+ {
+  "id": "art_950",
+  "title": "Code des obligations, Art. 950",
+  "target": 1,
+  "sentences": [
+   "Les sociétés commerciales et les sociétés coopératives peuvent, sous réserve des dispositions générales sur la formation des raisons de commerce, former librement leur raison de commerce.",
+   "Celle-ci doit en désigner la forme juridique.",
+   "Le Conseil fédéral détermine les abréviations autorisées des formes juridiques."
+  ]
+ },
+ {
+  "id": "art_958_f",
+  "title": "Code des obligations, Art. 958f",
+  "target": 5,
+  "sentences": [
+   "Les livres et les pièces comptables ainsi que le rapport de gestion et le rapport de révision sont conservés pendant dix ans.",
+   "Ce délai court à partir de la fin de l’exercice.",
+   "Un exemplaire imprimé et signé du rapport de gestion et du rapport de révision sont conservés.",
+   "Les livres et les pièces comptables peuvent être conservés sur support papier, sur support électronique ou sous toute forme équivalente, pour autant que le lien avec les transactions et les autres faits sur lesquels ils portent soit garanti et que leur lecture reste possible en toutes circonstances.",
+   "Le Conseil fédéral édicte les dispositions relatives aux livres à tenir, aux principes régissant leur tenue et leur conservation et aux supports d’information pouvant être utilisés."
+  ]
+ },
+ {
+  "id": "art_960_b",
+  "title": "Code des obligations, Art. 960b",
+  "target": 2,
+  "sentences": [
+   "Lors des évaluations subséquentes, les actifs cotés en bourse ou ayant un autre prix courant observable sur un marché actif peuvent être évalués au cours du jour ou au prix courant à la date du bilan, même si ce cours est supérieur à la valeur nominale ou au coût d’acquisition.",
+   "L’entreprise qui fait usage de ce droit évalue tous les actifs du même poste du bilan qui sont liés à un prix courant observable au cours du jour ou au prix courant à la date du bilan.",
+   "Elle indique ce choix dans l’annexe.",
+   "La valeur totale des actifs ayant un prix courant observable fait apparaître séparément la valeur des titres et celle des autres actifs.",
+   "Lorsque des actifs sont évalués au cours du jour ou au prix courant à la date du bilan, une correction de valeur peut être constituée à charge du compte de résultat afin de tenir compte de la fluctuation des cours.",
+   "Ces corrections de valeur ne sont cependant pas autorisées si elles conduisent à la comptabilisation d’une valeur inférieure au coût d’acquisition ou, s’il est plus bas, au cours boursier.",
+   "Le montant total des réserves de fluctuation doit apparaître séparément dans le bilan ou dans l’annexe."
+  ]
+ },
+ {
+  "id": "art_962_a",
+  "title": "Code des obligations, Art. 962a",
+  "target": 6,
+  "sentences": [
+   "Si les états financiers sont dressés selon une norme comptable reconnue, ils indiquent laquelle.",
+   "La norme reconnue qui a été choisie est appliquée dans son intégralité et pour l’ensemble des états financiers.",
+   "Le respect de la norme reconnue est vérifié par un expert-réviseur agréé.",
+   "Les états financiers sont soumis au contrôle ordinaire.",
+   "Les états financiers dressés selon une norme reconnue sont présentés à l’organe suprême lors de l’approbation des comptes annuels mais ne nécessitent aucune approbation.",
+   "Le Conseil fédéral désigne les normes reconnues.",
+   "Il peut fixer les conditions à remplir pour choisir une norme ou pour en changer."
+  ]
+ },
+ {
+  "id": "art_964_f",
+  "title": "Code des obligations, Art. 964f",
+  "target": 3,
+  "sentences": [
+   "Le rapport sur les paiements effectués au profit de gouvernements ne rend compte que des paiements provenant des activités de production de minerais, de pétrole ou de gaz naturel ou d’exploitation de forêts primaires.",
+   "Il comprend tous les paiements qui atteignent au moins 100 000 francs par exercice, qu’ils prennent la forme d’un versement effectué en une seule fois ou d’une série de paiements atteignant ensemble au moins 100 000 francs.",
+   "Il mentionne le montant total des paiements et le montant des paiements par types de prestation effectués au profit de chaque gouvernement et pour chaque projet spécifique.",
+   "Le rapport est établi par écrit dans une des langues nationales ou en anglais et doit être approuvé par l’organe supérieur de direction ou d’administration."
+  ]
+ },
+ {
+  "id": "art_995",
+  "title": "Code des obligations, Art. 995",
+  "target": 2,
+  "sentences": [
+   "Dans une lettre de change payable à vue ou à un certain délai de vue, il peut être stipulé par le tireur que la somme sera productive d’intérêts.",
+   "Dans toute autre lettre de change, cette stipulation est réputée non écrite.",
+   "Le taux des intérêts doit être indiqué dans la lettre; à défaut de cette indication, la clause est réputée non écrite.",
+   "Les intérêts courent à partir de la date de la lettre de change si une autre date n’est pas indiquée."
+  ]
+ },
+ {
+  "id": "art_1008",
+  "title": "Code des obligations, Art. 1008",
+  "target": 3,
+  "sentences": [
+   "Lorsque l’endossement contient la mention «valeur en recouvrement», «pour encaissement», «par procuration» ou toute autre mention impliquant un simple mandat, le porteur peut exercer tous les droits dérivant de la lettre de change, mais il ne peut endosser celle-ci qu’à titre de procuration.",
+   "Les obligés ne peuvent, dans ce cas, invoquer contre le porteur que les exceptions qui seraient opposables à l’endosseur.",
+   "Le mandat renfermé dans un endossement de procuration ne prend pas fin par le décès du mandant ou la survenance de son incapacité."
+  ]
+ },
+ {
+  "id": "art_1013",
+  "title": "Code des obligations, Art. 1013",
+  "target": 1,
+  "sentences": [
+   "Les lettres de change à un certain délai de vue doivent être présentées à l’acceptation dans le délai d’un an à partir de leur date.",
+   "Le tireur peut abréger ce dernier délai ou en stipuler un plus long.",
+   "Ces délais peuvent être abrégés par les endosseurs."
+  ]
+ },
+ {
+  "id": "art_1017",
+  "title": "Code des obligations, Art. 1017",
+  "target": 1,
+  "sentences": [
+   "Quand le tireur a indiqué dans la lettre de change un lieu de paiement autre que celui du domicile du tiré, sans désigner un tiers chez qui le paiement doit être effectué, le tiré peut l’indiquer lors de l’acceptation.",
+   "À défaut de cette indication, l’accepteur est réputé s’être obligé à payer lui-même au lieu du paiement.",
+   "Si la lettre est payable au domicile du tiré, celui-ci peut, dans l’acceptation, indiquer une adresse du même lieu où le paiement doit être effectué."
+  ]
+ },
+ {
+  "id": "art_1019",
+  "title": "Code des obligations, Art. 1019",
+  "target": 2,
+  "sentences": [
+   "Si le tiré qui a revêtu la lettre de change de son acceptation a biffé celle-ci avant la restitution de la lettre, l’acceptation est censée refusée.",
+   "Sauf preuve contraire, la radiation est réputée avoir été faite avant la restitution du titre.",
+   "Toutefois, si le tiré a fait connaître son acceptation par écrit au porteur ou à un signataire quelconque, il est tenu envers ceux-ci dans les termes de son acceptation."
+  ]
+ },
+ {
+  "id": "art_1030",
+  "title": "Code des obligations, Art. 1030",
+  "target": 4,
+  "sentences": [
+   "Le porteur d’une lettre de change ne peut être contraint d’en recevoir le paiement avant l’échéance.",
+   "Le tiré qui paie avant l’échéance le fait à ses risques et périls.",
+   "Celui qui paie à l’échéance est valablement libéré, à moins qu’il n’y ait de sa part une fraude ou une faute lourde.",
+   "Il est obligé de vérifier la régularité de la suite des endossements mais non la signature des endosseurs."
+  ]
+ },
+ {
+  "id": "art_1037",
+  "title": "Code des obligations, Art. 1037",
+  "target": 1,
+  "sentences": [
+   "Le protêt est dressé par acte séparé et rattaché à la lettre de change.",
+   "Si le protêt est dressé sur présentation de plusieurs exemplaires de la même lettre de change ou de l’original et d’une copie de la lettre, il suffit de le rattacher à l’un des exemplaires ou au titre original.",
+   "Mention de cette opération est faite sur les autres exemplaires ou sur la copie."
+  ]
+ },
+ {
+  "id": "art_1043",
+  "title": "Code des obligations, Art. 1043",
+  "target": 1,
+  "sentences": [
+   "Le tireur, un endosseur ou un avaliseur peut, par la clause «retour sans frais», «sans protêt», ou toute autre clause équivalente, inscrite sur le titre et signée, dispenser le porteur de faire dresser, pour exercer ses recours, un protêt faute d’acceptation ou faute de paiement.",
+   "Cette clause ne dispense pas le porteur de la présentation de la lettre de change dans les délais prescrits ni des avis à donner.",
+   "La preuve de l’inobservation des délais incombe à celui qui s’en prévaut contre le porteur.",
+   "Si la clause est inscrite par le tireur, elle produit ses effets à l’égard de tous les signataires; si elle est inscrite par un endosseur ou un avaliseur, elle produit ses effets seulement à l’égard de celui-ci.",
+   "Si malgré la clause inscrite par le tireur, le porteur fait dresser le protêt, les frais en restent à sa charge.",
+   "Quand la clause émane d’un endosseur ou d’un avaliseur, les frais du protêt, s’il en est dressé un, peuvent être recouvrés contre tous les signataires."
+  ]
+ },
+ {
+  "id": "art_1055",
+  "title": "Code des obligations, Art. 1055",
+  "target": 3,
+  "sentences": [
+   "L’acceptation par intervention peut avoir lieu dans tous les cas où des recours sont ouverts, avant l’échéance, au porteur d’une lettre de change acceptable.",
+   "Lorsqu’il a été indiqué sur la lettre de change une personne pour l’accepter ou la payer au besoin au lieu du paiement, le porteur ne peut exercer avant l’échéance ses droits de recours contre celui qui a apposé l’indication et contre les signataires subséquents, à moins qu’il n’ait présenté la lettre de change à la personne désignée et que, celle-ci ayant refusé l’acceptation, ce refus n’ait été constaté par un protêt.",
+   "Dans les autres cas d’intervention, le porteur peut refuser l’acceptation par intervention.",
+   "Toutefois s’il l’admet, il perd les recours qui lui appartiennent avant l’échéance contre celui pour qui l’acceptation a été donnée et contre les signataires subséquents."
+  ]
+ },
+ {
+  "id": "art_1058",
+  "title": "Code des obligations, Art. 1058",
+  "target": 2,
+  "sentences": [
+   "Le paiement par intervention peut avoir lieu dans tous les cas où, soit à l’échéance, soit avant l’échéance, des recours sont ouverts au porteur.",
+   "Le paiement doit comprendre toute la somme qu’aurait à acquitter celui pour lequel il a lieu.",
+   "Il doit être fait au plus tard le lendemain du dernier jour admis pour la confection du protêt faute de paiement."
+  ]
+ },
+ {
+  "id": "art_1067",
+  "title": "Code des obligations, Art. 1067",
+  "target": 1,
+  "sentences": [
+   "La copie doit désigner le détenteur du titre original.",
+   "Celui-ci est tenu de remettre ledit titre au porteur légitime de la copie.",
+   "S’il s’y refuse, le porteur ne peut exercer de recours contre les personnes qui ont endossé ou avalisé la copie qu’après avoir fait constater par un protêt que l’original ne lui a pas été remis sur sa demande.",
+   "Si le titre original, après le dernier endossement survenu avant que la copie ne soit faite, porte la clause: «à partir d’ici l’endossement ne vaut que sur la copie» ou toute autre formule équivalente, un endossement signé ultérieurement sur l’original est nul."
+  ]
+ },
+ {
+  "id": "art_1081",
+  "title": "Code des obligations, Art. 1081",
+  "target": 4,
+  "sentences": [
+   "Le paiement d’une lettre de change dont l’échéance est à un dimanche ou à un autre jour reconnu férié par l’État ne peut être exigé que le premier jour ouvrable qui suit.",
+   "De même, tous autres actes relatifs à la lettre de change, notamment la présentation à l’acceptation et le protêt, ne peuvent être faits qu’un jour ouvrable.",
+   "Lorsqu’un de ces actes doit être accompli dans un certain délai dont le dernier jour est un dimanche ou un autre jour reconnu férié par l’État, ce délai est prorogé jusqu’au premier jour ouvrable qui en suit l’expiration.",
+   "Les jours fériés intermédiaires sont compris dans la computation du délai."
+  ]
+ },
+ {
+  "id": "art_1084",
+  "title": "Code des obligations, Art. 1084",
+  "target": 2,
+  "sentences": [
+   "La présentation à l’acceptation ou au paiement, le protêt, la demande de duplicata, ainsi que tous les autres actes à faire auprès d’une personne déterminée, doivent être faits dans ses bureaux ou, à défaut de bureaux, dans sa demeure.",
+   "Les bureaux ou la demeure seront l’objet de recherches diligentes.",
+   "Toutefois, ces recherches peuvent être abandonnées si les informations prises auprès de la police ou de l’office postal de la localité sont restées infructueuses."
+  ]
+ },
+ {
+  "id": "art_1085",
+  "title": "Code des obligations, Art. 1085",
+  "target": 2,
+  "sentences": [
+   "Les déclarations faites par lettre de change doivent porter la signature manuscrite de leur auteur.",
+   "La signature manuscrite ne peut être remplacée ni par une signature qui procède de quelque moyen mécanique, ni par une marque à la main, même légalisée, ni par une attestation authentique.",
+   "La signature de l’aveugle doit être légalisée."
+  ]
+ },
+ {
+  "id": "art_1087",
+  "title": "Code des obligations, Art. 1087",
+  "target": 2,
+  "sentences": [
+   "La forme des engagements pris en matière de lettre de change et de billet à ordre est réglée par la loi du pays sur le territoire duquel ces engagements ont été souscrits.",
+   "Cependant, si les engagements souscrits sur une lettre de change ou un billet à ordre ne sont pas valables d’après les dispositions de l’alinéa précédent, mais qu’ils soient conformes à la législation de l’État où un engagement ultérieur a été souscrit, la circonstance que les premiers engagements sont irréguliers en la forme n’infirme pas la validité de l’engagement ultérieur.",
+   "De même, les engagements pris en matière de lettre de change ou de billet à ordre à l’étranger par un Suisse seront valables en Suisse à l’égard d’un autre ressortissant de ce pays, pourvu qu’ils aient été pris dans une forme prévue par la loi suisse."
+  ]
+ },
+ {
+  "id": "art_1108",
+  "title": "Code des obligations, Art. 1108",
+  "target": 1,
+  "sentences": [
+   "Le chèque stipulé payable au profit d’une personne dénommée avec ou sans clause expresse «à ordre» est transmissible par la voie de l’endossement.",
+   "Le chèque stipulé payable au profit d’une personne dénommée avec la clause «non à ordre» ou une clause équivalente n’est transmissible que dans la forme et avec les effets d’une cession ordinaire.",
+   "L’endossement peut être fait même au profit du tireur ou de tout autre obligé.",
+   "Ces personnes peuvent endosser le chèque à nouveau."
+  ]
+ },
+ {
+  "id": "art_1155",
+  "title": "Code des obligations, Art. 1155",
+  "target": 3,
+  "sentences": [
+   "Les titres émis pour des marchandises entreposées ou qui sont l’objet d’un contrat de transport ne constituent point des papiers-valeurs si les formes requises par la loi n’ont pas été observées; ils n’ont que le caractère de récépissés ou d’autres documents probatoires.",
+   "Les titres émis par des entrepositaires qui n’ont pas obtenu de l’autorité compétente la concession prévue par la loi sont considérés comme des papiers-valeurs si les formes légales ont été observées.",
+   "Les auteurs de ces émissions seront frappés par l’autorité cantonale compétente d’une amende pouvant atteindre 1000 francs."
+  ]
+ },
+ {
+  "id": "art_1162",
+  "title": "Code des obligations, Art. 1162",
+  "target": 2,
+  "sentences": [
+   "L’assemblée des créanciers peut révoquer ou modifier en tout temps les pouvoirs qu’elle a conférés à un représentant.",
+   "Les pouvoirs d’un représentant désigné dans les conditions de l’emprunt peuvent être révoqués ou modifiés en tout temps par décision de la communauté avec l’assentiment du débiteur.",
+   "Le juge peut, pour de justes motifs, prononcer la révocation des pouvoirs à la requête du débiteur ou d’un obligataire.",
+   "Lorsque les pouvoirs du représentant s’éteignent pour une cause quelconque, le juge prend, à la requête d’un obligataire ou du débiteur, les mesures commandées par la sauvegarde de leurs droits."
+  ]
+ },
+ {
+  "id": "art_1166",
+  "title": "Code des obligations, Art. 1166",
+  "target": 2,
+  "sentences": [
+   "Il est sursis à l’exercice des droits exigibles appartenant aux créanciers de l’emprunt dès que la convocation de l’assemblée des créanciers a été régulièrement publiée et jusqu’à ce que la procédure devant l’autorité de concordat soit définitivement close.",
+   "Ce sursis n’est pas assimilé à la suspension de paiement aux termes de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite; la faillite ne peut être déclarée sans poursuite préalable.",
+   "Pendant la durée du sursis pour les droits exigibles appartenant aux créanciers de l’emprunt la prescription ou la péremption qui pourraient être interrompues par un acte de poursuite restent suspendues.",
+   "L’autorité cantonale supérieure en matière de concordat peut, à la demande d’un créancier, révoquer le sursis dont le débiteur ferait abus."
+  ]
+ },
+ {
+  "id": "art_1176",
+  "title": "Code des obligations, Art. 1176",
+  "target": 2,
+  "sentences": [
+   "Les décisions restreignant les droits des créanciers n’ont d’effet que si elles ont été approuvées par l’autorité cantonale supérieure en matière de concordat.",
+   "Le débiteur les soumet à l’approbation de cette autorité dans le mois à compter du jour où elles ont été prises.",
+   "La date prévue pour délibérer à ce sujet est publiée et les obligataires sont avisés qu’ils pourront présenter leurs observations par écrit ou, au cours de la discussion, aussi de vive voix.",
+   "Les frais de cette procédure sont à la charge du débiteur."
+  ]
+ },
+ {
+  "id": "art_1179",
+  "title": "Code des obligations, Art. 1179",
+  "target": 4,
+  "sentences": [
+   "S’il est constaté ultérieurement que la décision de l’assemblée des créanciers est intervenue d’une manière illicite, l’autorité cantonale supérieure en matière de concordat peut, à la requête d’un obligataire, révoquer totalement ou partiellement son approbation.",
+   "La requête doit être présentée dans les six mois à compter du jour où l’obligataire a eu connaissance de l’irrégularité de la décision.",
+   "Le débiteur et tout obligataire peuvent, dans les trente jours, conformément à la procédure de recours en matière de poursuite et de faillite, recourir au Tribunal fédéral contre la révocation de l’approbation, lorsqu’elle viole la loi ou n’est pas appropriée aux circonstances.",
+   "De même, l’obligataire requérant peut recourir contre le refus de révoquer l’approbation."
+  ]
+ },
+ {
+  "id": "disp_u14/art_1",
+  "title": "Code des obligations, Art. 1",
+  "target": 2,
+  "sentences": [
+   "1 Les art. 418d, al. 1, 418f, al. 1, 418k, al. 2, 418o, 418p, 418r et 418s s’appliquent immédiatement aux contrats d’agence déjà conclus à l’entrée en vigueur de la nouvelle loi.2",
+   "Les contrats d’agence déjà conclus à l’entrée en vigueur de la nouvelle loi devront être adaptés à ses dispositions dans le délai de deux ans.",
+   "Après l’expiration de ce délai, la nouvelle loi sera aussi applicable aux contrats d’agence conclus antérieurement.3",
+   "Sauf convention contraire, les dispositions du présent chapitre seront également applicables, après l’expiration du délai de deux ans, aux contrats déjà conclus à l’entrée en vigueur de la nouvelle loi par des personnes n’exerçant qu’accessoirement la profession d’agent."
+  ]
+ }
+]

@@ -60,6 +60,30 @@ removing them. The platform's recipe for the larger file was lighter (2 epochs, 
 3e-5, against 3 epochs and 1.5e-4), which is a likely cause but was not tested. The first adapter
 stays the project's model; this was the one planned retraining run.
 
+## Swiss law, in all four languages
+
+The Swiss Code of Obligations is published article for article in German, French and Italian,
+with an English translation. 120 of its articles, one question each per language, each asked
+against its own article and against a nearby one that lacks the answer: 958 questions
+(`swiss_law.py`). This is the only real-document test here that covers Italian.
+
+| | Untrained | Trained |
+|---|---|---|
+| Article has the answer: cites the right sentence | 353/479 = 73.7% | 411/479 = 85.8% |
+| Article has the answer: refuses anyway | 62/479 = 12.9% | 53/479 = 11.1% |
+| Other article shown: makes an answer up | 20/479 = 4.2% | 5/479 = 1.0% |
+
+Almost all of the gain is German (26.7% to 84.2% right sentence). In French and Italian the
+trained model finds the answer less often than the untrained one (95.0% to 86.7%, 89.2% to
+80.0%) because it refuses too much. Made-up answers are rare for both models here, mostly
+because the other article is often on a different subject, which is an easy refusal.
+
+The test also found a fault in the service: the model writes a plain apostrophe where French
+and Italian law text has a typographic one, and the quote check would have marked 136 of 411
+right answers as unverified. Fixed, with tests. Details and limits are in
+[RESULTS.md](RESULTS.md). The questions were written by an AI assistant and checked by script,
+not by a lawyer or a native speaker.
+
 ## Running it as a service
 
 Everything above is a script run by hand. This part makes the first trained model something
@@ -80,7 +104,8 @@ project already had once: weights that silently did not load.
   one GPU call. At most 16 may wait; one more is told "busy" at once.
 - **An API that does not pass the model's reply on unchecked**
   ([`serve/gateway.py`](serve/gateway.py), [`serve/answer.py`](serve/answer.py)). A quoted
-  sentence is compared with the document character for character. The caller gets `answer`,
+  sentence is compared with the document word for word (apostrophe and quotation-mark style
+  aside), and the caller is given the document's own text. The caller gets `answer`,
   `not_in_source`, `unverified` (a sentence number, but not that sentence's text) or `unparsed`.
 - **Two checks that run apart from the service** ([`serve/canary.py`](serve/canary.py)). Every
   minute: is `/health` green, and is the model server running the weights it is meant to (by
@@ -157,6 +182,8 @@ State these whenever a number from this project is quoted.
 - "Not in the source" means "no sentence states it". Some missing facts could be worked out from
   other sentences (a purchase date from the warranty end and the warranty length); the label is
   still "not in the source".
+- The Swiss-law questions were written by an AI assistant and checked only mechanically; a
+  sample of 20 was read by hand. 120 articles per language.
 - The service was measured on one laptop with one graphics card, with the load generator on the
   same machine, once per level, on short invented documents. Real passages are longer and about
   four times slower in the offline runs. It is not hosted anywhere.
@@ -236,6 +263,10 @@ passages of up to 30 sentences whose answer sits inside one sentence, and sample
 - GermanQuAD (deepset), test split, `deepset/germanquad` on Hugging Face, CC BY 4.0
 - PIAF (Etalab), `AgentPublic/piaf` on Hugging Face, MIT. It has no test split, so 456 passages
   are held out for testing.
+- Swiss Code of Obligations (SR 220), version in force from 1 October 2026, XML from
+  `fedlex.data.admin.ch` in German, French, Italian and English. Swiss federal legislation and
+  its official translations are not protected by copyright (Copyright Act, Art. 5), so the
+  chosen articles and the test file are in `out/`. The English version has no legal force.
 
 The passages come from Wikipedia. The answer files in `out/` quote single sentences from these
 sets, under the licences above.
@@ -275,10 +306,15 @@ python -I report.py --test out/real_test.jsonl out/answers_real_base.jsonl out/a
 # second training file (invented plus real passages); refuses to write if anything overlaps the test
 python -I real_train.py
 
-# the service: 72 tests, no GPU needed (fastapi, httpx, requests); then deploy/kind/README.md
+# Swiss law (needs pysbd and the four files named in swiss_law.py); the questions are in out/
+python -I swiss_law.py build
+python -I evaluate.py --model models/Qwen3.5-2B --adapter models/adapter --test out/swiss_or_test.jsonl --out out/answers_swiss_or_tuned.jsonl --batch-size 6 --max-new-tokens 200
+python -I report.py --test out/swiss_or_test.jsonl out/answers_swiss_or_base.jsonl out/answers_swiss_or_tuned.jsonl
+
+# the service: 74 tests, no GPU needed (fastapi, httpx, requests); then deploy/kind/README.md
 python -m pytest -q serve
 ```
 
-The whole suite is 100 tests: `python -m pytest -q`.
+The whole suite is 121 tests: `python -m pytest -q`.
 
 Built by me, with the help of Claude Code as the main agent.

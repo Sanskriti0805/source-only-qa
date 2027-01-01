@@ -2,5 +2,5 @@ apiVersion: v2
 name: source-only-qa
 description: Answers a question only from the document it is given, or says it is not there. API, health check and hourly answer check; the model runs outside the cluster.
 type: application
-version: 0.1.0
-appVersion: "0.1.0"
+version: 0.1.1
+appVersion: "0.1.1"

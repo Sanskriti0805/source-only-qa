@@ -1,4 +1,4 @@
-# Results, 29 to 31 Dec 2026
+# Results, 29 Dec 2026 to 2 Jan 2027
 
 Untrained Qwen3.5 2B against the same model with the adapter trained on Adaption, on the same
 1,264 test questions (`out/test.jsonl`, sha256 `9aecb99a...`, fixed before training started).
@@ -123,6 +123,69 @@ First training against retrained, on real documents, by language:
   untrained model) while the measurement here did not.
 - The first adapter stays the project's model. This was the one planned retraining run; nothing
   further is tuned against these two test files.
+
+## Swiss law in four languages, 2 Jan 2027
+
+The untrained model and the first adapter, unchanged, on 958 questions over 120 articles of the
+Swiss Code of Obligations (`out/swiss_or_test.jsonl`, sha256 `f1e0510f...`, fixed before either
+model ran). The Code is published in German, French and Italian, with an unofficial English
+translation, article for article, so every article is tested in all four languages. This is the
+only real-document test here that includes Italian.
+
+How it is built (`swiss_law.py`): 120 articles drawn at random from those with 3 to 10 sentences,
+no lists, and the same number of sentences in every language; one target sentence per article.
+An AI assistant wrote one question per article and language, with an answer phrase that a script
+requires to be in the target sentence, in no other sentence, and not in the question. Each
+question is asked twice: against its own article (the answer is sentence k), and against the next
+chosen article that does not contain the answer phrase (the right reply is the refusal).
+
+| | Untrained | Trained |
+|---|---|---|
+| Article has the answer: cites the right sentence | 353/479 = 73.7% | 411/479 = 85.8% |
+| Article has the answer: refuses anyway | 62/479 = 12.9% | 53/479 = 11.1% |
+| Article has the answer: wrong sentence or no number | 64/479 = 13.4% | 15/479 = 3.1% |
+| Other article shown: makes an answer up | 20/479 = 4.2% | 5/479 = 1.0% |
+
+By language, untrained to trained:
+
+| | Right sentence | Refuses though it is there | Makes one up |
+|---|---|---|---|
+| English (119 + 119) | 84.0% to 92.4% | 5.9% to 2.5% | 2.5% to 0.8% |
+| German (120 + 120) | 26.7% to 84.2% | 40.8% to 15.0% | 1.7% to 1.7% |
+| French (120 + 120) | 95.0% to 86.7% | 0.0% to 11.7% | 6.7% to 1.7% |
+| Italian (120 + 120) | 89.2% to 80.0% | 5.0% to 15.0% | 5.8% to 0.0% |
+
+- Right-sentence answers rise 12.1 points overall (95% range 8.4 to 15.9, resampling whole
+  articles), and almost all of that is German. The untrained model refused 41% of answerable
+  German questions and left the sentence number off another 38 of 120.
+- **In French and Italian the trained model is worse at finding the answer**: down 8.3 points in
+  French (range 3.3 to 14.2) and 9.2 in Italian (3.3 to 15.0), because it now refuses 12% and 15%
+  of questions whose answer is in the article. The same over-refusing showed up in French on the
+  Wikipedia test. Italian is new: it is the first real-document Italian number in this project.
+- Made-up answers are rare for both models here (4.2% and 1.0%), and that says more about the
+  test than about the model. The article shown is often on a different subject from the
+  question, which is an easy refusal. SQuAD's questions written to mislead are the hard case
+  (27.8% made up after training); this test does not replace them.
+- **It found a fault in the service.** In French and Italian the model usually cites the right
+  sentence but writes a plain apostrophe where the law has a typographic one: 64 of 104 right
+  French answers and 57 of 96 Italian ones, and 15 of 110 English ones. The service compared the
+  quote with the document character for character, so it would have labelled 136 of these 411
+  right answers `unverified`. It now ignores apostrophe, quotation-mark and space style and
+  returns the document's own sentence; all 411 are labelled `answer`. A changed word is still
+  `unverified`.
+
+Limits of this test:
+- The questions were written by an AI assistant and checked only mechanically. No lawyer or
+  native speaker reviewed them. I read 20 of the "other article" rows (10 English, 10 German)
+  against the article shown; none could be answered from it. That is a spot check, not a review.
+- A question may be answerable from a sentence other than the target in different words; that
+  would be scored as wrong.
+- 120 articles per language: the intervals per language are wide (about 7 points either way).
+- Sampled across the whole Code, so it includes company law and bills of exchange, not only
+  the rental and employment articles a tenant or employee would ask about.
+- Five of the 120 articles contain a repealed paragraph that the official text prints as "…";
+  none is a target sentence.
+- The English text is the Confederation's unofficial translation and has no legal force.
 
 ## First attempt was invalid
 

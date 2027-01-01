@@ -5,7 +5,7 @@ Its reply is not passed on as it is. A quoted sentence is compared with the docu
 for character, and anything that is neither a faithful quote nor the refusal is labelled so the
 caller never has to guess:
 
-    answer         [n] plus sentence n of the document, copied exactly
+    answer         [n] plus sentence n of the document (apostrophe and quote style aside)
     not_in_source  the refusal, with no sentence cited
     unverified     a sentence number, but the text is not that sentence (or there is no such number)
     unparsed       neither a sentence number nor the refusal
@@ -19,6 +19,19 @@ MAX_CHARS = 20000          # whole request; far above anything the model was mea
 
 _CITED = re.compile(r"^\[(\d+)\]\s*(.*)$", re.S)
 _REFUSALS = {r.lower().rstrip(".") for r in qa.REFUSAL.values()}
+
+
+_SAME = str.maketrans({"\u2019": "'", "\u2018": "'", "\u02bc": "'", "\u201c": '"', "\u201d": '"',
+                       "\u00ab": '"', "\u00bb": '"', "\u00a0": " ", "\u202f": " "})
+
+
+def _loose(text):
+    """Text with typographic apostrophes, quotation marks and spaces made plain.
+
+    The model often writes ' where the document has a typographic apostrophe. That is the same
+    sentence, so it is accepted, and the caller is given the document's own text, not the model's.
+    """
+    return re.sub(r"\s+", " ", text.translate(_SAME)).strip()
 
 
 class BadRequest(ValueError):
@@ -52,8 +65,9 @@ def interpret(output, sentences):
     refused = any(r in text.lower() for r in _REFUSALS)
     if cited:
         n, quote = int(cited.group(1)), cited.group(2).strip()
-        ok = not refused and 1 <= n <= len(sentences) and quote == sentences[n - 1].strip()
-        return {"status": "answer" if ok else "unverified", "sentence": n, "quote": quote}
+        if not refused and 1 <= n <= len(sentences) and _loose(quote) == _loose(sentences[n - 1]):
+            return {"status": "answer", "sentence": n, "quote": sentences[n - 1].strip()}
+        return {"status": "unverified", "sentence": n, "quote": quote}
     if refused and not re.search(r"\[\d+\]", text):
         return {"status": "not_in_source", "sentence": None, "quote": None}
     if refused:                       # a sentence number somewhere after the refusal

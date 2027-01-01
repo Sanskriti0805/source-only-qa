@@ -1,0 +1,1302 @@
+[
+ {
+  "id": "art_42",
+  "title": "Code of Obligations, Art. 42",
+  "target": 1,
+  "sentences": [
+   "A person claiming damages must prove that damage occurred.",
+   "Where the exact value of the damage cannot be quantified, the court shall estimate the value at its discretion in the light of the normal course of events and the steps taken by the person suffering damage.",
+   "The costs of treating animals kept as pets rather than for investment or commercial purposes may be claimed within appropriate limits as a loss even if they exceed the value of the animal."
+  ]
+ },
+ {
+  "id": "art_56",
+  "title": "Code of Obligations, Art. 56",
+  "target": 1,
+  "sentences": [
+   "In the event of damage caused by an animal, its keeper is liable unless he proves that in keeping and supervising the animal he took all due care or that the damage would have occurred even if all due care had been taken.",
+   "He has a right of recourse if the animal was provoked either by another person or by an animal belonging to another person.",
+   "..."
+  ]
+ },
+ {
+  "id": "art_87",
+  "title": "Code of Obligations, Art. 87",
+  "target": 2,
+  "sentences": [
+   "Where no valid debt redemption statement has been made and the receipt does not indicate how the payment has been allocated, it is allocated to whichever debt is due or, if several are due, to the debt that first gave rise to enforcement proceedings against the debtor or, in the absence of such proceedings, to the debt that fell due first.",
+   "Where several debts fell due at the same time, the payment is offset against them proportionately.",
+   "If none of the debts is yet due, the payment is allocated to the one offering the least security for the creditor."
+  ]
+ },
+ {
+  "id": "art_89",
+  "title": "Code of Obligations, Art. 89",
+  "target": 3,
+  "sentences": [
+   "Where interest or other periodic payments are due, a creditor unreservedly issuing a receipt for a later periodic payment is presumed to have received all previous periodic payments.",
+   "If he issues a receipt for redemption of the debt principal, he is presumed to have received the interest.",
+   "The return of the borrower’s note to the debtor gives rise to a presumption that the debt has been redeemed."
+  ]
+ },
+ {
+  "id": "art_99",
+  "title": "Code of Obligations, Art. 99",
+  "target": 1,
+  "sentences": [
+   "The obligor is generally liable for any fault attributable to him.",
+   "The scope of such liability is determined by the particular nature of the transaction and in particular is judged more leniently where the obligor does not stand to gain from the transaction.",
+   "In other respects, the provisions governing liability in tort apply mutatis mutandis to a breach of contract."
+  ]
+ },
+ {
+  "id": "art_119",
+  "title": "Code of Obligations, Art. 119",
+  "target": 2,
+  "sentences": [
+   "An obligation is deemed extinguished where its performance is made impossible by circumstances not attributable to the obligor.",
+   "In a bilateral contract, the obligor thus released is liable for the consideration already received pursuant to the provisions on unjust enrichment and loses his counter-claim to the extent it has not yet been satisfied.",
+   "This does not apply to cases in which, by law or contractual agreement, the risk passes to the obligee prior to performance."
+  ]
+ },
+ {
+  "id": "art_141",
+  "title": "Code of Obligations, Art. 141",
+  "target": 6,
+  "sentences": [
+   "The debtor may waive the right to object on the grounds of prescription, in each case for a maximum of ten years from the start of the prescriptive period.",
+   "The waiver must be made in writing.",
+   "Only the user of general terms and conditions of business may waive the defence of prescription in such terms and conditions.",
+   "A waiver granted by a joint and several debtor does not bind the other joint and several debtors.",
+   "The same applies to co-obligors of an indivisible debt and to the surety in the event of waiver by the principal debtor.",
+   "A waiver granted by a debtor shall bind the debtor’s insurers and vice-versa, provided a direct claim exists against the insurer."
+  ]
+ },
+ {
+  "id": "art_158",
+  "title": "Code of Obligations, Art. 158",
+  "target": 2,
+  "sentences": [
+   "Earnest money paid on entering into a contract is deemed a mark of the party’s intention to honour the contract rather than a forfeit.",
+   "Unless otherwise stipulated by agreement or local custom, the earnest money is retained by the recipient without being deducted from his claim.",
+   "Where a sum of forfeit money has been agreed, the party that paid the sum may withdraw from the contract by relinquishing it and the party that received it by returning twice the amount."
+  ]
+ },
+ {
+  "id": "art_175",
+  "title": "Code of Obligations, Art. 175",
+  "target": 2,
+  "sentences": [
+   "A person who promises to answer for the debt of another assumes an obligation to release the debtor from his obligation either by satisfying the creditor or by taking the debtor’s place with the consent of the creditor.",
+   "The debtor may not compel performance of the obligation by the party assuming the debt until the debtor has discharged his obligations under the debt assumption contract.",
+   "If the previous debtor is not released from his debt, he may request that the new debtor furnish security."
+  ]
+ },
+ {
+  "id": "art_189",
+  "title": "Code of Obligations, Art. 189",
+  "target": 2,
+  "sentences": [
+   "Unless otherwise provided by agreement or custom, if the object sold must be transported to a place other than the place of performance, the buyer bears the costs of such transport.",
+   "The seller is presumed to have borne the transport costs where free delivery has been agreed.",
+   "Where delivery free of shipping costs and duties has been agreed, the seller is deemed to have assumed the export, transit and import duties payable during transport but not the consumer tax levied on receipt of the object."
+  ]
+ },
+ {
+  "id": "art_208",
+  "title": "Code of Obligations, Art. 208",
+  "target": 2,
+  "sentences": [
+   "In the event of rescission of the contract of sale the buyer must return the object to the seller together with any benefits derived from it in the interim.",
+   "The seller must reimburse to the buyer the sale price paid together with interest and, in accordance with the provisions governing full dispossession, compensation for litigation costs, expenses and the damage incurred by the buyer as a result of the delivery of defective goods.",
+   "The seller is obliged to compensate the buyer for any further damage unless he can prove that no fault is attributable to him."
+  ]
+ },
+ {
+  "id": "art_212",
+  "title": "Code of Obligations, Art. 212",
+  "target": 1,
+  "sentences": [
+   "Where the buyer places a firm order without indicating the sale price, the price is presumed to be the average current market price at the place of performance.",
+   "Where the price is based on the weight of the goods, the weight of the packaging (tare) is deducted.",
+   "The foregoing does not apply to special commercial customs whereby the gross weight of certain resale merchandise is reduced by a set amount or percentage or the price is based on the gross weight including packaging."
+  ]
+ },
+ {
+  "id": "art_243",
+  "title": "Code of Obligations, Art. 243",
+  "target": 3,
+  "sentences": [
+   "The promise of a gift is valid only if done in writing.",
+   "A promise to give title or rights in rem to immovable property is valid only if done as a public deed.",
+   "On fulfilment of the promise to give, the relationship is treated as a gift from hand to hand."
+  ]
+ },
+ {
+  "id": "art_253_a",
+  "title": "Code of Obligations, Art. 253a",
+  "target": 2,
+  "sentences": [
+   "The provisions governing the leasing of residential and commercial premises are also applicable to objects on such premises of which the tenant has use.",
+   "They are not applicable to holiday homes hired for three months or less.",
+   "The Federal Council issues the provisions for implementation."
+  ]
+ },
+ {
+  "id": "art_253_b",
+  "title": "Code of Obligations, Art. 253b",
+  "target": 3,
+  "sentences": [
+   "The provisions governing protection against unfair rents (Art. 269 et seq.) apply mutatis mutandis to non-agricultural leases and to other contracts whose essential purpose is to regulate the transfer of the use of residential or commercial premises against valuable consideration.",
+   "They do not apply to the lease of luxury apartments and single-occupancy residential units with six or more bedrooms and reception rooms (not including the kitchen).",
+   "The provisions governing challenges to unfair rents do not apply to residential premises made available with public sector support for which rent levels are set by a public authority."
+  ]
+ },
+ {
+  "id": "art_257_d",
+  "title": "Code of Obligations, Art. 257d",
+  "target": 2,
+  "sentences": [
+   "Where, having accepted the property, the tenant or lessee is in arrears with payments of rent or accessory charges, the landlord or lessor may set a time limit for payment and notify him that in the event of non-payment the landlord or lessor will terminate the lease on expiry of that time limit.",
+   "The minimum time limit is ten days, and 30 days for leases of residential or commercial premises.",
+   "In the event of non-payment within the time limit the landlord or lessor may terminate the contract with immediate effect or, for leases of residential and commercial premises, subject to at least 30 days’ notice ending on the last day of a calendar month."
+  ]
+ },
+ {
+  "id": "art_267_a",
+  "title": "Code of Obligations, Art. 267a",
+  "target": 2,
+  "sentences": [
+   "When the object is returned, the landlord or lessor must inspect its condition and immediately inform the tenant or lessee of any defects for which he is answerable.",
+   "If the landlord or lessor fails to do so, he forfeits his claims save in respect of defects not detectable on customary inspection.",
+   "Where the landlord or lessor discovers such defects subsequently, he must inform the tenant or lessee immediately."
+  ]
+ },
+ {
+  "id": "art_272_b",
+  "title": "Code of Obligations, Art. 272b",
+  "target": 3,
+  "sentences": [
+   "A lease may be extended by up to four years in the case of residential premises and by up to six years for commercial premises.",
+   "Within these overall limits, one or two extensions may be granted.",
+   "Where the parties agree to an extension of the lease, they are not bound by a maximum duration and the tenant may waive a second extension."
+  ]
+ },
+ {
+  "id": "art_273_a",
+  "title": "Code of Obligations, Art. 273a",
+  "target": 2,
+  "sentences": [
+   "Where the leased property serves as the family residence, the tenant’s spouse is likewise entitled to challenge the termination, request a lease extension and exercise the other rights accruing to the tenant in the event that notice of termination is served.",
+   "Agreements providing for an extension of the lease are valid only if concluded with both spouses.",
+   "The same provisions apply mutatis mutandis to registered partners."
+  ]
+ },
+ {
+  "id": "art_273_b",
+  "title": "Code of Obligations, Art. 273b",
+  "target": 3,
+  "sentences": [
+   "The provisions of this Chapter apply to sub-leases provided the principal lease has not been terminated.",
+   "A sub-lease may be extended only within the duration of the principal lease.",
+   "Where the main purpose of the sub-lease is to circumvent the provisions governing protection against termination, the sub-tenant is granted such protection without regard to the principal lease.",
+   "If the principal lease is terminated, the landlord is subrogated to the rights of the tenant in his contract with the sub-tenant."
+  ]
+ },
+ {
+  "id": "art_296",
+  "title": "Code of Obligations, Art. 296",
+  "target": 1,
+  "sentences": [
+   "The parties may terminate an open-ended usufructuary lease by giving six months’ notice expiring on any date of their choosing unless otherwise stipulated by agreement or local custom and unless the nature of the leased object implies that the parties intended otherwise.",
+   "The parties may terminate an open-ended usufructuary lease of residential or commercial premises by giving at least six months’ notice expiring on a date fixed by local custom or, absent in the absence of such custom, at the end of a three-month lease period.",
+   "The parties may agree a longer notice period or another termination date.",
+   "Where the prescribed notice period or termination date is not observed, termination will be effective as of the next termination date."
+  ]
+ },
+ {
+  "id": "art_299_a",
+  "title": "Code of Obligations, Art. 299a",
+  "target": 1,
+  "sentences": [
+   "When the object is returned, the lessor must inspect its condition and immediately inform the lessee of any defects for which he is answerable.",
+   "If the lessor fails to do so, he forfeits his claims save in respect of defects not detectable on customary inspection.",
+   "Where the lessor discovers such defects subsequently, he must inform the lessee immediately."
+  ]
+ },
+ {
+  "id": "art_323_a",
+  "title": "Code of Obligations, Art. 323a",
+  "target": 3,
+  "sentences": [
+   "To the extent provided for by individual agreement, custom, standard employment contract or collective employment contract, the employer may withhold part of the salary.",
+   "The amount withheld on any given payment date must not exceed one-tenth of the salary due and the cumulative amount withheld must not exceed the salary due for one week’s work; however, a higher amount may be withheld under the terms of a standard employment contract or collective employment contract.",
+   "Unless otherwise provided by individual agreement, custom, standard employment contract or collective employment contract, the salary withheld is deemed to be security for the employer’s claims arising from the employment relationship rather than a contractual penalty."
+  ]
+ },
+ {
+  "id": "art_329_d",
+  "title": "Code of Obligations, Art. 329d",
+  "target": 3,
+  "sentences": [
+   "The employer must pay the employee the full salary due for the holiday entitlement and fair compensation for any lost benefits in kind.",
+   "During the employment relationship, the holiday entitlement may not be replaced by monetary payments or other benefits.",
+   "If while on holiday, the employee carries out paid work for a third party which harms the employer’s legitimate interests, the employer may refuse to pay the salary due for the holidays concerned and may reclaim any salary already paid."
+  ]
+ },
+ {
+  "id": "art_335_g",
+  "title": "Code of Obligations, Art. 335g",
+  "target": 3,
+  "sentences": [
+   "The employer notifies the cantonal employment office in writing of any intended mass redundancies and forwards a copy of such notification to the organisation that represents the employees or, where there is none, to the employees themselves.",
+   "Such notification must contain the results of the consultation with the organisation that represents the employees (Art. 335f) and all appropriate information regarding the intended mass redundancies.",
+   "The cantonal employment office seeks solutions to the problems created by the intended mass redundancies.",
+   "The organisation that represents the employees or, where there is none, the employees themselves may submit their own comments.",
+   "Where notice to terminate an employment relationship has been given within the context of mass redundancies, the relationship ends 30 days after the date on which the mass redundancies were notified to the cantonal employment office unless such notice of termination takes effect at a later date pursuant to statutory or contractual provisions."
+  ]
+ },
+ {
+  "id": "art_336_b",
+  "title": "Code of Obligations, Art. 336b",
+  "target": 3,
+  "sentences": [
+   "A party seeking compensation pursuant to Articles 336 and 336a must submit his objection to the notice of termination in writing to the party giving such notice not later than the end of the notice period.",
+   "Where the objection has been properly submitted and the parties cannot reach agreement on the continuation of the employment relationship, the party on whom notice was served may bring his claim for compensation.",
+   "The claim prescribes if not brought before the courts within 180 days of the end of the employment relationship."
+  ]
+ },
+ {
+  "id": "art_339_a",
+  "title": "Code of Obligations, Art. 339a",
+  "target": 1,
+  "sentences": [
+   "By the time the employment relationship ends, each contracting party must return to the other everything received from him or from third parties for his account during the employment relationship.",
+   "In particular, the employee must return motor vehicles and travel tickets and repay advances against salary and expenses to the extent that they exceed his claims.",
+   "The contracting parties’ rights of lien are unaffected."
+  ]
+ },
+ {
+  "id": "art_345_a",
+  "title": "Code of Obligations, Art. 345a",
+  "target": 1,
+  "sentences": [
+   "The employer must ensure that the vocational training is supervised by a specialist with the necessary professional skills and personal qualities.",
+   "He must without deducting any salary allow the apprentice the time required to attend technical college and take interdisciplinary courses and to sit the vocational examinations on completion of the apprenticeship.",
+   "While the apprentice is still under the age of 20, the employer must grant him a holiday entitlement of at least five weeks per year of apprenticeship.",
+   "He may allocate work outside the relevant vocational field and piece work to the apprentice only insofar as such work is related to the vocation in which the apprentice is being instructed and the training is not thereby impaired."
+  ]
+ },
+ {
+  "id": "art_356_a",
+  "title": "Code of Obligations, Art. 356a",
+  "target": 2,
+  "sentences": [
+   "Any clause in a collective employment contract or individual agreement between the contracting parties intended to compel an employer or employee to join a contracting association is void.",
+   "Any clause in a collective employment contract or individual agreement between the contracting parties intended to exclude or restrict the practice of a particular profession or occupation by an employee or his acquisition of the necessary vocational training is void.",
+   "The clauses and agreements referred to in the previous paragraph are valid by way of exception if they are justified by overriding interests that warrant protection, in particular personal health and safety or the quality of work; however, denial of access to the profession is not an interest that warrants protection."
+  ]
+ },
+ {
+  "id": "art_359_a",
+  "title": "Code of Obligations, Art. 359a",
+  "target": 2,
+  "sentences": [
+   "Where the scope of application of a standard employment contract extends over more than one canton, the Federal Council is responsible for issuing it, but otherwise the canton is responsible.",
+   "Before being issued, the standard employment contract shall be published in an appropriate manner and a time limit set within which interested parties may submit their comments in writing; furthermore, the relevant professional associations and public bodies shall be consulted.",
+   "The standard employment contract comes into force once it has been issued in accordance with the provisions governing official publications.",
+   "The same procedure applies to the rescission or amendment of a standard employment contract."
+  ]
+ },
+ {
+  "id": "art_371",
+  "title": "Code of Obligations, Art. 371",
+  "target": 1,
+  "sentences": [
+   "The right of the customer to bring claims due to defects in the work prescribes two years from acceptance of the work.",
+   "However, the prescriptive period amounts to five years where defects in a movable object that has been incorporated in an immovable work in a manner consistent with its nature and purpose have caused the work to be defective.",
+   "The customer’s claims in respect of defects in an immovable work against both the contractor and any architect or engineer who provided services in connection with such work prescribe five years after completion of the work.",
+   "The prescriptive period of five years may not be changed to the detriment of the customer.",
+   "Otherwise the rules governing prescription of the corresponding rights of a buyer apply mutatis mutandis."
+  ]
+ },
+ {
+  "id": "art_376",
+  "title": "Code of Obligations, Art. 376",
+  "target": 2,
+  "sentences": [
+   "If the work is destroyed by accident prior to completion or delivery, the contractor is not entitled to payment for work done or of expenses incurred unless the customer is in default on acceptance of the work.",
+   "In this case any loss of materials is borne by the party that supplied them.",
+   "Where the work has been destroyed either due to a defect in the materials supplied or in the construction site designated by the customer or as a result of the method of production that he prescribed, the contractor shall be entitled to payment for the work already done and of expenses incurred that were not included in the price, provided he alerted the customer to the risks in good time, and also to damages if the customer was at fault."
+  ]
+ },
+ {
+  "id": "art_383",
+  "title": "Code of Obligations, Art. 383",
+  "target": 2,
+  "sentences": [
+   "Where no clause was agreed that stipulates the number of editions, the publisher is entitled to produce only one.",
+   "Where nothing was agreed, the publisher determines the size of the edition but at the originator’s request must print at least enough to generate reasonable sales, and once the first print run is completed, he must not print any further copies.",
+   "Where the publishing contract confers publishing rights for several or all editions of a work and the publisher fails to produce a new edition after the previous edition is exhausted, the originator may have the court set a time limit for the publication of a new edition, failing which the publisher forfeits such rights."
+  ]
+ },
+ {
+  "id": "art_406_b",
+  "title": "Code of Obligations, Art. 406b",
+  "target": 3,
+  "sentences": [
+   "Where the person to be introduced travels from or to a foreign destination, the mandatee must reimburse the costs of the return journey if this takes place within six months of arrival.",
+   "Where the local authority has borne such costs, it is subrogated to the claim held by the person introduced against the mandatee.",
+   "The mandatee may claim reimbursement of such travel costs from the mandator only up to the maximum amount stipulated in the contract."
+  ]
+ },
+ {
+  "id": "art_407",
+  "title": "Code of Obligations, Art. 407",
+  "target": 1,
+  "sentences": [
+   "The provisions governing mandates and payment instructions are applicable to letters of credit in which the principal instructs the addressee to pay a specified person the sums requested by the latter, whether or not a maximum amount is stipulated.",
+   "Where the letter of credit does not stipulate a maximum amount and obviously disproportionate amounts are requested, the addressee must notify the principal and withhold payment pending further instructions.",
+   "The instruction conveyed by means of a letter of credit is deemed to have been accepted only where acceptance of a specified amount has been declared."
+  ]
+ },
+ {
+  "id": "art_418_f",
+  "title": "Code of Obligations, Art. 418f",
+  "target": 4,
+  "sentences": [
+   "The principal must do everything in his power to enable the agent to perform his activities successfully.",
+   "In particular, he must furnish the agent with the necessary documentation.",
+   "He must notify the agent immediately if he anticipates that the number and/or volume of transactions that will be possible or desirable is likely to be substantially smaller than was agreed or to be expected in the circumstances.",
+   "Where a particular area or clientele is allocated to the agent, it is allocated to him exclusively unless otherwise agreed in writing."
+  ]
+ },
+ {
+  "id": "art_418_p",
+  "title": "Code of Obligations, Art. 418p",
+  "target": 1,
+  "sentences": [
+   "Where the commercial agency contract was concluded for a fixed term or its duration is limited by virtue of its purpose, it ends without notice on expiry of that term.",
+   "Where a fixed-term commercial agency contract is tacitly extended by both parties on expiry of its duration, it is deemed to have been renewed for the same duration subject to a maximum of one year.",
+   "Where termination is subject to prior notice, failure by both parties to give notice is deemed tacit renewal of the contract."
+  ]
+ },
+ {
+  "id": "art_435",
+  "title": "Code of Obligations, Art. 435",
+  "target": 3,
+  "sentences": [
+   "Where the goods on commission remain unsold or the order to sell is withdrawn and the principal fails to take them back or otherwise dispose of them within a reasonable time, the commission agent may apply to the competent authority at the place where the goods are located to arrange to have them sold at auction.",
+   "The auction may be ordered without first hearing the principal if neither he nor a representative is present at that location.",
+   "However, official notice must be served on the principal before the auction is held, unless the goods in question are susceptible to rapid deterioration."
+  ]
+ },
+ {
+  "id": "art_458",
+  "title": "Code of Obligations, Art. 458",
+  "target": 1,
+  "sentences": [
+   "A registered attorney is a person who has been expressly or tacitly granted the authority to conduct operations and to sign per procuration on behalf of a trading, manufacturing or other commercial business by its owner.",
+   "The owner of the business must give notice of the granting of the power of attorney for entry in the commercial register but is bound by the actions of the registered attorney even before it is entered.",
+   "The granting of authority to conduct other kinds of business or transactions also requires entry of the attorney in the commercial register."
+  ]
+ },
+ {
+  "id": "art_481",
+  "title": "Code of Obligations, Art. 481",
+  "target": 2,
+  "sentences": [
+   "Where money is deposited with the express or tacit agreement that the bailee is not obliged to return precisely the same notes and coin but merely the same sum of money, all attendant risks and benefits pass to the bailee.",
+   "A tacit agreement is presumed if the sum of money was unsealed and open when deposited.",
+   "Where other fungibles or securities are deposited in bailment, the bailee has power to dispose of them only if expressly authorised so to do by the bailor."
+  ]
+ },
+ {
+  "id": "art_483",
+  "title": "Code of Obligations, Art. 483",
+  "target": 3,
+  "sentences": [
+   "A warehouse keeper has the same duty of care in relation to stored goods as a commission agent.",
+   "Where feasible, he must inform the bailor of any changes in the condition of the goods that call for further measures.",
+   "He must allow the bailor to inspect the goods and to take test samples during business hours and to take measures necessary to preserve the goods at any time."
+  ]
+ },
+ {
+  "id": "art_484",
+  "title": "Code of Obligations, Art. 484",
+  "target": 3,
+  "sentences": [
+   "A warehouse keeper may mix fungibles with other items of the same kind and quality only if expressly authorised so to do.",
+   "Each bailor may reclaim a number corresponding to his deposit from any goods thus intermingled.",
+   "The warehouse keeper may make the required division without the involvement of the other bailors."
+  ]
+ },
+ {
+  "id": "art_485",
+  "title": "Code of Obligations, Art. 485",
+  "target": 3,
+  "sentences": [
+   "The warehouse keeper is entitled to the agreed or customary warehouse fee and to reimbursement of all expenses not resulting from the actual storage of the goods (freight charges, customs duties, repairs).",
+   "Such expenses must be reimbursed immediately, whereas the warehouse fee is payable in arrears for every three months of storage and in any event whenever all or some of the goods are reclaimed.",
+   "The warehouse keeper’s claims are secured by a lien on the goods, provided he remains in possession of the goods or may dispose of them by means of a document of title to goods."
+  ]
+ },
+ {
+  "id": "art_495",
+  "title": "Code of Obligations, Art. 495",
+  "target": 1,
+  "sentences": [
+   "The creditor may resort to a simple surety only if, after the surety was provided, the debtor is declared bankrupt or obtains a debt restructuring moratorium, or is the object of debt enforcement proceedings instigated with due diligence by the creditor which have resulted in the issue of a definitive unpaid debt certificate, or has relocated his domicile abroad and can no longer be sued in Switzerland, or legal action against him in foreign courts has been substantially impeded as a result of such relocation.",
+   "Where the claim is secured by pledges, a simple surety may require that the creditor satisfy his claim first from such pledges, provided the debtor has not been declared bankrupt or obtained a debt restructuring moratorium.",
+   "Where the surety has undertaken solely to cover any shortfall suffered by the creditor (indemnity bond), he may not be sued unless a definitive unpaid debt certificate has been issued against the principal debtor or the latter has relocated his domicile abroad and can no longer be sued in Switzerland, or legal action against him in foreign courts has been substantially impeded as a result of such relocation.",
+   "Where a composition agreement has been concluded, the surety may be sued for the remitted portion of the principal obligation immediately on the entry into force of the composition agreement.",
+   "Agreements to the contrary are reserved."
+  ]
+ },
+ {
+  "id": "art_505",
+  "title": "Code of Obligations, Art. 505",
+  "target": 1,
+  "sentences": [
+   "Where the debtor is six months in arrears in the payment of capital, interest accrued over half a year or an annual repayment, the creditor must notify the surety.",
+   "The creditor must inform the surety of the status of the principal obligation on request.",
+   "In the event of bankruptcy or composition proceedings concerning the principal debtor, the creditor must register his claim and do everything conscionable to safeguard his rights.",
+   "He must inform the surety of the bankruptcy or debt restructuring moratorium as soon as he himself learns of it.",
+   "Should the creditor fail to take any of these actions, he forfeits his claims against the surety to the extent of any damage to the latter resulting from such failure."
+  ]
+ },
+ {
+  "id": "art_512",
+  "title": "Code of Obligations, Art. 512",
+  "target": 1,
+  "sentences": [
+   "A contract of surety for the performance of official obligations concluded for an indefinite term may be terminated subject to one year’s notice expiring at the end of a term of office.",
+   "Where there is no fixed term of office, the surety may terminate the contract by giving one year’s notice expiring at the end of a four-year period commencing when the office was taken up.",
+   "A person standing surety for the performance of civil service obligations for an indefinite term has the same right to give notice of termination as under an open-ended contract of surety for official obligations.",
+   "Agreements to the contrary are unaffected."
+  ]
+ },
+ {
+  "id": "art_527",
+  "title": "Code of Obligations, Art. 527",
+  "target": 2,
+  "sentences": [
+   "Either party may unilaterally terminate the agreement where the relationship has become unconscionable as a result of breach of contractual obligations or where other good cause has rendered its continuation exceedingly difficult or impossible.",
+   "Where the agreement is terminated on such grounds, the party at fault must pay adequate compensation to the innocent party in addition to returning the performance received.",
+   "Instead of rescinding the agreement, at the request of one party or of its own accord the court may dissolve the joint household and award a life annuity to the beneficiary by way of compensation."
+  ]
+ },
+ {
+  "id": "art_544",
+  "title": "Code of Obligations, Art. 544",
+  "target": 3,
+  "sentences": [
+   "Objects, rights in rem and claims transferred to or acquired for the partnership belong jointly to the partners as stipulated in the partnership agreement.",
+   "Unless otherwise provided in the partnership agreement, the creditors of a partner may claim only the share in the proceeds of liquidation of that partner by way of satisfaction.",
+   "Subject to contrary agreement, partners are jointly and severally liable for obligations to third parties contracted jointly or through representatives."
+  ]
+ },
+ {
+  "id": "art_548",
+  "title": "Code of Obligations, Art. 548",
+  "target": 3,
+  "sentences": [
+   "Contributions to the partnership do not simply revert to those who made them in the liquidation that the partners must carry out after the partnership is dissolved.",
+   "However, each partner is entitled to the value for which his contribution was accepted.",
+   "Where no such value was determined, his claim is for the value of the contribution at the time it was made."
+  ]
+ },
+ {
+  "id": "art_558",
+  "title": "Code of Obligations, Art. 558",
+  "target": 1,
+  "sentences": [
+   "For each financial year, the profit or loss and each partner’s share thereof are determined on the basis of the annual accounts.",
+   "The interest on each partner’s share of the capital may be credited to that partner as provided in the agreement even if that share has been reduced by the loss for that financial year.",
+   "Unless otherwise agreed, the interest rate is four per cent.",
+   "When calculating the profit or loss, the contractual fee for the work done by a partner is treated as a debt of the partnership."
+  ]
+ },
+ {
+  "id": "art_559",
+  "title": "Code of Obligations, Art. 559",
+  "target": 2,
+  "sentences": [
+   "Each partner has the right to draw profit, interest and fees for the previous financial year from the partnership’s funds.",
+   "Where so provided under the agreement, interest and fees may be drawn during the financial year, whereas profit may not be drawn until the annual report has been approved.",
+   "Any profit, interest and fees not drawn by the partner are added to his share of the partnership’s capital once the annual report has been approved, provided that none of the other partners objects."
+  ]
+ },
+ {
+  "id": "art_573",
+  "title": "Code of Obligations, Art. 573",
+  "target": 3,
+  "sentences": [
+   "A personal creditor of a partner may not set off his claim against a debt owed to the partnership.",
+   "Similarly, a partner may not set off a debt to a personal creditor against any debt owed by the creditor to the partnership.",
+   "However, where a partnership creditor is simultaneously the personal debtor of a partner, the two debts may be set off against each other provided the partner may be held personally liable for any resulting debt to the partnership."
+  ]
+ },
+ {
+  "id": "art_585",
+  "title": "Code of Obligations, Art. 585",
+  "target": 1,
+  "sentences": [
+   "The liquidators wind up the dissolved partnership’s current business, discharge its obligations, call in all debts receivable and realise its assets as required for the division thereof.",
+   "They represent the partnership in all transactions carried out for liquidation purposes, are entitled to conduct legal proceedings, reach settlements, conclude arbitration agreements and even, where required for liquidation purposes, effect new transactions.",
+   "Where a partner objects to a decision by the liquidators to sell partnership assets at an overall sale price or to their refusal of such a sale or to the manner in which they intend to dispose of immovable property, at his request the court will decide the matter.",
+   "The partnership is liable for any damage resulting from torts committed by a liquidator in the exercise of his function."
+  ]
+ },
+ {
+  "id": "art_643",
+  "title": "Code of Obligations, Art. 643",
+  "target": 5,
+  "sentences": [
+   "The company acquires legal personality only through entry in the commercial register.",
+   "It acquires legal personality thereby even if the conditions for such entry were in fact not satisfied.",
+   "However, where the law or the articles of association were contravened in the foundation of the company such that the interests of creditors or shareholders were substantially jeopardised or harmed, at the request of those creditors or shareholders the court may order that the company be dissolved.",
+   "…",
+   "The foregoing right of action prescribes if action is not brought within three months of publication in the Swiss Official Gazette of Commerce."
+  ]
+ },
+ {
+  "id": "art_652",
+  "title": "Code of Obligations, Art. 652",
+  "target": 1,
+  "sentences": [
+   "The shares are subscribed in a special document (subscription form) in accordance with the provisions governing the foundation of the company.",
+   "The subscription form must make reference to the resolution of the general meeting concerning the share capital increase and the related resolution of the board of directors.",
+   "Where the law requires a prospectus, the subscription form also refers to this.",
+   "…"
+  ]
+ },
+ {
+  "id": "art_653_k",
+  "title": "Code of Obligations, Art. 653k",
+  "target": 2,
+  "sentences": [
+   "If the share capital is reduced, the board of directors shall notify the creditors that they may request security by registering their claims.",
+   "The notice must be published in the Swiss Official Gazette of Commerce.",
+   "Applications to register claims must be made in writing, specifying the amount of and legal grounds for the claim.",
+   "The company must secure the creditors’ claims to the extent that the previous cover has been reduced by the capital reduction, provided the creditors request it to do so within 30 days of publication in the Swiss Official Gazette of Commerce.",
+   "The obligation to secure claims lapses if the company meets the claim or proves that there is no risk that the claim will not be met as a result of reducing the share capital.",
+   "If the audit confirmation is available, it may be presumed that there is no risk that the claim will not be met."
+  ]
+ },
+ {
+  "id": "art_653_m",
+  "title": "Code of Obligations, Art. 653m",
+  "target": 1,
+  "sentences": [
+   "Based on the account and the result of the call on creditors, a licensed audit expert must confirm in writing that the creditors’ claims will be fully covered even if the share capital is reduced.",
+   "If the audit confirmation is already available at the time that the general meeting passes the resolution, the board of directors shall give notice of the result.",
+   "The licensed audit expert must be present at the general meeting unless the meeting has dispensed with such presence by unanimous resolution."
+  ]
+ },
+ {
+  "id": "art_653_q",
+  "title": "Code of Obligations, Art. 653q",
+  "target": 1,
+  "sentences": [
+   "If the share capital reduced and at the same time increased to at least the previous amount and if the amount of the contribution paid is not reduced, the provisions relating to an ordinary capital reduction on securing claims, the interim account, the audit confirmation and the declarations of the board of directors do not apply.",
+   "However, the provisions relating to an ordinary capital increase apply mutatis mutandis.",
+   "The board of directors need not amend the articles of association, provided the number and the nominal value of the shares and the amount of the contributions made thereon remain unchanged."
+  ]
+ },
+ {
+  "id": "art_657",
+  "title": "Code of Obligations, Art. 657",
+  "target": 5,
+  "sentences": [
+   "The articles of association may provide for the creation of dividend rights certificates in favour of persons linked with the company by previous capital participation or by virtue of being shareholders, creditors, employees or similar.",
+   "The articles of association must indicate the number of dividend rights certificates issued and the nature of the associated rights.",
+   "Such dividend rights certificates entitle their holders only to a share in the disposable profit or the proceeds of liquidation or to subscribe to new shares.",
+   "The dividend rights certificate must not have a nominal value; it must not be called a participation certificate or issued in exchange for a capital contribution stated as an asset in the balance sheet.",
+   "By operation of law, the beneficiaries under dividend rights certificates form a community to which the provisions governing the community of bond creditors apply mutatis mutandis.",
+   "However, a decision to waive some or all rights under dividend rights certificates is binding only if taken by the holders of a majority of all such certificates in circulation.",
+   "Dividend rights certificates may be created in favour of the company’s founder members only by means of the original articles of association."
+  ]
+ },
+ {
+  "id": "art_659_a",
+  "title": "Code of Obligations, Art. 659a",
+  "target": 1,
+  "sentences": [
+   "If a company acquires its own shares, the right to vote and the rights associated therewith for these shares shall be suspended.",
+   "The right to vote on the company’s own shares and the rights associated therewith shall also be suspended if the company transfers its own shares and it is agreed to take back or return the shares concerned.",
+   "If the right to vote is exercised, even though it is suspended, the provisions governing unauthorised participation in the general meeting (Art. 691) apply.",
+   "The company must indicate an amount equivalent to the cost of acquiring its own shares on its balance sheet as negative items in the equity capital (Art. 959a para. 2 no 3 let. e)."
+  ]
+ },
+ {
+  "id": "art_676",
+  "title": "Code of Obligations, Art. 676",
+  "target": 3,
+  "sentences": [
+   "The shareholders may be paid interest out of the investment account for the time required to prepare and build up the company prior to commencement of full operations.",
+   "The articles of association must stipulate the latest time by which payment of such interest must cease.",
+   "If the company is expanded by means of an issue of new shares, the resolution concerning the capital increase may provide for a specified amount of interest to be paid on the new shares from the investment account until a precisely defined date, which must be no later than the date on which the new operational facility commences operations."
+  ]
+ },
+ {
+  "id": "art_678_a",
+  "title": "Code of Obligations, Art. 678a",
+  "target": 3,
+  "sentences": [
+   "The claim for repayment is subject to a prescriptive period of three years from when the company or the shareholder became aware of the matter, or in any event ten years from the claim arising.",
+   "This period is suspended during a procedure for ordering a special investigation and the conduct of that investigation.",
+   "If the recipient has by their conduct committed a criminal offence, the claim for repayment prescribes at the earliest when the right to prosecute the offence becomes time-barred.",
+   "If the right to prosecute can no longer become time-barred because a first instance criminal judgment has been issued, the claim prescribes at the earliest three years after notice of the judgment is given."
+  ]
+ },
+ {
+  "id": "art_681",
+  "title": "Code of Obligations, Art. 681",
+  "target": 2,
+  "sentences": [
+   "A shareholder who fails to pay in the issue amount for their share in good time is obliged to pay default interest.",
+   "Further, the board of directors has the power to declare that the defaulting shareholder has forfeited their rights in respect of the share subscription and any part payments already made and that their shares are forfeited and to issue new ones in their place.",
+   "Where the forfeited shares have already been issued and cannot be physically obtained, the declaration of forfeiture is published in the Swiss Official Gazette of Commerce and in the form provided for in the articles of association.",
+   "The articles of association may also provide that a shareholder in default also be required to pay a contractual penalty."
+  ]
+ },
+ {
+  "id": "art_685_c",
+  "title": "Code of Obligations, Art. 685c",
+  "target": 2,
+  "sentences": [
+   "Where the consent required for transfer of shares is not given, the ownership of the shares and all attendant rights remain with the alienator.",
+   "In the case of acquisition of shares by inheritance, division of estate, matrimonial property law or compulsory execution, ownership and the attendant pecuniary rights pass to the acquirer immediately, whereas the attendant participation rights pass to him only when the company has given its consent.",
+   "Where the company fails to refuse the request for consent within three months of receipt or refuses it without just cause, consent is deemed to have been given."
+  ]
+ },
+ {
+  "id": "art_687",
+  "title": "Code of Obligations, Art. 687",
+  "target": 4,
+  "sentences": [
+   "The acquirer of a registered share that is not fully paid up has an obligation to the company to pay up the remainder as soon as he is entered in the share register.",
+   "Where the person who subscribed for the share alienates it, he may be sued for the amount not paid up if the company becomes insolvent within two years of its entry in the commercial register and his legal successor has forfeited his rights arising from the share.",
+   "Where the seller is not the person who subscribed for the share, he is released from the duty to pay up as soon as the acquirer is entered in the share register.",
+   "Until such time as registered shares are fully paid up, the amount of the nominal value paid up must be entered on each share certificate."
+  ]
+ },
+ {
+  "id": "art_688",
+  "title": "Code of Obligations, Art. 688",
+  "target": 6,
+  "sentences": [
+   "Interim certificates made out to the bearer may be issued only for bearer shares whose the nominal value is fully paid up.",
+   "Interim certificates made out to the bearer issued before the full nominal value is paid up are void.",
+   "Claims for damages are reserved.",
+   "Where interim certificates made out to the named holder are issued for bearer shares, they may be transferred only in accordance with the provisions governing assignment of claims, although their transfer does not take effect as against the company until it receives notice thereof.",
+   "Interim certificates for registered shares must be made out to a named holder.",
+   "The transfer of such interim certificates is subject to the provisions governing the transfer of registered shares."
+  ]
+ },
+ {
+  "id": "art_689_b",
+  "title": "Code of Obligations, Art. 689b",
+  "target": 8,
+  "sentences": [
+   "Shareholders may have their participation rights, in particular their right to vote, exercised by a representative of their choice.",
+   "The delegation of voting rights of corporate bodies and the delegation of voting rights to custodian banks are not permitted in the case of companies whose shares are listed on a stock exchange.",
+   "If the company appoints an independent voting representative or a voting representative for a corporate body, this person is obliged to vote according to their instructions.",
+   "If they have not received any instructions, they shall abstain.",
+   "The board of directors shall provide forms that must be used to authorise representation and issue instructions.",
+   "The independence of the independent voting representative must not be compromised, whether in fact or in appearance.",
+   "The rules on the independence of the external auditor in the case of the ordinary audit (Art. 728 para. 2–6) apply mutatis mutandis.",
+   "Natural persons, legal entities or partnerships may be appointed as independent voting representatives."
+  ]
+ },
+ {
+  "id": "art_697",
+  "title": "Code of Obligations, Art. 697",
+  "target": 1,
+  "sentences": [
+   "At the general meeting, any shareholder is entitled to information from the board of directors on the affairs of the company and information from the external auditors on the methods and results of their audit.",
+   "In companies whose shares are not listed on a stock exchange, shareholders who together represent at least 10 per cent of the share capital or of the votes may request the board of directors in writing to provide information on company matters.",
+   "The board of directors shall provide the information within four months.",
+   "The answers of the board of directors shall also be made available for inspection by the shareholders at the latest at the next general meeting.",
+   "The information must be provided insofar as it is required for the proper exercise of shareholders’ rights and provided no trade secrets or other company interests warranting protection are put at risk.",
+   "Any refusal to provide information shall be justified in writing."
+  ]
+ },
+ {
+  "id": "art_697_f",
+  "title": "Code of Obligations, Art. 697f",
+  "target": 1,
+  "sentences": [
+   "The special investigation shall be conducted within a reasonable period of time and without unnecessary disruption of business operations.",
+   "Founding members, corporate bodies, agents, employees, administrators and liquidators must provide the experts with information about any matters of significance.",
+   "In cases of doubt, the court decides.",
+   "The experts shall hear the company on the results of the special investigation.",
+   "They are required to preserve confidentiality."
+  ]
+ },
+ {
+  "id": "art_697_g",
+  "title": "Code of Obligations, Art. 697g",
+  "target": 4,
+  "sentences": [
+   "The experts shall report in writing and in detail about the result of their investigation.",
+   "If the special investigation was ordered by the court, the experts shall submit their report to the court.",
+   "The court shall make the report available to the company and shall at its request decide whether any passages in the report violate the company’s trade secrets or other interests warranting protection and therefore may not be presented to the applicants.",
+   "It shall give the board of directors and the applicants the opportunity to respond to the content of the report, adapted as necessary, and to ask supplementary questions."
+  ]
+ },
+ {
+  "id": "art_697_n",
+  "title": "Code of Obligations, Art. 697n",
+  "target": 2,
+  "sentences": [
+   "The articles of association may provide that disputes under company law be adjudicated by an arbitral tribunal that has its seat in Switzerland.",
+   "Unless the articles of association provide otherwise, the arbitration clause is binding on the company, the corporate bodies of the company, the members the corporate bodies and the shareholders.",
+   "The procedure before the arbitral tribunal is governed by the provisions of Part 3 of the Civil Procedure Code; Chapter 12 of Federal Act of 18 December 1987 on Private International Law does not apply.",
+   "The articles of association may regulate the details, in particular by reference to arbitration regulations.",
+   "They shall in any event ensure that persons who may be directly affected by the legal consequences of the arbitral award are notified of the instigation and conclusion of the proceedings and may participate in appointing the arbitral tribunal and in the proceedings as an intervening party."
+  ]
+ },
+ {
+  "id": "art_701_a",
+  "title": "Code of Obligations, Art. 701a",
+  "target": 4,
+  "sentences": [
+   "The board of directors shall decide on the venue for the general meeting.",
+   "No shareholder shall be unduly obstructed in exercising their rights in connection with the general meeting by the choice of venue.",
+   "The general meeting may be held in various locations at the same time.",
+   "In this case, the oral contributions of participants must be transmitted directly in sound and vision to all venues."
+  ]
+ },
+ {
+  "id": "art_706_a",
+  "title": "Code of Obligations, Art. 706a",
+  "target": 1,
+  "sentences": [
+   "The right to challenge shall lapse if the action is not brought within two months of the general meeting.",
+   "Where the board of directors is the claimant, the court shall appoint a representative for the company.",
+   "…"
+  ]
+ },
+ {
+  "id": "art_712",
+  "title": "Code of Obligations, Art. 712",
+  "target": 3,
+  "sentences": [
+   "In the case of companies whose shares are listed on a stock exchange, the general meeting shall elect one of the members of the board of directors to be chair.",
+   "The chair’s term of office ends at the latest on conclusion of the next ordinary general meeting.",
+   "In the case of companies whose shares are not listed on a stock exchange, the board of directors shall elect one of its members to be chair.",
+   "The articles of association may stipulate that the chair be elected by the general meeting.",
+   "Re-election is possible.",
+   "If the office of chair becomes vacant, the board of directors shall appoint a new chair for the remaining term of office.",
+   "The articles of association may provide for different rules on remedying this organisational deficiency."
+  ]
+ },
+ {
+  "id": "art_715_a",
+  "title": "Code of Obligations, Art. 715a",
+  "target": 1,
+  "sentences": [
+   "Any member of the board of directors may request information on any company business.",
+   "At meetings, all members of the board of directors and all persons entrusted with managing the company’s business are obliged to give information.",
+   "Outside meetings, any member may request information from the persons entrusted with managing the company’s business concerning the company’s business performance and, with the chair’s authorisation, specific transactions.",
+   "Where required for the performance of their duties, any member may request the chair to have books of account and documents made available to them for inspection.",
+   "If the chair refuses a request for information, a request to be heard or an application to inspect documents, the board of directors shall rule on the matter.",
+   "Rulings or resolutions of the board of directors conferring on the directors more extensive rights to obtain information or inspect documents are reserved."
+  ]
+ },
+ {
+  "id": "art_716_b",
+  "title": "Code of Obligations, Art. 716b",
+  "target": 1,
+  "sentences": [
+   "Unless the articles of association provide otherwise, the board of directors may delegate the management of all or part of the company’s business in accordance with organisational regulations to individual members or third parties (executive board).",
+   "In the case of companies whose shares are listed on a stock exchange, the management of the company’s business may be delegated to individual members of the board of directors or to other natural persons.",
+   "The management of the company’s assets may be delegated to natural persons or legal entities.",
+   "The organisational regulations shall regulate the management of the company’s business, stipulate the bodies required to carry this out, define their duties and, in particular, regulate the company’s internal reporting.",
+   "On request, the board of directors shall issue information in writing or electronically concerning the organisation of the business management to shareholders and company creditors with a demonstrable interest warranting protection.",
+   "Where management of the company’s business has not been delegated, it is the responsibility of all the members of the board of directors."
+  ]
+ },
+ {
+  "id": "art_727_b",
+  "title": "Code of Obligations, Art. 727b",
+  "target": 2,
+  "sentences": [
+   "Publicly traded companies must appoint as an external auditor an audit company under state oversight in terms of the Auditor Oversight Act of 16 December 2005.",
+   "They must also arrange for audits that must be carried out in terms of the statutory provisions by a licensed auditor or a licensed audit expert to be carried out by a state supervised audit company.",
+   "Other companies that are required to have an ordinary audit must appoint as external auditor a licensed audit expert in terms of the Auditor Oversight Act of 16 December 2005.",
+   "They must also arrange for audits that must be carried out in terms of the statutory provisions by a licensed auditor to be carried out by a licensed audit expert."
+  ]
+ },
+ {
+  "id": "art_731",
+  "title": "Code of Obligations, Art. 731",
+  "target": 3,
+  "sentences": [
+   "In companies that are required to have their annual accounts and, if applicable, their consolidated accounts reviewed by an external auditor, the audit report must be submitted before the annual accounts and the consolidated accounts are approved at the general meeting and a resolution is passed on the allocation of the balance sheet profit.",
+   "If an ordinary audit is carried out, the external auditor must be present at the general meeting.",
+   "The general meeting may waive the presence of the external auditor by unanimous resolution.",
+   "If the required audit report is not submitted, the resolutions on the approval of the annual accounts and the consolidated accounts and on the allocation of the balance sheet profit are null and void.",
+   "If the provisions on the presence of the external auditor are infringed, these resolutions may be challenged."
+  ]
+ },
+ {
+  "id": "art_759",
+  "title": "Code of Obligations, Art. 759",
+  "target": 3,
+  "sentences": [
+   "Where two or more persons are liable for the losses, each is jointly and severally liable with the others to the extent that the damage is personally attributable to him or her on account of his or her own fault and the circumstances.",
+   "The claimant may bring action against several persons jointly for the total losses and request that the court determine the liability of each individual defendant in the same proceedings.",
+   "The right of recourse among several defendants shall be determined by the court with due regard to all the circumstances."
+  ]
+ },
+ {
+  "id": "art_782",
+  "title": "Code of Obligations, Art. 782",
+  "target": 1,
+  "sentences": [
+   "The members’ general meeting may resolve to reduce the nominal capital.",
+   "The nominal capital may be reduced to less than 20 000 francs provided it is at the same time increased again at least to this amount.",
+   "In order to eliminate a deficit balance caused by losses, the nominal capital may be reduced only if the company members have paid the additional financial contributions provided for in the articles of association in full.",
+   "In addition, the relevant regulations on the reduction of the capital of a company limited by shares apply."
+  ]
+ },
+ {
+  "id": "art_788",
+  "title": "Code of Obligations, Art. 788",
+  "target": 4,
+  "sentences": [
+   "Where capital contributions are acquired through inheritance, distribution of an estate, matrimonial property law or enforcement proceedings, all related rights and obligations shall be transferred to the acquirer without requiring the consent of the members’ general meeting.",
+   "In order to exercise right to vote and related rights, however, the acquirer shall require the recognition of the members’ general meeting as a company member who is eligible to vote.",
+   "The members’ general meeting may refuse such recognition only if the company offers to acquire the capital contributions from the acquirer at their true value.",
+   "The offer may be made for the company's own account or for the account of other company members or third parties.",
+   "Unless the acquirer rejects the offer within a month of receiving notice of the true value, the offer is deemed to be accepted.",
+   "Unless the members’ general meeting rejects the request for recognition within six months of its receipt, recognition is deemed to be granted.",
+   "The articles of association may waive the requirement of recognition."
+  ]
+ },
+ {
+  "id": "art_789_b",
+  "title": "Code of Obligations, Art. 789b",
+  "target": 1,
+  "sentences": [
+   "The articles of association may provide that the creation of a charge over capital contributions requires the consent of the members’ general meeting.",
+   "This may refuse its consent only for good cause.",
+   "If the articles of association prohibit assignment, then the creation of a charge over capital contributions is also prohibited."
+  ]
+ },
+ {
+  "id": "art_802",
+  "title": "Code of Obligations, Art. 802",
+  "target": 1,
+  "sentences": [
+   "Any company member may request the managing directors to provide information on any company matter.",
+   "Unless the company has an external auditor, company members have unrestricted access to the company ledgers and files.",
+   "If the company has an external auditor, the books and files may be inspected only if a legitimate interest is credibly demonstrated.",
+   "If there is a risk that a company member may use the information obtained for non-company purposes that may be detrimental to the company, the managing directors may refuse to provide information and allow access to the extent required; if the company member so requests, the members’ general meeting decides on the matter.",
+   "If the members’ general meeting refuses to provide information or allow access without justification, the court may issue the relevant order at the request of the company member."
+  ]
+ },
+ {
+  "id": "art_837",
+  "title": "Code of Obligations, Art. 837",
+  "target": 2,
+  "sentences": [
+   "The cooperative shall keep a register in which the first name and surname or the business name of the members and their addresses are recorded.",
+   "It must keep the register in such a manner that it can be accessed at any time in Switzerland.",
+   "The documents on which an entry is based must be retained for ten years following the deletion of the member concerned from the register."
+  ]
+ },
+ {
+  "id": "art_847",
+  "title": "Code of Obligations, Art. 847",
+  "target": 2,
+  "sentences": [
+   "Membership shall lapse on the death of the member.",
+   "However, the articles of association may stipulate that the member’s heirs automatically become members of the cooperative.",
+   "Further, the articles of association may stipulate that the heirs or one of two or more heirs must, on written request, be recognised as member in place of the deceased member.",
+   "The community of heirs must appoint a joint representative to act as a member of the cooperative."
+  ]
+ },
+ {
+  "id": "art_853",
+  "title": "Code of Obligations, Art. 853",
+  "target": 2,
+  "sentences": [
+   "Where a cooperative has shares, each member joining it must take at least one.",
+   "The articles of association may stipulate that multiple shares may be acquired, up to a specified maximum.",
+   "Share certificates are made out in the member’s name.",
+   "However, they may not be made out in the form of negotiable securities, but only as documents in proof."
+  ]
+ },
+ {
+  "id": "art_860",
+  "title": "Code of Obligations, Art. 860",
+  "target": 2,
+  "sentences": [
+   "Where the net profit is used for a purpose other than to build up the cooperative’s assets, each year one twentieth of it must be allocated to a reserve fund.",
+   "Such allocations must be made for at least 20 years; where share certificates exist, they must in any event be made until the reserve fund is equal to one-fifth of the cooperative’s capital.",
+   "The articles of association may stipulate that the reserve fund must be accumulated more rapidly.",
+   "To the extent that the reserve fund does not exceed one-half of the cooperative’s other assets or, where share certificates exist, one-half of the cooperative’s capital, it may be used only to cover losses or for measures designed to sustain the cooperative’s pursuit of its objects in difficult times.",
+   "..."
+  ]
+ },
+ {
+  "id": "art_863",
+  "title": "Code of Obligations, Art. 863",
+  "target": 2,
+  "sentences": [
+   "Allocations to the reserve fund and other funds in accordance with the law and the articles of association shall be deducted in the first instance from the annual profit available for distribution.",
+   "Where it is deemed appropriate in order to secure the long-term success of the cooperative, the general assembly of members may also resolve to create reserves which are not envisaged by or meet higher requirements than are specified by the law or the articles of association.",
+   "Similarly, contributions may be deducted from the annual profit for the purpose of creating and financing welfare funds for employees, other workers and members or for other welfare purposes even where these are not envisaged in the articles of association; such contributions are subject to the provisions governing welfare funds established by the articles of association."
+  ]
+ },
+ {
+  "id": "art_886",
+  "title": "Code of Obligations, Art. 886",
+  "target": 2,
+  "sentences": [
+   "A member may exercise their right to vote at the general assembly of members by appointing another member to act as their representative, but no representative may represent more than one member.",
+   "In the case of cooperatives with more than 1,000 members, the articles of association may stipulate that each member may represent more than one other member but never more than nine.",
+   "The articles of association reserve the right to permit representation of members by relatives with capacity to act."
+  ]
+ },
+ {
+  "id": "art_892",
+  "title": "Code of Obligations, Art. 892",
+  "target": 3,
+  "sentences": [
+   "Cooperatives with more than 300 members or in which the majority of the members are cooperatives may delegate all or some of the powers of the general assembly of members to an assembly of delegates by means of the articles of association.",
+   "Rules governing the composition, election and convocation of the assembly of delegates are laid down in the articles of association.",
+   "Every delegate has one vote in the assembly of delegates, unless different provision for right to vote is made in the articles of association.",
+   "In other respects the statutory provisions governing the general assembly of members apply to the assembly of delegates."
+  ]
+ },
+ {
+  "id": "art_915",
+  "title": "Code of Obligations, Art. 915",
+  "target": 3,
+  "sentences": [
+   "Where the assets of a cooperative are taken over by the Confederation, by a canton or, under guarantee from the canton, by a district or commune, with the consent of the general assembly of members it may be agreed that no liquidation will take place.",
+   "The resolution of the general assembly of members must be made in accordance with the provisions governing dissolution and notice thereof given to the commercial register office.",
+   "On entry of such resolution in the commercial register, the transfer of the cooperative’s assets and debts is complete and the cooperative's name must be deleted."
+  ]
+ },
+ {
+  "id": "art_928",
+  "title": "Code of Obligations, Art. 928",
+  "target": 3,
+  "sentences": [
+   "The cantons are responsible for running the commercial register offices.",
+   "They are free to run the commercial register on a cross-cantonal basis.",
+   "The Confederation shall exercise oversight over the keeping of the commercial register."
+  ]
+ },
+ {
+  "id": "art_933",
+  "title": "Code of Obligations, Art. 933",
+  "target": 2,
+  "sentences": [
+   "If a fact must be entered in the commercial register, any change in this fact must also be recorded.",
+   "A person no longer associated with an entity is entitled to apply for the entry relating to them to be deleted.",
+   "The Ordinance regulates the details."
+  ]
+ },
+ {
+  "id": "art_950",
+  "title": "Code of Obligations, Art. 950",
+  "target": 1,
+  "sentences": [
+   "Commercial enterprises and cooperatives are free to choose their business name subject to the general principles on the composition of business names.",
+   "The business name must indicate the legal form.",
+   "The Federal Council shall specify which abbreviations of legal forms are permitted."
+  ]
+ },
+ {
+  "id": "art_958_f",
+  "title": "Code of Obligations, Art. 958f",
+  "target": 5,
+  "sentences": [
+   "The accounting records and the accounting vouchers together with the annual report and the audit report must be retained for ten years.",
+   "The retention period begins on expiry of the financial year.",
+   "The annual report and the audit report must be retained in a written form and signed.",
+   "The accounting records and the accounting vouchers may be retained on paper, electronically or in a comparable manner, provided that correspondence with the underlying business transactions and circumstances is guaranteed thereby and provided they can be made readable again at any time.",
+   "The Federal Council shall issue regulations on the accounting records that must be kept, the principles for keeping and retaining them and on the information carriers that may be used."
+  ]
+ },
+ {
+  "id": "art_960_b",
+  "title": "Code of Obligations, Art. 960b",
+  "target": 2,
+  "sentences": [
+   "In the subsequent valuation, assets with a stock exchange price or another observable market price in an active market may be valued at that price as of the balance sheet date, even if this price exceeds the nominal value or the acquisition value.",
+   "Any person who exercises this right must value all assets in corresponding positions on the balance sheet that have an observable market price at the market price as of the balance sheet date.",
+   "In the notes to the accounts, reference must be made to this valuation.",
+   "The total value of the corresponding assets must be disclosed separately for securities and other assets with observable market price.",
+   "If assets are valued at the stock exchange price or at the market price as of the balance sheet date, a value adjustment to be charged to the profit and loss account may be made in order to take account of fluctuations in the price development.",
+   "Such valuation adjustments are not permitted, however, if they would result in both the acquisition value and the lower market value being undercut.",
+   "The total amount of fluctuation reserves must be shown separately on the balance sheet or in the notes to the accounts."
+  ]
+ },
+ {
+  "id": "art_962_a",
+  "title": "Code of Obligations, Art. 962a",
+  "target": 6,
+  "sentences": [
+   "If financial statements are prepared in accordance with a recognised financial reporting standard, details of the standard must be given in the financial statements.",
+   "The chosen recognised standard must be applied in its entirely and for the financial statements as a whole.",
+   "Compliance with the recognised standard must be verified by a qualified audit specialist.",
+   "An ordinary audit must be made of the financial statements.",
+   "Financial statements in accordance with a recognised standard must be submitted to the supreme management body when the annual accounts are submitted for approval, although they do not require approval.",
+   "The Federal Council shall specify the recognised standards.",
+   "It may stipulate requirements that must be met when choosing a standard or when changing from one standard to another."
+  ]
+ },
+ {
+  "id": "art_964_f",
+  "title": "Code of Obligations, Art. 964f",
+  "target": 3,
+  "sentences": [
+   "The report on payments made to state bodies shall only cover payments related to business operations in the mineral, petroleum or natural gas extraction industry or to the harvesting of timber in primary forests.",
+   "It covers any payments of 100,000 francs or more in any financial year made to state bodies, and includes both individual payments and payments made in two or more smaller sums that together amount to 100,000 francs or more.",
+   "The report must indicate the amount of the payments made in total and broken down by type of service to each state body and each project.",
+   "The report must be written in a national language or in English and be approved by the highest management or administrative body."
+  ]
+ },
+ {
+  "id": "art_995",
+  "title": "Code of Obligations, Art. 995",
+  "target": 2,
+  "sentences": [
+   "In a bill of exchange payable on sight or at a stated period after presentation for acceptance, the drawer may stipulate that the bill amount will bear interest.",
+   "For all other bills, the interest rate comment is deemed unwritten.",
+   "The interest rate must be indicated on the bill of exchange; where there is no such indication, the interest rate comment is deemed unwritten.",
+   "The interest accrues as of the date on which the bill of exchange was drawn, unless some other date is specified."
+  ]
+ },
+ {
+  "id": "art_1008",
+  "title": "Code of Obligations, Art. 1008",
+  "target": 3,
+  "sentences": [
+   "Where the endorsement contains the comment “value for collection”, “for collection”, “per pro.” or some other comment expressing no more than authorisation, the holder may exercise all the rights under the bill of exchange; however, he may transfer it only by means of a further procuration endorsement.",
+   "In this case, the parties liable on a bill may plead against the holder only such defences as are available to them against the endorser.",
+   "The authority conferred by the procuration endorsement is not extinguished on the death or incapacity of the person conferring it."
+  ]
+ },
+ {
+  "id": "art_1013",
+  "title": "Code of Obligations, Art. 1013",
+  "target": 1,
+  "sentences": [
+   "An after-sight bill must be presented for acceptance within one year of the date on which it was drawn.",
+   "The drawer may stipulate a shorter or longer time limit.",
+   "The endorser may stipulate a shorter time limit for presentation."
+  ]
+ },
+ {
+  "id": "art_1017",
+  "title": "Code of Obligations, Art. 1017",
+  "target": 1,
+  "sentences": [
+   "Where the drawer has indicated on the bill of exchange a bill domicile other than the domicile of the drawee but without designating a third party by whom payment is to be made, the drawee may designate a third party when he declares acceptance.",
+   "In the absence of such designation it is presumed that the acceptor himself has undertaken to pay the bill at its domicile.",
+   "Where the bill of exchange is domiciled with the drawee himself, he may designate in his declaration of acceptance an agent at the bill domicile by whom the payment will be made."
+  ]
+ },
+ {
+  "id": "art_1019",
+  "title": "Code of Obligations, Art. 1019",
+  "target": 2,
+  "sentences": [
+   "Where the drawee has struck out the declaration of acceptance made on the bill of exchange prior to returning the bill, acceptance is deemed to have been refused.",
+   "Until the opposite is proven, it is presumed that such deletion was made prior to the return of the bill.",
+   "However, where the drawee has informed the holder or a person whose signature has been appended to the bill in writing of his acceptance, he is liable to such persons in accordance with the terms of his declaration of acceptance."
+  ]
+ },
+ {
+  "id": "art_1030",
+  "title": "Code of Obligations, Art. 1030",
+  "target": 4,
+  "sentences": [
+   "The holder of the bill of exchange is not obliged to accept payment before maturity.",
+   "The drawee pays before maturity at his own risk.",
+   "A person paying at maturity is released from his obligations provided he is not guilty of malice or gross negligence.",
+   "He is obliged to check that the sequence of endorsements is correct but is not required to verify the signatures of the endorsers."
+  ]
+ },
+ {
+  "id": "art_1037",
+  "title": "Code of Obligations, Art. 1037",
+  "target": 1,
+  "sentences": [
+   "The protest is made on a separate sheet attached to the bill of exchange.",
+   "Where the protest involves the presentation of several duplicates of the same bill of exchange or presentation of the original instrument and a copy of it, it is sufficient if the protest is attached to one of the duplicates or to the original bill.",
+   "A note to the effect that the protest is attached to one of the duplicates or to the original instrument must be made on the remaining duplicates or the copy."
+  ]
+ },
+ {
+  "id": "art_1043",
+  "title": "Code of Obligations, Art. 1043",
+  "target": 1,
+  "sentences": [
+   "By appending and signing the comment “No protest” or words to the same effect on the bill of exchange, the drawer and any endorser or bill guarantor may release the holder from his obligation to arrange protest for non-acceptance or non-payment in order to exercise his right of recourse.",
+   "The comment does not release the holder from the obligation to present the bill of exchange in good time and to make the requisite notification.",
+   "The burden of proving that the time limit was not observed lies with any party relying on such point against the holder.",
+   "Where the comment was appended by the drawer, it is effective as against all parties liable on the bill; where it was appended by an endorser or a bill guarantor, it is effective only as against them.",
+   "If the holder arranges for protest to be made in spite of the comment appended by the drawer, he must bear the costs.",
+   "Where the comment was appended by an endorser or a bill guarantor, all parties liable on the bill must bear the costs of any protest made in spite of it."
+  ]
+ },
+ {
+  "id": "art_1055",
+  "title": "Code of Obligations, Art. 1055",
+  "target": 3,
+  "sentences": [
+   "Acceptance for honour is permitted in all cases in which the holder has a right of recourse before maturity, except where presentation of the bill for acceptance is prohibited.",
+   "Where the bill of exchange indicates a person to act as acceptor or payer at the bill domicile in case of need, the holder has a right of recourse before maturity against the person who appended such emergency address and against subsequent endorsers only if he has presented the bill to the person indicated under such address and, in the event that acceptance for honour is refused, has had such refusal noted by means of protest.",
+   "In all other cases the holder may refuse acceptance for honour.",
+   "However, if he admits it, he forfeits his right of recourse before maturity against the person in whose honour acceptance was declared and against subsequent endorsers."
+  ]
+ },
+ {
+  "id": "art_1058",
+  "title": "Code of Obligations, Art. 1058",
+  "target": 2,
+  "sentences": [
+   "Payment for honour is permitted in all cases in which the holder has a right of recourse at or before maturity.",
+   "The payment for honour must comprise the full amount payable by the party liable on the bill for whom it is made.",
+   "It must take place no later than the day after the day on which the time limit for protest for non-payment expires."
+  ]
+ },
+ {
+  "id": "art_1067",
+  "title": "Code of Obligations, Art. 1067",
+  "target": 1,
+  "sentences": [
+   "The custodian of the original bill must be indicated on the copy.",
+   "The custodian is obliged to surrender the original bill to the rightful holder of the copy.",
+   "Where he refuses to surrender it, the holder has right of recourse against the endorsers of the copy and against persons who have appended a declaration of guarantee to it only after arranging for protest to be made, thereby confirming that the original bill was not surrendered to him on request.",
+   "Where the original bill bears the comment “henceforward endorsements valid only if made on copy” or a comment to that effect appended to the last endorsement before the copy was made, any subsequent endorsement added to the original bill is void."
+  ]
+ },
+ {
+  "id": "art_1081",
+  "title": "Code of Obligations, Art. 1081",
+  "target": 4,
+  "sentences": [
+   "Where the maturity date of a bill of exchange falls on a Sunday or a public holiday, payment may not be demanded until the following working day.",
+   "Likewise, all other actions relating to the bill of exchange, and in particular presentation for acceptance and protest, may take place only on a working day.",
+   "Where the last day of a time limit within which such an action must be taken falls on a Sunday or a public holiday, the time limit is extended to include the next working day.",
+   "Holidays falling within the time limit are included when computing it."
+  ]
+ },
+ {
+  "id": "art_1084",
+  "title": "Code of Obligations, Art. 1084",
+  "target": 2,
+  "sentences": [
+   "The correct place at which to present bills of exchange for acceptance or payment, to make protest, to submit a request for issue of a duplicate bill and to take all other bill-related actions in respect of a specific person is that person’s business premises or, where none exist, his private address.",
+   "Such business premises or address must be ascertained with all due diligence.",
+   "However, if inquiries to the police or post office of the relevant locality are unsuccessful, no further investigation is required."
+  ]
+ },
+ {
+  "id": "art_1085",
+  "title": "Code of Obligations, Art. 1085",
+  "target": 2,
+  "sentences": [
+   "Declarations in respect of bills of exchange must be signed by hand.",
+   "The signature by hand may not be replaced by a mechanical reproduction thereof, by a mark, even if authenticated, or by any other form of authentication by notary.",
+   "The signature of a blind person must be authenticated."
+  ]
+ },
+ {
+  "id": "art_1087",
+  "title": "Code of Obligations, Art. 1087",
+  "target": 2,
+  "sentences": [
+   "The form of a declaration on a bill of exchange is determined according to the law of the country in whose territory the declaration was signed.",
+   "However, where a declaration on a bill of exchange that is invalid under the previous paragraph would be valid under the law of the country in whose territory a subsequent declaration is signed, the validity of the later declaration is not affected by any formal defects of the earlier declaration.",
+   "Similarly, a declaration on a bill of exchange given by one Swiss national abroad is valid in relation to another Swiss national in Switzerland provided it satisfies the formal requirements laid down by Swiss law."
+  ]
+ },
+ {
+  "id": "art_1108",
+  "title": "Code of Obligations, Art. 1108",
+  "target": 1,
+  "sentences": [
+   "A cheque made payable to a specific person with or without the explicit comment “to order” may be transferred by endorsement.",
+   "A cheque made payable to a specific person with or without the explicit comment “not to order” or with a comment to that effect may be transferred only subject to the formal requirements and with the effects of a normal assignment.",
+   "The endorsement may also be made out to the drawer or to any other party liable for it.",
+   "Such persons may endorse the cheque further."
+  ]
+ },
+ {
+  "id": "art_1155",
+  "title": "Code of Obligations, Art. 1155",
+  "target": 3,
+  "sentences": [
+   "Bills and certificates issued in respect of stored goods or freight that do not satisfy the formal requirements of documents of title to goods are not recognised as negotiable securities, but are deemed to be merely receipts or other documents in proof.",
+   "Bills and certificates issued by warehouse keepers without the legally required approval from the competent authority are recognised as negotiable securities provided they satisfy the statutory formal requirements.",
+   "The issuer is liable to an administrative fine of up to 1,000 francs to be imposed by the competent cantonal authority."
+  ]
+ },
+ {
+  "id": "art_1162",
+  "title": "Code of Obligations, Art. 1162",
+  "target": 2,
+  "sentences": [
+   "The creditors’ meeting may revoke or modify the authority conferred on a representative at any time.",
+   "The authority of a representative appointed under the bond issue conditions may be revoked or modified at any time by resolution of the community of creditors with the consent of the borrower.",
+   "On application by a bond creditor or the borrower, the court may declare such authority extinguished for good cause.",
+   "Where the representative’s authority lapses for whatever reason, at the request of a bond creditor or the borrower, the court orders the measures necessary to protect the bond creditors and the borrower."
+  ]
+ },
+ {
+  "id": "art_1166",
+  "title": "Code of Obligations, Art. 1166",
+  "target": 2,
+  "sentences": [
+   "From the date on which the invitation to the creditors’ meeting is duly published until the final outcome of the composition proceedings, all due claims of the bond creditors are subject to a stay of enforcement.",
+   "Such stay is not a suspension of payments within the meaning of the Debt Collection and Bankruptcy Act of 11 April 1889; the creditors may not apply for the commencement of insolvency proceedings without prior debt enforcement.",
+   "For the duration of the stay, such prescriptive and forfeiture periods as can be interrupted by debt enforcement are suspended for the due claims of the bond creditors.",
+   "Where the borrower abuses the right to obtain a stay of enforcement, at the request of a bond creditor it may be lifted by the higher cantonal composition authority."
+  ]
+ },
+ {
+  "id": "art_1176",
+  "title": "Code of Obligations, Art. 1176",
+  "target": 2,
+  "sentences": [
+   "Resolutions involving an encroachment on creditors’ rights are effective and binding on the bond creditors who did not vote in favour of them only if they have been approved by the higher cantonal composition authority.",
+   "The borrower must submit them within one month of their adoption to said authority for approval.",
+   "The time and date of the hearing is published together with a notice to the bond creditors informing them that they may raise objections in writing or in person at the hearing.",
+   "The costs of the approval procedure are borne by the borrower."
+  ]
+ },
+ {
+  "id": "art_1179",
+  "title": "Code of Obligations, Art. 1179",
+  "target": 4,
+  "sentences": [
+   "If it subsequently transpires that the resolution of the creditors’ meeting was brought about by dishonest means, at the request of a bond creditor the higher cantonal composition authority may revoke approval in part or in full.",
+   "An application for revocation must be filed within six months of the date on which the bond creditors learned of the grounds for challenge.",
+   "Revocation may be challenged as unlawful or unreasonable within 30 days before the Federal Supreme Court by the borrower and by any bond creditor, in which case the legal procedure envisaged for matters concerning debt collection and bankruptcy is applicable.",
+   "Similarly, a refusal to revoke approval may be challenged by any bond creditor who requested such revocation."
+  ]
+ },
+ {
+  "id": "disp_u14/art_1",
+  "title": "Code of Obligations, Art. 1",
+  "target": 2,
+  "sentences": [
+   "1 Articles 418d paragraph 1, 418f paragraph 1, 418k paragraph 2, 418o, 418p, 418r and 418s apply immediately to agency contracts already in existence when the new law comes into force.2",
+   "In other respects, agency contracts already in existence when the new law comes into force must be amended in accordance with the new provisions within two years.",
+   "After this time limit expires, the new law also applies to agency contracts entered into previously.3",
+   "In the absence of an agreement to the contrary, on expiry of two years, the provisions this Section also apply to contracts already in existence when the new law comes into force relating to agents who act as such as a subsidiary occupation"
+  ]
+ }
+]

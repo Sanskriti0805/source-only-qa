@@ -72,3 +72,16 @@ def test_the_canary_questions_rebuild_the_exact_prompts_the_model_was_tested_on(
     assert len(rows) >= 40
     for row in rows:
         assert check_request(row["request"]) == test[row["id"]]["prompt"]
+
+
+def test_a_quote_that_differs_only_in_apostrophe_style_is_an_answer_and_returns_the_documents_own_text():
+    """Found by the Swiss-law test: the model straightens typographic apostrophes in French and Italian."""
+    doc = ["L\u2019employeur paie le salaire \u00e0 la fin du mois.", "Le d\u00e9lai est de 30\u00a0jours."]
+    assert interpret("[1] L'employeur paie le salaire \u00e0 la fin du mois.", doc) == {
+        "status": "answer", "sentence": 1, "quote": "L\u2019employeur paie le salaire \u00e0 la fin du mois."}
+    assert interpret("[2] Le d\u00e9lai est de 30 jours.", doc)["status"] == "answer"
+
+
+def test_a_changed_word_is_still_unverified_whatever_the_apostrophes():
+    doc = ["L\u2019employeur paie le salaire."]
+    assert interpret("[1] L'employ\u00e9 paie le salaire.", doc)["status"] == "unverified"

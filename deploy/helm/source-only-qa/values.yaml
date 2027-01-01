@@ -1,7 +1,7 @@
 # The API's image. Build it with deploy/Dockerfile.
 image:
   repository: source-only-qa
-  tag: "0.1.0"
+  tag: "0.1.1"
   pullPolicy: IfNotPresent
 
 # Where the model is served. On a laptop cluster: serve/model_server.py on the host's graphics card.
