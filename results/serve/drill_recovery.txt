@@ -1,0 +1,4 @@
+== recovery: correct weights back; ready at 14:34:34Z
+job answer-check-recovered-200434: SuccessCriteriaMet Complete after 23 s
+{"time": "2026-12-31T14:34:54Z", "epoch": 1798727694.5, "logger": "canary", "event": "ok", "asked": 60, "changed": 0, "unanswered": 0, "seconds": 18.8, "examples": []}
+health: {"ok":true,"checks":{"model":{"ok":true,"adapter_sha256":"b5e891d47c84ca1cdb38127e14c7f51e609948fc6729d212a2fc9bf5bae587e0","waiting":0}}}

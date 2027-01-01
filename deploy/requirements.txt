@@ -1,0 +1,5 @@
+# What the API and the checker need inside the cluster. The model server on the host needs none of these.
+fastapi==0.170.8
+uvicorn==0.58.0
+httpx==0.29.0
+requests==2.34.2

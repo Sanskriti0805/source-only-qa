@@ -1,0 +1,39 @@
+# The API's image. Build it with deploy/Dockerfile.
+image:
+  repository: source-only-qa
+  tag: "0.1.0"
+  pullPolicy: IfNotPresent
+
+# Where the model is served. On a laptop cluster: serve/model_server.py on the host's graphics card.
+model:
+  url: http://host.docker.internal:8077
+  # sha256 of the adapter file the service is meant to run. /health turns red if the model
+  # server reports anything else. Empty switches that check off.
+  expectedAdapterSha256: ""
+
+api:
+  replicas: 2
+  # Questions one copy handles at once. More are answered "busy" (429) straight away.
+  maxInflight: 64
+  # How long a question may wait for the model before the caller is told it was too slow (504).
+  timeoutSeconds: 20
+  nodePort: 30090
+
+# The hourly check: 60 fixed questions, alarm if more than maxChanged answers differ from the record.
+answerCheck:
+  enabled: true
+  schedule: "0 * * * *"
+  maxChanged: 0
+
+# The every-minute check: is /health green?
+healthCheck:
+  enabled: true
+  schedule: "* * * * *"
+
+alerts:
+  webhookUrl: ""          # e.g. a Slack or ntfy webhook; empty = the job fails and logs an ALERT line
+
+resources:
+  api:
+    requests: {cpu: 100m, memory: 128Mi}
+    limits: {memory: 384Mi}

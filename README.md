@@ -60,6 +60,84 @@ removing them. The platform's recipe for the larger file was lighter (2 epochs, 
 3e-5, against 3 epochs and 1.5e-4), which is a likely cause but was not tested. The first adapter
 stays the project's model; this was the one planned retraining run.
 
+## Running it as a service
+
+Everything above is a script run by hand. This part makes the first trained model something
+other programs can call, measures how much it can take, and adds an alarm for the failure this
+project already had once: weights that silently did not load.
+
+```
+                 ┌───────────── Kubernetes (kind) ─────────────┐
+ question ─POST─>│ API x2 ── checks the request, builds the    │──> model server
+                 │           trained prompt, checks the quote  │    (laptop GPU, batches
+                 │ health check   every minute  ── /health     │     up to 16 questions)
+                 │ answer check   every hour ── 60 questions   │
+                 └─────────────────────────────────────────────┘
+```
+
+- **A model server that batches** ([`serve/model_server.py`](serve/model_server.py),
+  [`serve/batcher.py`](serve/batcher.py)). Questions that arrive within 30 ms of each other share
+  one GPU call. At most 16 may wait; one more is told "busy" at once.
+- **An API that does not pass the model's reply on unchecked**
+  ([`serve/gateway.py`](serve/gateway.py), [`serve/answer.py`](serve/answer.py)). A quoted
+  sentence is compared with the document character for character. The caller gets `answer`,
+  `not_in_source`, `unverified` (a sentence number, but not that sentence's text) or `unparsed`.
+- **Two checks that run apart from the service** ([`serve/canary.py`](serve/canary.py)). Every
+  minute: is `/health` green, and is the model server running the weights it is meant to (by
+  file fingerprint)? Every hour: 60 fixed questions, alarm if any answer differs from the record.
+- **A Helm chart** ([`deploy/helm/source-only-qa`](deploy/helm/source-only-qa)) and the steps to
+  run it on a laptop ([`deploy/kind/README.md`](deploy/kind/README.md)).
+
+### Load
+
+N people asking at once, each sending the next question as soon as the last returns, for two
+minutes per level, through the cluster ([`serve/loadtest.py`](serve/loadtest.py), raw output in
+[`results/serve/`](results/serve/)). Questions are the invented-document test set. Someone told
+"busy" waits one second and tries again, so the last column counts attempts, not people.
+
+| People at once | Answers per second | Typical wait | Slow wait (95th percentile) | Attempts told "busy" |
+|---|---|---|---|---|
+| 10 | 3.6 | 2.7 s | 3.1 s | 0% |
+| 50 | 4.7 | 6.6 s | 7.3 s | 78% |
+| 200 | 4.5 | 7.2 s | 8.1 s | 97% |
+
+- The limit is about 4.7 answers per second, roughly 17,000 an hour. It is the graphics card: a
+  full batch of 16 takes about 3.4 seconds. More API copies cannot raise it.
+- Past the limit nothing failed. Across both runs every reply was an answer or a "busy"; there
+  were no timeouts, no errors and no restarts.
+- The first run had a waiting line of 64 and the numbers were worse where it matters: at 200
+  people the ones let in waited 18.3 s typically and 19.8 s at the 95th percentile, for the same
+  4.4 answers per second. A long line does not add capacity, it only makes people wait longer
+  before the same number get served. Cutting it to 16 brought the slow wait from 19.8 s to 8.1 s.
+
+### Breaking it on purpose
+
+| Drill | Health check (every minute) | Answer check (60 questions) | What callers got |
+|---|---|---|---|
+| Model server stopped | Alarm after 57 s | not run | "unavailable" (503) in 0.02 s |
+| Untrained model running, reporting the trained weights' fingerprint | **Green** | Alarm: 31 of 60 answers changed, 23 s after it started | Answers, many of them wrong |
+| The retrained weights loaded instead of the first | Alarm: names both fingerprints | Alarm: 9 of 60 changed, 25 s | Answers from the wrong model |
+| Correct weights back | Green | Green: 0 of 60 changed | Answers |
+
+The second drill is this project's first attempt, reproduced on purpose
+(`--drill-report-adapter`). Every "is it up?" signal is green and the model is the wrong one.
+Only asking it questions shows that. On its schedule the answer check would notice within the
+hour; in the drill it was started by hand.
+
+### What broke, and what was changed
+
+- **One answer in about 300 depends on who else is in the batch.** The same question, asked
+  alone and asked alongside 15 others, sometimes gets a different reply (padding changes the
+  arithmetic slightly, and a borderline question tips over). Under load, 11 of 3,242 answers
+  differed from the offline evaluation. So the accuracy tables above carry over to the service
+  only to within about 0.3%.
+- **That broke the answer check before it ever ran.** One of the first 60 check questions was
+  such a borderline case, which would have been a false alarm. The check set is now built by
+  asking 90 candidates three different ways and keeping only questions whose answer never
+  changes; 11 of the 90 were dropped (half the candidates are picked to be borderline, so this
+  is not the rate for ordinary questions).
+- **The waiting line was too long** (above).
+
 ## Limits
 
 State these whenever a number from this project is quoted.
@@ -79,6 +157,14 @@ State these whenever a number from this project is quoted.
 - "Not in the source" means "no sentence states it". Some missing facts could be worked out from
   other sentences (a purchase date from the warranty end and the warranty length); the label is
   still "not in the source".
+- The service was measured on one laptop with one graphics card, with the load generator on the
+  same machine, once per level, on short invented documents. Real passages are longer and about
+  four times slower in the offline runs. It is not hosted anywhere.
+- The model server has no sign-in; it listens on the laptop only. Request counters are per API
+  copy and there is no dashboard. The alarm is a failed job with an ALERT log line; the option to
+  post it to a chat webhook was not exercised.
+- The hourly answer check proves the answers have not changed. It says nothing about whether
+  they were right to begin with; the tables above do that.
 - Extractive answering with citations and refusal is an established technique. This is an
   engineering exercise with a measurement, not new research.
 
@@ -188,6 +274,11 @@ python -I report.py --test out/real_test.jsonl out/answers_real_base.jsonl out/a
 
 # second training file (invented plus real passages); refuses to write if anything overlaps the test
 python -I real_train.py
+
+# the service: 72 tests, no GPU needed (fastapi, httpx, requests); then deploy/kind/README.md
+python -m pytest -q serve
 ```
+
+The whole suite is 100 tests: `python -m pytest -q`.
 
 Built by me, with the help of Claude Code as the main agent.

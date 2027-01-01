@@ -1,0 +1,19 @@
+{
+ "users": 50,
+ "seconds": 126.3,
+ "sent": 2714,
+ "answered": 593,
+ "answered_per_second": 4.7,
+ "codes": {
+  "200": 593,
+  "429": 2121
+ },
+ "turned_away_percent": 78.2,
+ "p50_s": 6.567,
+ "p95_s": 7.346,
+ "p99_s": 7.368,
+ "slowest_s": 7.372,
+ "answers_changed": 1,
+ "mean_batch_size": 15.6,
+ "started": "2026-12-31T14:38:02Z"
+}

@@ -1,0 +1,7 @@
+== drill A: model server stopped at epoch 1798727404 (14:30:04Z)
+model server: no answer
+0 MiB
+ask -> 503 in 0.018088s
+health -> {"ok":false,"checks":{"model":{"ok":false,"error":"no answer from the model server: ConnectError"}}}
+first failed health job: demo-source-only-qa-health-check-29978791
+{"time": "2026-12-31T14:31:01Z", "epoch": 1798727461.15, "logger": "canary", "event": "ALERT", "check": "health", "detail": "{\"model\": \"no answer from the model server: ConnectError\"}"}

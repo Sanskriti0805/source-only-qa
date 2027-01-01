@@ -1,0 +1,6 @@
+== drill B: untrained model, reporting the trained adapter's fingerprint; ready at 14:31:51Z
+{"ok": true, "loader": "Qwen3_5ForConditionalGeneration [DRILL: reporting an adapter that is not loaded]", "adapter_sha256": "b5e891d47c84ca1cdb38127e14c7f51e609948fc6729d212a2fc9bf5bae587e0", "max_batch": 16, "max_queue": 16, "waiting": 0, "answered": 0, "bat
+
+job answer-check-drill-b-200152: FailureTarget Failed after 23 s
+{"time": "2026-12-31T14:32:12Z", "epoch": 1798727532.88, "logger": "canary", "event": "ALERT", "check": "answers", "asked": 60, "changed": 31, "unanswered": 0, "seconds": 19.5, "examples": ["D0256-de-3", "D0297-fr-3", "D0309-it-4", "D0259-en-1", "D0312-de-3"]}
+health: {"ok":true,"checks":{"model":{"ok":true,"adapter_sha256":"b5e891d47c84ca1cdb38127e14c7f51e609948fc6729d212a2fc9bf5bae587e0","waiting":0}}}

@@ -1,0 +1,6 @@
+== drill C: the retrained adapter (v2) loaded instead of the first; ready at 14:33:20Z
+{"ok": true, "loader": "Qwen3_5ForConditionalGeneration + LoRA adapter (96 matrices, all non-zero)", "adapter_sha256": "212edbb6d57322556d5298b31ff865230f316f0f784879e07c9e4377b50a44d6", "max_batch": 
+
+job answer-check-drill-c-200320: FailureTarget Failed after 25 s
+{"time": "2026-12-31T14:33:41Z", "epoch": 1798727621.5, "logger": "canary", "event": "ALERT", "check": "answers", "asked": 60, "changed": 9, "unanswered": 0, "seconds": 20.0, "examples": ["D0256-de-3", "D0309-it-4", "D0312-de-3", "D0304-fr-4", "D0263-fr-4"]}
+health: {"ok":false,"checks":{"model":{"ok":false,"error":"wrong weights loaded: 212edbb6d57322556d5298b31ff865230f316f0f784879e07c9e4377b50a44d6, expected b5e891d47c84ca1cdb38127e14c7f51e609948fc6729d212a2fc9bf5bae587e0"}}}

@@ -1,0 +1,6 @@
+*
+!qa.py
+!serve/
+!deploy/requirements.txt
+serve/__pycache__
+serve/test_*.py

@@ -1,0 +1,45 @@
+{{- /* Two jobs, apart from the service they check: an alarm inside the thing it watches goes
+       quiet exactly when it is needed. A failed job is the alarm; its log has the ALERT line. */ -}}
+{{- $root := . -}}
+{{- range $name, $c := dict "answer-check" .Values.answerCheck "health-check" .Values.healthCheck }}
+{{- if $c.enabled }}
+---
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: {{ include "qa.name" $root }}-{{ $name }}
+  labels: {{- include "qa.labels" $root | nindent 4 }}
+spec:
+  schedule: {{ $c.schedule | quote }}
+  concurrencyPolicy: Forbid
+  successfulJobsHistoryLimit: 3
+  failedJobsHistoryLimit: 10
+  jobTemplate:
+    spec:
+      backoffLimit: 0
+      activeDeadlineSeconds: 300
+      template:
+        metadata:
+          labels:
+            {{- include "qa.labels" $root | nindent 12 }}
+            app.kubernetes.io/component: {{ $name }}
+        spec:
+          restartPolicy: Never
+          securityContext: {runAsNonRoot: true, runAsUser: 10001}
+          containers:
+            - name: check
+              image: "{{ $root.Values.image.repository }}:{{ $root.Values.image.tag }}"
+              imagePullPolicy: {{ $root.Values.image.pullPolicy }}
+              command: ["python", "-m", "serve.canary"{{ if eq $name "health-check" }}, "--health"{{ end }}]
+              env:
+                - {name: GATEWAY_URL, value: "http://{{ include "qa.name" $root }}:8080"}
+                - {name: ALERT_WEBHOOK_URL, value: {{ $root.Values.alerts.webhookUrl | quote }}}
+                {{- if eq $name "answer-check" }}
+                - {name: CANARY_MAX_CHANGED, value: {{ $c.maxChanged | quote }}}
+                {{- end }}
+              securityContext: {{- include "qa.security" $root | nindent 16 }}
+              resources:
+                requests: {cpu: 10m, memory: 48Mi}
+                limits: {memory: 128Mi}
+{{- end }}
+{{- end }}
